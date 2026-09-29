@@ -1,0 +1,50 @@
+# Andesite Warp Pad
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Blocks](Tensura-Reincarnated-Blocks)</small>
+
+<div class="infobox">
+
+![Andesite Warp Pad](assets/icons/tensura/item/andesite_warp_pad.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:andesite_warp_pad` |
+| **Tool** | Pickaxe |
+| **Tool tier** | Iron |
+
+</div>
+
+## Drops
+
+| Item | Count | Chance | Notes |
+|---|---|---|---|
+| ![](assets/icons/tensura/item/andesite_warp_pad.png) [Andesite Warp Pad](Andesite-Warp-Pad-(Tensura-Reincarnated)) | 1 | 100% |  |
+
+## Obtaining
+
+### Recipes
+
+**Crafting (shaped)** &rarr; ![](assets/icons/tensura/item/andesite_warp_pad.png) [Andesite Warp Pad](Andesite-Warp-Pad-(Tensura-Reincarnated))
+
+<div class="recipe">
+
+| | | |
+|---|---|---|
+|  [Andesite](https://minecraft.wiki/w/Andesite) |  [Polished Andesite](https://minecraft.wiki/w/Polished_Andesite) |  [Andesite](https://minecraft.wiki/w/Andesite) |
+|  [Polished Andesite](https://minecraft.wiki/w/Polished_Andesite) | ![](assets/icons/tensura/item/warp_core.png) [Warp Core](Warp-Core-(Tensura-Reincarnated)) |  [Polished Andesite](https://minecraft.wiki/w/Polished_Andesite) |
+|  [Andesite](https://minecraft.wiki/w/Andesite) |  [Polished Andesite](https://minecraft.wiki/w/Polished_Andesite) |  [Andesite](https://minecraft.wiki/w/Andesite) |
+
+</div>
+
+### Loot
+
+| Source | Count | Chance | Notes |
+|---|---|---|---|
+| Breaking [Andesite Warp Pad](Andesite-Warp-Pad-(Tensura-Reincarnated)) | 1 | 100% |  |
+
+## Tags
+
+`minecraft:mineable/pickaxe`, `minecraft:needs_iron_tool`, `tensura:warp_pads`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/andesite-warp-pad/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/andesite-warp-pad/)</sub>

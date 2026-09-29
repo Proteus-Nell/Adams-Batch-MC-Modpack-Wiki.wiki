@@ -1,0 +1,20 @@
+# Labyrinth Lamp Bottom Left
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Blocks](Tensura-Reincarnated-Blocks)</small>
+
+<div class="infobox">
+
+![Labyrinth Lamp Bottom Left](assets/icons/tensura/item/labyrinth_lamp_bl.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:labyrinth_lamp_bl` |
+
+</div>
+
+## Tags
+
+`tensura:labyrinth_blocks`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/labyrinth-lamp-bl/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/labyrinth-lamp-bl/)</sub>

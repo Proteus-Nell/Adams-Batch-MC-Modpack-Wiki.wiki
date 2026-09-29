@@ -1,0 +1,34 @@
+# Pure Magisteel Pickaxe
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Items](Tensura-Reincarnated-Items) &rsaquo; [Tools](Tensura-Reincarnated-Tools)</small>
+
+<div class="infobox">
+
+![Pure Magisteel Pickaxe](assets/icons/tensura/item/pure_magisteel_pickaxe.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:pure_magisteel_pickaxe` |
+| **Category** | Tools |
+| **Fire resistant** | Yes |
+| **Gear EP** | 52,000 - 225,000 |
+| **Evolves into** | [Adamantite Pickaxe](Adamantite-Pickaxe-(Tensura-Reincarnated)) |
+
+</div>
+
+## Obtaining
+
+### Recipes
+
+**Smithing Bench** &rarr; ![](assets/icons/tensura/item/pure_magisteel_pickaxe.png) [Pure Magisteel Pickaxe](Pure-Magisteel-Pickaxe-(Tensura-Reincarnated))
+
+Ingredients: ![](assets/icons/tensura/item/pure_magisteel_ingot.png) [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)) x3,  [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot),  [Stick](https://minecraft.wiki/w/Stick) x2
+
+Requires schematic: ![](assets/icons/tensura/item/pure_magisteel_gear_schematic.png) [Pure Magisteel Gear Schematic](Pure-Magisteel-Gear-Schematic-(Tensura-Reincarnated))
+
+## Tags
+
+`minecraft:pickaxes`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/tools/pure-magisteel-pickaxe/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/tools/pure-magisteel-pickaxe/)</sub>

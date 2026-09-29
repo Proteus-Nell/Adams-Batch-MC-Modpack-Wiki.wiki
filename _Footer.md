@@ -1,0 +1,1 @@
+Generated from the pack's mod files by `tools/wikigen`. Edit `content/` or the generator in the main repository, not these pages. Browse the searchable website at https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki.

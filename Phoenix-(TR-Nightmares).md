@@ -1,0 +1,52 @@
+# Phoenix
+
+<small>[TR: Nightmares](TR-Nightmares) &rsaquo; [Abilities](TR-Nightmares-Abilities) &rsaquo; [Ultimate Skills](TR-Nightmares-Ultimate-Skills)</small>
+
+<div class="infobox">
+
+![Phoenix](assets/icons/trnightmare/skill/phoenix.png)
+
+| | |
+|---|---|
+| **Type** | Ultimate Skill |
+| **ID** | `trnightmare:phoenix` |
+| **Activation** | Passive |
+
+</div>
+
+> A unique skill centered on rebirth, resilience, and restorative flame.
+
+## How it works
+
+- Has a continuous (per-tick) effect
+- Triggers when you are attacked
+- Triggers when a projectile hits you
+- Triggers when you die
+
+## Obtaining
+
+- Listed in the `skillTheftBlacklist` config option (config/nightmare/ability/skill/nightmare_ult.toml): Skill IDs that Mammon cannot copy or steal.
+
+## Related
+
+- **Effects:** [Fate Change](Fate-Change-(Tensura-Reincarnated))
+- **Referenced by:** [Gift](Gift-(TR-Nightmares)), [｢ Astraea, Lord of Gifts ｣](Astraea-Lord-of-Gifts-(TR-Nightmares)), [｢ Zehirete, God of Faith ｣](Zehirete-God-of-Faith-(TR-Nightmares))
+
+## Stats (config defaults)
+
+Set in [`config/nightmare/ability/skill/nightmare_unique.toml`](TR-Nightmares-config-nightmare_unique).
+
+| Option | Default | Description |
+|---|---|---|
+| `Laguna.phoenixEpAcquirement` | 100,000 | EP obtainment cost for Laguna Phoenix. |
+| `Laguna.bannedSkills` | [] (empty) | List of banned Laguna Skills. |
+| `Laguna.allowedSkills` | "trnightmare:dark_blessing", "trnightmare:earth_blessing", "trnightmare:fire_blessing", "trnightmare:gathering_spirits_blessing", "trnightmare:judgement_blessing", "trnightmare:lakes_blessing", "trnightmare:light_blessing", "trnightmare:sandplay_blessing", "trnightmare:shedding_blood_blessing", "trnightmare:time_blessing", "trnightmare:water_blessing", "trnightmare:wind_blessing", "trnightmare:unarmed_combat_blessing", "trnightmare:wind_reading", "trnightmare:wind_evasion", "trnightmare:sky_enjoyer", "trnightmare:insensitivity", "trnightmare:durability", "trnightmare:food_lover" | Permitted Laguna Skills. |
+| `Laguna.swordSaintEpAcquirement` | 100,000 | EP obtainment cost for Laguna Sword Saint. |
+| `Laguna.phoenixEpAcquirement` | 100,000 | EP obtainment cost for Laguna Phoenix. |
+| `Laguna.deathGodEpAcquirement` | 500,000 | EP obtainment cost for Laguna Death God ultimate. |
+| `Laguna.deathGodLearningCost` | 2,000 | Learning cost for Laguna Death God. |
+| `Laguna.phoenixNextEpAcquirement` | 250,000 | EP obtainment cost for Laguna Phoenix Next ultimate. |
+| `Laguna.phoenixNextLearningCost` | 2,000 | Learning cost for Laguna Phoenix Next. |
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/ultimate-skills/phoenix/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/ultimate-skills/phoenix/)</sub>

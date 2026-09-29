@@ -1,0 +1,22 @@
+# Kijin
+
+<small>[TR: Nightmares](TR-Nightmares) &rsaquo; [Mobs](TR-Nightmares-Mobs) &rsaquo; Other</small>
+
+<div class="infobox">
+
+| | |
+|---|---|
+| **ID** | `trnightmare:kijin` |
+| **Health** | maxHp |
+| **Attack damage** | attack |
+| **Speed** | speed |
+| **Follow range** | 48 |
+| **Knockback resistance** | 0.2 |
+| **Magicule (EP)** | 5,000 - 5,000 |
+| **Aura** | 5,000 - 5,000 |
+| **Spiritual health** | 160 |
+
+</div>
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/kijin/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/kijin/)</sub>

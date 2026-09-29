@@ -1,0 +1,38 @@
+# Pure Magisteel Boots
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Items](Tensura-Reincarnated-Items) &rsaquo; [Armor](Tensura-Reincarnated-Armor)</small>
+
+<div class="infobox">
+
+![Pure Magisteel Boots](assets/icons/tensura/item/pure_magisteel_boots.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:pure_magisteel_boots` |
+| **Category** | Armor |
+| **Fire resistant** | Yes |
+| **Gear EP** | 52,000 - 225,000 |
+| **Evolves into** | [Adamantite Boots](Adamantite-Boots-(Tensura-Reincarnated)) |
+
+</div>
+
+## Obtaining
+
+### Recipes
+
+**Smithing Bench** &rarr; ![](assets/icons/tensura/item/pure_magisteel_boots.png) [Pure Magisteel Boots](Pure-Magisteel-Boots-(Tensura-Reincarnated))
+
+Ingredients: ![](assets/icons/tensura/item/pure_magisteel_ingot.png) [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)) x4
+
+Requires schematic: ![](assets/icons/tensura/item/pure_magisteel_gear_schematic.png) [Pure Magisteel Gear Schematic](Pure-Magisteel-Gear-Schematic-(Tensura-Reincarnated))
+
+## Used in
+
+[Pure Magisteel Nugget](Pure-Magisteel-Nugget-(Tensura-Reincarnated)), [Pure Magisteel Bone Golem](Pure-Magisteel-Bone-Golem-(Tensura-Reincarnated))
+
+## Tags
+
+`minecraft:foot_armor`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/armor/pure-magisteel-boots/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/armor/pure-magisteel-boots/)</sub>

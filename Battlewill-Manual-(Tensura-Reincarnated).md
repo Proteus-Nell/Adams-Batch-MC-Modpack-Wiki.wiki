@@ -1,0 +1,39 @@
+# Battlewill Manual
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Items](Tensura-Reincarnated-Items) &rsaquo; [Books &amp; Scrolls](Tensura-Reincarnated-Books-and-Scrolls)</small>
+
+<div class="infobox">
+
+![Battlewill Manual](assets/icons/tensura/item/battlewill_manual.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:battlewill_manual` |
+| **Category** | Books &amp; Scrolls |
+| **Stack size** | 1 |
+| **Rarity** | Rare |
+| **Fire resistant** | Yes |
+
+</div>
+
+## Obtaining
+
+### Loot
+
+| Source | Count | Chance | Notes |
+|---|---|---|---|
+| Chest: Dwarf Library (`tensura:chests/dwarf_library`) | 1 | 20% |  |
+| Chest: Dwarf Dojo (`tensura:chests/dwarf_dojo`) | 1 | 19% |  |
+| Chest: Dwarf Dojo (`tensura:chests/dwarf_dojo`) | 1 | 9.4% |  |
+| Chest: Dwarf Dojo (`tensura:chests/dwarf_dojo`) | 1 | 9.4% |  |
+| Chest: Lizardman Bedroom (`tensura:chests/lizardman_bedroom`) | 1 | 5.7% |  |
+| Chest: Dwarf Dojo (`tensura:chests/dwarf_dojo`) | 1 | 4.7% |  |
+| Archaeology: Ant Nest | 1 | 2.4% |  |
+| Chest: Dwarf Dojo (`tensura:chests/dwarf_dojo`) | 1 | 0.94% |  |
+
+## Tags
+
+`minecraft:bookshelf_books`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/books-scrolls/battlewill-manual/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/books-scrolls/battlewill-manual/)</sub>

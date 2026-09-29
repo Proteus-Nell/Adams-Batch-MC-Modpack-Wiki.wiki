@@ -1,0 +1,112 @@
+# Angel
+
+<small>[Ascension](Ascension) &rsaquo; [Races](Ascension-Races)</small>
+
+<div class="infobox">
+
+| | |
+|---|---|
+| **ID** | `ascension:angel` |
+| **Difficulty** | Hard |
+| **Alignment** | Holy |
+| **Aura** | 300 - 600 |
+| **Magicule** | 1,500 - 2,500 |
+| **Health bonus** | 10 |
+| **Spiritual health bonus** | 5 |
+| **Attack damage bonus** | 0 |
+| **Movement speed bonus** | 0 |
+
+</div>
+
+> A winged being of holy light. The first step on the angelic path.
+
+## Evolution
+
+- **Evolves into:** [Archangel](Archangel-(Ascension))
+- **Default evolution:** [Archangel](Archangel-(Ascension))
+- **On awakening (True Demon Lord / True Hero):** [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated))
+- **During the Harvest Festival:** [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated))
+
+### Evolution tree
+
+```mermaid
+flowchart LR
+  r0["Angel"]
+  r1["Archangel"]
+  r2["Chaotic Deity"]
+  r3["Cosmic Deity"]
+  r4["Divine Angel"]
+  r5["Fallen Angel"]
+  r6["Seraphim"]
+  r7["Divine Bird"]
+  r8["Harpy"]
+  r9["Harpy Queen"]
+  r10["Spirit Bird"]
+  r0 --> r1
+  r0 --> r9
+  r0 --> r10
+  r1 --> r6
+  r1 --> r9
+  r1 --> r10
+  r4 --> r3
+  r5 --> r2
+  r6 --> r4
+  r6 --> r5
+  r8 --> r9
+  r8 --> r10
+  r9 --> r10
+  r10 --> r7
+```
+
+## Intrinsic skills
+
+Granted automatically when you become this race.
+
+- ![](assets/icons/tensura/skill/light_transform.png) [Light Transform](Light-Transform-(Tensura-Reincarnated))
+
+## Learnable skills
+
+This race can learn these skills through training.
+
+- ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/gravity_flight.png) [Gravity Flight](Gravity-Flight-(Tensura-Reincarnated))
+
+## Attribute modifiers
+
+| Attribute | Amount | Operation |
+|---|---|---|
+| Safe Fall Distance | 3 | add |
+| Scale | 0 | add |
+| Max Health | 10 | add |
+| Max Spiritual Health | 5 | add |
+| Attack Damage | 0 | add |
+| Attack Speed | 0 | add |
+| Knockback Resistance | 0 | add |
+| Movement Speed | 0 | add |
+| Swim Speed Multiplier | 0 | add |
+
+## Stats (config defaults)
+
+Set in [`config/tensura/race/harpy_config.toml`](Tensura-Reincarnated-config-harpy_config).
+
+| Option | Default | Description |
+|---|---|---|
+| `Harpy.safeFalling` | 3 | Bonus Safe Falling distance. |
+| `Harpy.minAura` | 300 | Minimal aura. |
+| `Harpy.maxAura` | 600 | Maximum aura. |
+| `Harpy.minMagicule` | 1,500 | Minimal magicule. |
+| `Harpy.maxMagicule` | 2,500 | Maximum magicule. |
+| `Harpy.size` | 0 | Bonus Size. |
+| `Harpy.maxHealth` | 10 | Bonus Max Health. |
+| `Harpy.maxSpiritualHealth` | 5 | Bonus Max Spiritual Health. |
+| `Harpy.attack` | 0 | Bonus Attack Damage. |
+| `Harpy.attackSpeed` | 0 | Bonus Attack Speed. |
+| `Harpy.knockbackResistance` | 0 | Bonus Knockback Resistance. |
+| `Harpy.movementSpeed` | 0 | Bonus Movement Speed. |
+| `Harpy.swimSpeed` | 0 | Bonus Swimming Speed Multiplier. |
+| `Harpy.safeFalling` | 3 | Bonus Safe Falling distance. |
+| `Harpy.flightBoost` | 0.75 | Flight Upward Boost Power. |
+| `Harpy.flightCooldown` | 3 | Flight Boost Cooldown. |
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/ascension/races/angel/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/ascension/races/angel/)</sub>

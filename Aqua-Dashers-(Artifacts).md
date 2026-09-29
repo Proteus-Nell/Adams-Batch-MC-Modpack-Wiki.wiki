@@ -1,0 +1,39 @@
+# Aqua-Dashers
+
+<small>[Artifacts](Artifacts) &rsaquo; [Items](Artifacts-Items) &rsaquo; [Feet](Artifacts-Feet)</small>
+
+<div class="infobox">
+
+![Aqua-Dashers](assets/icons/artifacts/item/aqua_dashers.png)
+
+| | |
+|---|---|
+| **ID** | `artifacts:aqua_dashers` |
+| **Category** | Feet |
+| **Curio slot** | Feet |
+
+</div>
+
+## Obtaining
+
+### Loot
+
+| Source | Count | Chance | Notes |
+|---|---|---|---|
+| `artifacts:items/aqua_dashers` | 1 | 50% | config value |
+
+## Config
+
+Set in [`config/artifacts/items.toml`](Artifacts-config-items).
+
+| Option | Default | Description |
+|---|---|---|
+| `aqua_dashers.generateAsLoot` | true | Whether this item can be found in structures or drop from entities |
+| `aqua_dashers.enabled` | true | Whether the Aqua-Dashers allow the wearer to sprint on water |
+
+## Tags
+
+`artifacts:artifacts`, `artifacts:slot/feet`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/artifacts/items/feet/aqua-dashers/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/artifacts/items/feet/aqua-dashers/)</sub>

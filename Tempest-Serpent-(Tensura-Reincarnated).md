@@ -1,0 +1,19 @@
+# Tempest Serpent
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+
+<div class="infobox">
+
+| | |
+|---|---|
+| **ID** | `tensura:tempest_serpent_body` |
+| **Spawn egg** |  Tempest Serpent Spawn Egg |
+
+</div>
+
+## Tags
+
+`minecraft:can_breathe_under_water`, `minecraft:fall_damage_immune`, `tensura:cold_blooded`, `tensura:hostile_monster`, `tensura:no_charisma`, `tensura:no_current_ep_drain`, `tensura:no_max_ep_plunder`, `tensura:no_skill_plunder`, `tensura:no_spiritual_damage`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/mobs/tempest-serpent-body/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/mobs/tempest-serpent-body/)</sub>

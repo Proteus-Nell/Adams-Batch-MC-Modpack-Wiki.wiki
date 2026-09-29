@@ -1,0 +1,22 @@
+# Harpy Queen
+
+<small>[TR: Nightmares](TR-Nightmares) &rsaquo; [Mobs](TR-Nightmares-Mobs) &rsaquo; Other</small>
+
+<div class="infobox">
+
+| | |
+|---|---|
+| **ID** | `trnightmare:harpy_queen` |
+| **Health** | maxHp |
+| **Attack damage** | attack |
+| **Speed** | speed |
+| **Follow range** | 48 |
+| **Knockback resistance** | 0.1 |
+| **Magicule (EP)** | 150,000 - 150,000 |
+| **Aura** | 150,000 - 150,000 |
+| **Spiritual health** | 450 |
+
+</div>
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/harpy-queen/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/harpy-queen/)</sub>

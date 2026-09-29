@@ -1,0 +1,52 @@
+# Palm Wood
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Blocks](Tensura-Reincarnated-Blocks)</small>
+
+<div class="infobox">
+
+![Palm Wood](assets/icons/tensura/item/palm_wood.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:palm_wood` |
+| **Tool** | Axe |
+
+</div>
+
+## Drops
+
+| Item | Count | Chance | Notes |
+|---|---|---|---|
+| ![](assets/icons/tensura/item/palm_wood.png) [Palm Wood](Palm-Wood-(Tensura-Reincarnated)) | 1 | 100% |  |
+
+## Obtaining
+
+### Recipes
+
+**Crafting (shaped)** &rarr; ![](assets/icons/tensura/item/palm_wood.png) [Palm Wood](Palm-Wood-(Tensura-Reincarnated)) x3
+
+<div class="recipe">
+
+| | |
+|---|---|
+| ![](assets/icons/tensura/item/palm_log.png) [Palm Log](Palm-Log-(Tensura-Reincarnated)) | ![](assets/icons/tensura/item/palm_log.png) [Palm Log](Palm-Log-(Tensura-Reincarnated)) |
+| ![](assets/icons/tensura/item/palm_log.png) [Palm Log](Palm-Log-(Tensura-Reincarnated)) | ![](assets/icons/tensura/item/palm_log.png) [Palm Log](Palm-Log-(Tensura-Reincarnated)) |
+
+</div>
+
+### Loot
+
+| Source | Count | Chance | Notes |
+|---|---|---|---|
+| Breaking [Palm Wood](Palm-Wood-(Tensura-Reincarnated)) | 1 | 100% |  |
+
+## Used in
+
+[Bowl](https://minecraft.wiki/w/Bowl), [Ladder](https://minecraft.wiki/w/Ladder), [Palm Button](Palm-Button-(Tensura-Reincarnated)), [Palm Fence](Palm-Fence-(Tensura-Reincarnated)), [Palm Planks](Palm-Planks-(Tensura-Reincarnated)), [Palm Slab](Palm-Slab-(Tensura-Reincarnated)), [Palm Stairs](Palm-Stairs-(Tensura-Reincarnated)), [Stick](https://minecraft.wiki/w/Stick)
+
+## Tags
+
+`minecraft:logs`, `minecraft:logs_that_burn`, `minecraft:mineable/axe`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/palm-wood/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/palm-wood/)</sub>

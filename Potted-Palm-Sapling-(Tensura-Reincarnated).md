@@ -1,0 +1,23 @@
+# Potted Palm Sapling
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Blocks](Tensura-Reincarnated-Blocks)</small>
+
+<div class="infobox">
+
+![Potted Palm Sapling](assets/icons/tensura/block/potted_palm_sapling.png)
+
+| | |
+|---|---|
+| **ID** | `tensura:potted_palm_sapling` |
+
+</div>
+
+## Drops
+
+| Item | Count | Chance | Notes |
+|---|---|---|---|
+|  [Flower Pot](https://minecraft.wiki/w/Flower_Pot) | 1 | 100% |  |
+| ![](assets/icons/tensura/item/palm_sapling.png) [Palm Sapling](Palm-Sapling-(Tensura-Reincarnated)) | 1 | 100% |  |
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/potted-palm-sapling/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/blocks/potted-palm-sapling/)</sub>

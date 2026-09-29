@@ -1,0 +1,70 @@
+# The Arrogance of Chaos
+
+<small>[EnigmaticLegacy+](EnigmaticLegacy-Plus) &rsaquo; [Items](EnigmaticLegacy-Plus-Items) &rsaquo; [Tools](EnigmaticLegacy-Plus-Tools)</small>
+
+<div class="infobox">
+
+![The Arrogance of Chaos](assets/icons/enigmaticlegacyplus/item/chaos_elytra.png)
+
+| | |
+|---|---|
+| **ID** | `enigmaticlegacyplus:chaos_elytra` |
+| **Category** | Tools |
+| **Durability** | 3,248 |
+| **Rarity** | Epic |
+| **Fire resistant** | Yes |
+| **Curio slot** | Back |
+
+</div>
+
+## Description
+
+Hold jump key while flying to continuously
+
+accelerate forward. Elytra is damaged
+
+faster when accelerating.
+
+Reduce ? of damage from back.
+
+When accelerating vertically towards
+
+the ground, it will cause range damage.
+
+Abyss Boost:
+
+- Improves all aspects of this item.
+
+## Obtaining
+
+### Recipes
+
+**Crafting (cursed)** &rarr; ![](assets/icons/enigmaticlegacyplus/item/chaos_elytra.png) [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus))
+
+<div class="recipe">
+
+| | | |
+|---|---|---|
+| ![](assets/icons/enigmaticlegacyplus/item/cosmic_heart.png) [Heart of the Cosmos](Heart-of-the-Cosmos-(EnigmaticLegacy-Plus)) | ![](assets/icons/enigmaticlegacyplus/item/abyssal_heart.png) [Heart of the Abyss](Heart-of-the-Abyss-(EnigmaticLegacy-Plus)) | ![](assets/icons/enigmaticlegacyplus/item/cosmic_heart.png) [Heart of the Cosmos](Heart-of-the-Cosmos-(EnigmaticLegacy-Plus)) |
+| ![](assets/icons/enigmaticlegacyplus/item/evil_ingot.png) [Nefarious Ingot](Nefarious-Ingot-(EnigmaticLegacy-Plus)) |  [Elytra](https://minecraft.wiki/w/Elytra) | ![](assets/icons/enigmaticlegacyplus/item/evil_ingot.png) [Nefarious Ingot](Nefarious-Ingot-(EnigmaticLegacy-Plus)) |
+| ![](assets/icons/enigmaticlegacyplus/item/evil_essence.png) [Nefarious Essence](Nefarious-Essence-(EnigmaticLegacy-Plus)) | ![](assets/icons/enigmaticlegacyplus/item/void_pearl.png) [Pearl of the Void](Pearl-of-the-Void-(EnigmaticLegacy-Plus)) | ![](assets/icons/enigmaticlegacyplus/item/evil_essence.png) [Nefarious Essence](Nefarious-Essence-(EnigmaticLegacy-Plus)) |
+
+</div>
+
+## Config
+
+Set in [`serverconfig/enigmaticlegacyplus-server.toml`](EnigmaticLegacy-Plus-config-enigmaticlegacyplus-server).
+
+| Option | Default | Description |
+|---|---|---|
+| `chaosElytra.specialDamageResistance` | 80 (0 to 100) |  |
+| `chaosElytra.flyingSpeedModifier` | 0.8 (0.5 to 5) |  |
+| `chaosElytra.descendingPowerModifier` | 1.6 (1 to 10) |  |
+| `chaosElytra.descendingCooldown` | 500 (200 to 1,200) |  |
+
+## Tags
+
+`curios:back`, `enigmaticlegacyplus:abyssal_items`, `enigmaticlegacyplus:armor_check_exclusions`, `minecraft:enchantable/durability`, `minecraft:enchantable/equippable`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/tools/chaos-elytra/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/tools/chaos-elytra/)</sub>

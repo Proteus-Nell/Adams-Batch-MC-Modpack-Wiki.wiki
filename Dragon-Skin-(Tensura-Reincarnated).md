@@ -1,0 +1,72 @@
+# Dragon Skin
+
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Abilities](Tensura-Reincarnated-Abilities) &rsaquo; [Intrinsic Skills](Tensura-Reincarnated-Intrinsic-Skills)</small>
+
+<div class="infobox">
+
+![Dragon Skin](assets/icons/tensura/skill/dragon_skin.png)
+
+| | |
+|---|---|
+| **Type** | Intrinsic Skill |
+| **ID** | `tensura:dragon_skin` |
+| **Activation** | Toggle |
+
+</div>
+
+> Transform your skin into scales which become tougher as you gain more EP.
+
+## How it works
+
+- Can be toggled on and off
+- Has a continuous (per-tick) effect
+
+### Attribute changes
+
+| Attribute | Amount | Operation |
+|---|---|---|
+| armor | ulate armor | add |
+| toughness | ulate toughness | add |
+
+## Obtaining
+
+- Intrinsic skill of: [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)), [Divine Dragon](Divine-Dragon-(Tensura-Reincarnated)), [Lesser Dragon](Lesser-Dragon-(TR-Nightmares)), [Medium Dragon](Medium-Dragon-(TR-Nightmares)), [Arch Dragon](Arch-Dragon-(TR-Nightmares)), [Element Dragon](Element-Dragon-(TR-Nightmares)), [Dragon Lord](Dragon-Lord-(TR-Nightmares)), [Divine Dragon Lord](Divine-Dragon-Lord-(TR-Nightmares)), [Lesser Daemonic Dragon](Lesser-Daemonic-Dragon-(TR-Nightmares)), [Medium Daemonic Dragon](Medium-Daemonic-Dragon-(TR-Nightmares)), [Arch Daemonic Dragon](Arch-Daemonic-Dragon-(TR-Nightmares)), [Daemonic Dragon Lord](Daemonic-Dragon-Lord-(TR-Nightmares)), [Devil Dragon Lord](Devil-Dragon-Lord-(TR-Nightmares)), [Lesser Holy Dragon](Lesser-Holy-Dragon-(TR-Nightmares)), [Medium Holy Dragon](Medium-Holy-Dragon-(TR-Nightmares)), [Saint Dragon](Saint-Dragon-(TR-Nightmares)), [Heavenly Dragon](Heavenly-Dragon-(TR-Nightmares)), [Divine Heavenly Dragon](Divine-Heavenly-Dragon-(TR-Nightmares)), [Lesser Nether Dragon](Lesser-Nether-Dragon-(TR-Nightmares)), [Medium Nether Dragon](Medium-Nether-Dragon-(TR-Nightmares)), [Scrap Dragon](Scrap-Dragon-(TR-Nightmares)), [Netherite Dragon](Netherite-Dragon-(TR-Nightmares)), [Divine Netherite Dragon](Divine-Netherite-Dragon-(TR-Nightmares)), [Lesser Ender Dragon](Lesser-Ender-Dragon-(TR-Nightmares)), [Medium Ender Dragon](Medium-Ender-Dragon-(TR-Nightmares)), [Ender Dragon Prince](Ender-Dragon-Prince-(TR-Nightmares)), [Void Dragon](Void-Dragon-(TR-Nightmares)), [Divine Void Dragon](Divine-Void-Dragon-(TR-Nightmares)), [Lesser Zombie Dragon](Lesser-Zombie-Dragon-(TR-Nightmares)), [Medium Zombie Dragon](Medium-Zombie-Dragon-(TR-Nightmares)), [Death Dragon](Death-Dragon-(TR-Nightmares)), [Gehenna Dragon](Gehenna-Dragon-(TR-Nightmares)), [Divine Gehenna Dragon](Divine-Gehenna-Dragon-(TR-Nightmares)), [Lesser Thrall Dragon](Lesser-Thrall-Dragon-(TR-Nightmares)), [Greater Thrall Dragon](Greater-Thrall-Dragon-(TR-Nightmares)), [Vampiric Dragon](Vampiric-Dragon-(TR-Nightmares)), [Vampiric Dragon Lord](Vampiric-Dragon-Lord-(TR-Nightmares)), [Divine Vampiric Dragon Lord](Divine-Vampiric-Dragon-Lord-(TR-Nightmares)), [High Class Saiyan](High-Class-Saiyan-(Elite-Tensura)), [Divine Saiyan](Divine-Saiyan-(Elite-Tensura)), [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)), [Corrupted Dragon](Corrupted-Dragon-(Ascension)), [Cursed Dragon](Cursed-Dragon-(Ascension)), [Demonic Dragon](Demonic-Dragon-(Ascension)), [Demon Dragon God](Demon-Dragon-God-(Ascension))
+- Listed in the `intrinsicPool` config option (config/nightmare/race/chimera_config.toml): List of intrinsic skills Lesser Chimera can randomly receive.
+- Listed in the `intrinsicPool` config option (config/nightmare/race/chimera_config.toml): List of intrinsic skills Greater Chimera can randomly receive.
+- Listed in the `intrinsicPool` config option (config/nightmare/race/chimera_config.toml): List of intrinsic skills Golden Chimera can randomly receive.
+- Listed in the `intrinsicPool` config option (config/nightmare/race/chimera_config.toml): List of intrinsic skills Chimera Lord can randomly receive.
+- Listed in the `intrinsicPool` config option (config/nightmare/race/chimera_config.toml): List of intrinsic skills Divine Chimera can randomly receive.
+- Listed in the `intrinsicSkills` config option (config/nightmare/race/axolotl/axolotl_config.toml): List of skills obtained by this race.
+- Listed in the `intrinsicSkills` config option (config/mysticism/race/wyrm_config.toml): The list of intrinsic skills that the race gets.
+
+## Related
+
+- **Referenced by:** [Crocodile Skin](Crocodile-Skin-(Elite-Tensura)), [Exoskeleton](Exoskeleton-(Tensura-Mysticism)), [Dragon Slayer](Dragon-Slayer-(Ascension))
+
+## Stats (config defaults)
+
+Set in [`config/tensura/ability/skill/intrinsic_config.toml`](Tensura-Reincarnated-config-intrinsic_config).
+
+| Option | Default | Description |
+|---|---|---|
+| `DragonSkin.hihiirokaneEP` | 800,000 | The amount of EP needed for Hihi'irokane Armor's stats. |
+| `DragonSkin.adamantiteEP` | 400,000 | The amount of EP needed for Adamantite Armor's stats. |
+| `DragonSkin.magisteelEP` | 50,000 | The amount of EP needed for Pure Magisteel Armor's stats. |
+
+Set in [`config/tensura/ability/ability_config.toml`](Tensura-Reincarnated-config-ability_config).
+
+| Option | Default | Description |
+|---|---|---|
+| `Mastery.masteryActivateTime` | 10 | How many time the user need to activate some passive abilities (tick/on attack) to gain a mastery point for holding abilities. |
+| `Mastery.masteryPoint` | 1 | The base value of how many mastery points the player gains when using an ability - Only applies for new players when changed cus this is an attribute. |
+| `Mastery.masteryHitMultiplier` | 2 | The multiplier of mastery point the player gains when the ability hit a target. |
+| `Mastery.masteryKillMultiplier` | 2 | The multiplier of mastery point the player gains when the ability kills a target. |
+| `Mastery.masteryHoldTick` | 60 | How long in tick the user need to hold down an ability to gain a mastery point for holding abilities. |
+| `Mastery.masteryActivateTime` | 10 | How many time the user need to activate some passive abilities (tick/on attack) to gain a mastery point for holding abilities. |
+
+## Tags
+
+`tensura:skills/intrinsic_skills`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/abilities/intrinsic-skills/dragon-skin/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/abilities/intrinsic-skills/dragon-skin/)</sub>

@@ -1,0 +1,39 @@
+# Divine Protection of Judgement
+
+<small>[TR: Nightmares](TR-Nightmares) &rsaquo; [Abilities](TR-Nightmares-Abilities) &rsaquo; [Extra Skills](TR-Nightmares-Extra-Skills)</small>
+
+<div class="infobox">
+
+![Divine Protection of Judgement](assets/icons/trnightmare/skill/critical_blessing.png)
+
+| | |
+|---|---|
+| **Type** | Extra Skill |
+| **ID** | `trnightmare:judgement_blessing` |
+| **Activation** | Passive |
+
+</div>
+
+> An analysis blessing that continuously grants appraisal powerful enough to read up to roughly 10x the user’s EP while in-slot.
+
+## How it works
+
+- Has a continuous (per-tick) effect
+- Does something when first learned
+
+## Obtaining
+
+- Listed in the `allowedSkills` config option (config/nightmare/ability/skill/nightmare_unique.toml): Permitted Laguna Skills.
+- Listed in the `skillTheftBlacklist` config option (config/nightmare/ability/skill/nightmare_ult.toml): Skill IDs that Mammon cannot copy or steal.
+- Listed in the `allowedBlessings` config option (config/nightmare/ability/skill/nightmare_ult.toml): Permitted Divine Protection skills for Astraea menus and sub-skill creation.
+
+## Related
+
+- **Related skills:** [Analytical Appraisal](Analytical-Appraisal-(Tensura-Reincarnated))
+
+## Tags
+
+`tensura:skills/no_plundering`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/judgement-blessing/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/judgement-blessing/)</sub>

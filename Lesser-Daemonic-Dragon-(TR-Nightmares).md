@@ -1,0 +1,308 @@
+# Lesser Daemonic Dragon
+
+<small>[TR: Nightmares](TR-Nightmares) &rsaquo; [Races](TR-Nightmares-Races)</small>
+
+<div class="infobox">
+
+| | |
+|---|---|
+| **ID** | `trnightmare:lesser_daemonic_dragon` |
+| **Difficulty** | Intermediate |
+| **Alignment** | Default |
+| **Aura** | 18,000 - 40,000 |
+| **Magicule** | 22,000 - 50,000 |
+| **Health bonus** | 90 |
+| **Spiritual health bonus** | 180 |
+| **Attack damage bonus** | 1.4 |
+| **Movement speed bonus** | 0.01 |
+| **EP to evolve into** | 160,000 |
+
+</div>
+
+## Evolution
+
+- **Evolves from:** [Lesser Dragon](Lesser-Dragon-(TR-Nightmares))
+- **Evolves into:** [Medium Daemonic Dragon](Medium-Daemonic-Dragon-(TR-Nightmares))
+- **Default evolution:** [Medium Daemonic Dragon](Medium-Daemonic-Dragon-(TR-Nightmares))
+
+### Requirements to evolve into Lesser Daemonic Dragon
+
+Each requirement adds its weight to the evolution progress bar; you can evolve at 100%.
+
+| Requirement | Weight |
+|---|---|
+| Reach Existence Points of 160,000 | 50% |
+| Consume 2 of [Daemon Essence](Daemon-Essence-(Tensura-Reincarnated)) | 50% |
+
+### Evolution tree
+
+```mermaid
+flowchart LR
+  r0["Arch Daemonic Dragon"]
+  r1["Arch Dragon"]
+  r2["Daemonic Dragon Lord"]
+  r3["Death Dragon"]
+  r4["Devil Dragon Lord"]
+  r5["Divine Dragon Lord"]
+  r6["Divine Gehenna Dragon"]
+  r7["Divine Heavenly Dragon"]
+  r8["Divine Netherite Dragon"]
+  r9["Divine Void Dragon"]
+  r10["Dragon Lord"]
+  r11["Element Dragon"]
+  r12["Ender Dragon Prince"]
+  r13["Gehenna Dragon"]
+  r14["Heavenly Dragon"]
+  r15["Lesser Daemonic Dragon"]
+  r16["Lesser Dragon"]
+  r17["Lesser Ender Dragon"]
+  r18["Lesser Holy Dragon"]
+  r19["Lesser Nether Dragon"]
+  r20["Lesser Zombie Dragon"]
+  r21["Medium Daemonic Dragon"]
+  r22["Medium Dragon"]
+  r23["Medium Ender Dragon"]
+  r24["Medium Holy Dragon"]
+  r25["Medium Nether Dragon"]
+  r26["Medium Zombie Dragon"]
+  r27["Netherite Dragon"]
+  r28["Saint Dragon"]
+  r29["Scrap Dragon"]
+  r30["Void Dragon"]
+  r0 --> r2
+  r1 --> r3
+  r1 --> r10
+  r1 --> r11
+  r2 --> r4
+  r3 --> r13
+  r5 --> r6
+  r10 --> r5
+  r10 --> r13
+  r11 --> r3
+  r11 --> r10
+  r12 --> r30
+  r13 --> r6
+  r14 --> r7
+  r15 --> r21
+  r16 --> r15
+  r16 --> r17
+  r16 --> r18
+  r16 --> r19
+  r16 --> r20
+  r16 --> r22
+  r17 --> r23
+  r18 --> r24
+  r19 --> r25
+  r20 --> r26
+  r21 --> r0
+  r22 --> r1
+  r22 --> r26
+  r23 --> r12
+  r24 --> r28
+  r25 --> r29
+  r26 --> r3
+  r27 --> r8
+  r28 --> r14
+  r29 --> r27
+  r30 --> r9
+```
+
+## Intrinsic skills
+
+Granted automatically when you become this race.
+
+- ![](assets/icons/tensura/skill/dragon_ear.png) [Dragon Ear](Dragon-Ear-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/dragon_eye.png) [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/dragon_skin.png) [Dragon Skin](Dragon-Skin-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/magic_resistance.png) [Magic Resistance](Magic-Resistance-(Tensura-Reincarnated))
+-  [Size Condense](Size-Condense-(TR-Nightmares))
+-  [Dragon's Possession](Dragon's-Possession-(TR-Nightmares))
+
+## Traits
+
+- Has creative-style flight
+
+## Attribute modifiers
+
+| Attribute | Amount | Operation |
+|---|---|---|
+| Scale | 0.25 | add |
+| Max Health | 90 | add |
+| Max Spiritual Health | 180 | add |
+| Attack Damage | 1.4 | add |
+| Attack Speed | 0.05 | add |
+| Knockback Resistance | 0.2 | add |
+| Movement Speed | 0.01 | add |
+| Swim Speed Multiplier | 0.05 | add |
+
+## Stats (config defaults)
+
+Set in [`config/nightmare/race/dragon_config.toml`](TR-Nightmares-config-dragon_config).
+
+| Option | Default | Description |
+|---|---|---|
+| `LesserDaemonicDragon.epRequirement` | 160,000 |  |
+| `LesserDaemonicDragon.minAura` | 18,000 |  |
+| `LesserDaemonicDragon.maxAura` | 40,000 |  |
+| `LesserDaemonicDragon.minMagicule` | 22,000 |  |
+| `LesserDaemonicDragon.maxMagicule` | 50,000 |  |
+| `LesserDaemonicDragon.size` | 0.25 |  |
+| `LesserDaemonicDragon.maxHealth` | 90 |  |
+| `LesserDaemonicDragon.maxSpiritualHealth` | 180 |  |
+| `LesserDaemonicDragon.attack` | 1.4 |  |
+| `LesserDaemonicDragon.attackSpeed` | 0.05 |  |
+| `LesserDaemonicDragon.knockbackResistance` | 0.2 |  |
+| `LesserDaemonicDragon.movementSpeed` | 0.01 |  |
+| `LesserDaemonicDragon.swimSpeed` | 0.05 |  |
+| `LesserDaemonicDragon.essenceRequirement` | 2 | Daemon Essence required to evolve into this tier. |
+| `LesserDragon.epRequirement` | 0 | EP requirement to evolve into this tier. |
+| `LesserDragon.minAura` | 5,000 |  |
+| `LesserDragon.maxAura` | 14,000 |  |
+| `LesserDragon.minMagicule` | 12,000 |  |
+| `LesserDragon.maxMagicule` | 32,000 |  |
+| `LesserDragon.size` | 0.2 |  |
+| `LesserDragon.maxHealth` | 45 |  |
+| `LesserDragon.maxSpiritualHealth` | 130 |  |
+| `LesserDragon.attack` | 1.8 |  |
+| `LesserDragon.attackSpeed` | 0.1 |  |
+| `LesserDragon.knockbackResistance` | 0.15 |  |
+| `LesserDragon.movementSpeed` | 0.01 |  |
+| `LesserDragon.swimSpeed` | 0.05 |  |
+| `LesserZombieDragon.epRequirement` | 0 | EP requirement to evolve into this tier. |
+| `LesserZombieDragon.minAura` | 6,000 |  |
+| `LesserZombieDragon.maxAura` | 12,000 |  |
+| `LesserZombieDragon.minMagicule` | 8,000 |  |
+| `LesserZombieDragon.maxMagicule` | 16,000 |  |
+| `LesserZombieDragon.size` | 0.2 |  |
+| `LesserZombieDragon.maxHealth` | 45 |  |
+| `LesserZombieDragon.maxSpiritualHealth` | 80 |  |
+| `LesserZombieDragon.attack` | 1 |  |
+| `LesserZombieDragon.attackSpeed` | -0.25 |  |
+| `LesserZombieDragon.knockbackResistance` | 0.2 |  |
+| `LesserZombieDragon.movementSpeed` | -0.005 |  |
+| `LesserZombieDragon.swimSpeed` | -0.05 |  |
+| `MediumDragon.epRequirement` | 160,000 |  |
+| `MediumDragon.minAura` | 40,000 |  |
+| `MediumDragon.maxAura` | 80,000 |  |
+| `MediumDragon.minMagicule` | 120,000 |  |
+| `MediumDragon.maxMagicule` | 160,000 |  |
+| `MediumDragon.size` | 0.35 |  |
+| `MediumDragon.maxHealth` | 170 |  |
+| `MediumDragon.maxSpiritualHealth` | 360 |  |
+| `MediumDragon.attack` | 1.2 |  |
+| `MediumDragon.attackSpeed` | 0 |  |
+| `MediumDragon.knockbackResistance` | 0.25 |  |
+| `MediumDragon.movementSpeed` | 0.015 |  |
+| `MediumDragon.swimSpeed` | 0.08 |  |
+| `MediumZombieDragon.epRequirement` | 100,000 |  |
+| `MediumZombieDragon.minAura` | 24,000 |  |
+| `MediumZombieDragon.maxAura` | 45,000 |  |
+| `MediumZombieDragon.minMagicule` | 35,000 |  |
+| `MediumZombieDragon.maxMagicule` | 70,000 |  |
+| `MediumZombieDragon.size` | 0.35 |  |
+| `MediumZombieDragon.maxHealth` | 90 |  |
+| `MediumZombieDragon.maxSpiritualHealth` | 340 |  |
+| `MediumZombieDragon.attack` | 1.6 |  |
+| `MediumZombieDragon.attackSpeed` | -0.1 |  |
+| `MediumZombieDragon.knockbackResistance` | 0.35 |  |
+| `MediumZombieDragon.movementSpeed` | 0 |  |
+| `MediumZombieDragon.swimSpeed` | -0.02 |  |
+| `ArchDragon.epRequirement` | 400,000 |  |
+| `ArchDragon.minAura` | 80,000 |  |
+| `ArchDragon.maxAura` | 150,000 |  |
+| `ArchDragon.minMagicule` | 250,000 |  |
+| `ArchDragon.maxMagicule` | 300,000 |  |
+| `ArchDragon.size` | 0.5 |  |
+| `ArchDragon.maxHealth` | 444 |  |
+| `ArchDragon.maxSpiritualHealth` | 888 |  |
+| `ArchDragon.attack` | 1.8 |  |
+| `ArchDragon.attackSpeed` | 0.1 |  |
+| `ArchDragon.knockbackResistance` | 0.35 |  |
+| `ArchDragon.movementSpeed` | 0.02 |  |
+| `ArchDragon.swimSpeed` | 0.12 |  |
+| `ElementDragon.epRequirement` | 800,000 |  |
+| `ElementDragon.minAura` | 180,000 |  |
+| `ElementDragon.maxAura` | 300,000 |  |
+| `ElementDragon.minMagicule` | 350,000 |  |
+| `ElementDragon.maxMagicule` | 600,000 |  |
+| `ElementDragon.size` | 0.65 |  |
+| `ElementDragon.maxHealth` | 777 |  |
+| `ElementDragon.maxSpiritualHealth` | 1,000 |  |
+| `ElementDragon.attack` | 2.3 |  |
+| `ElementDragon.attackSpeed` | 0.2 |  |
+| `ElementDragon.knockbackResistance` | 0.45 |  |
+| `ElementDragon.movementSpeed` | 0.025 |  |
+| `ElementDragon.swimSpeed` | 0.15 |  |
+| `ElementDragon.essenceRequirement` | 25 | Elemental Essence required to evolve into Element Dragon. |
+| `DeathDragon.epRequirement` | 400,000 |  |
+| `DeathDragon.minAura` | 90,000 |  |
+| `DeathDragon.maxAura` | 180,000 |  |
+| `DeathDragon.minMagicule` | 160,000 |  |
+| `DeathDragon.maxMagicule` | 320,000 |  |
+| `DeathDragon.size` | 0.55 |  |
+| `DeathDragon.maxHealth` | 370 |  |
+| `DeathDragon.maxSpiritualHealth` | 560 |  |
+| `DeathDragon.attack` | 2.2 |  |
+| `DeathDragon.attackSpeed` | 0 |  |
+| `DeathDragon.knockbackResistance` | 0.5 |  |
+| `DeathDragon.movementSpeed` | 0.01 |  |
+| `DeathDragon.swimSpeed` | 0 |  |
+| `DragonLord.epRequirement` | 800,000 |  |
+| `DragonLord.minAura` | 350,000 |  |
+| `DragonLord.maxAura` | 600,000 |  |
+| `DragonLord.minMagicule` | 700,000 |  |
+| `DragonLord.maxMagicule` | 1,200,000 |  |
+| `DragonLord.size` | 0.8 |  |
+| `DragonLord.maxHealth` | 800 |  |
+| `DragonLord.maxSpiritualHealth` | 1,150 |  |
+| `DragonLord.attack` | 2.8 |  |
+| `DragonLord.attackSpeed` | 0.25 |  |
+| `DragonLord.knockbackResistance` | 0.6 |  |
+| `DragonLord.movementSpeed` | 0.03 |  |
+| `DragonLord.swimSpeed` | 0.2 |  |
+| `GehennaDragon.epRequirement` | 800,000 |  |
+| `GehennaDragon.minAura` | 380,000 |  |
+| `GehennaDragon.maxAura` | 680,000 |  |
+| `GehennaDragon.minMagicule` | 700,000 |  |
+| `GehennaDragon.maxMagicule` | 1,300,000 |  |
+| `GehennaDragon.size` | 0.85 |  |
+| `GehennaDragon.maxHealth` | 740 |  |
+| `GehennaDragon.maxSpiritualHealth` | 2,520 |  |
+| `GehennaDragon.attack` | 3 |  |
+| `GehennaDragon.attackSpeed` | 0.1 |  |
+| `GehennaDragon.knockbackResistance` | 0.7 |  |
+| `GehennaDragon.movementSpeed` | 0.02 |  |
+| `GehennaDragon.swimSpeed` | 0.05 |  |
+| `DivineDragonLord.epRequirement` | 2,000,000 |  |
+| `DivineDragonLord.minAura` | 800,000 |  |
+| `DivineDragonLord.maxAura` | 1,500,000 |  |
+| `DivineDragonLord.minMagicule` | 1,500,000 |  |
+| `DivineDragonLord.maxMagicule` | 3,000,000 |  |
+| `DivineDragonLord.size` | 1 |  |
+| `DivineDragonLord.maxHealth` | 990 |  |
+| `DivineDragonLord.maxSpiritualHealth` | 8,100 |  |
+| `DivineDragonLord.attack` | 3.5 |  |
+| `DivineDragonLord.attackSpeed` | 0.35 |  |
+| `DivineDragonLord.knockbackResistance` | 0.8 |  |
+| `DivineDragonLord.movementSpeed` | 0.035 |  |
+| `DivineDragonLord.swimSpeed` | 0.25 |  |
+| `DivineGehennaDragon.epRequirement` | 2,100,000 |  |
+| `DivineGehennaDragon.minAura` | 900,000 |  |
+| `DivineGehennaDragon.maxAura` | 1,700,000 |  |
+| `DivineGehennaDragon.minMagicule` | 1,700,000 |  |
+| `DivineGehennaDragon.maxMagicule` | 3,200,000 |  |
+| `DivineGehennaDragon.size` | 1.05 |  |
+| `DivineGehennaDragon.maxHealth` | 900 |  |
+| `DivineGehennaDragon.maxSpiritualHealth` | 7,850 |  |
+| `DivineGehennaDragon.attack` | 3.8 |  |
+| `DivineGehennaDragon.attackSpeed` | 0.2 |  |
+| `DivineGehennaDragon.knockbackResistance` | 0.9 |  |
+| `DivineGehennaDragon.movementSpeed` | 0.03 |  |
+| `DivineGehennaDragon.swimSpeed` | 0.1 |  |
+
+## Tags
+
+`tensura:races/has_creative_flight`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/races/lesser-daemonic-dragon/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/races/lesser-daemonic-dragon/)</sub>

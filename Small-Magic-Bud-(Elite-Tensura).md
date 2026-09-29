@@ -1,0 +1,22 @@
+# Small Magic Bud
+
+<small>[Elite Tensura](Elite-Tensura) &rsaquo; [Blocks](Elite-Tensura-Blocks)</small>
+
+<div class="infobox">
+
+![Small Magic Bud](assets/icons/elitetensura/block/magic_ore_small_bud.png)
+
+| | |
+|---|---|
+| **ID** | `elitetensura:magic_ore_small_bud` |
+| **Tool** | Pickaxe |
+| **Tool tier** | Stone |
+
+</div>
+
+## Tags
+
+`minecraft:mineable/pickaxe`, `minecraft:needs_stone_tool`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/blocks/magic-ore-small-bud/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/blocks/magic-ore-small-bud/)</sub>

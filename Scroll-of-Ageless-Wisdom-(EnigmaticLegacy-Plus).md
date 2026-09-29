@@ -1,0 +1,89 @@
+# Scroll of Ageless Wisdom
+
+<small>[EnigmaticLegacy+](EnigmaticLegacy-Plus) &rsaquo; [Items](EnigmaticLegacy-Plus-Items) &rsaquo; [Scrolls](EnigmaticLegacy-Plus-Scrolls)</small>
+
+<div class="infobox">
+
+![Scroll of Ageless Wisdom](assets/icons/enigmaticlegacyplus/item/xp_scroll.png)
+
+| | |
+|---|---|
+| **ID** | `enigmaticlegacyplus:xp_scroll` |
+| **Category** | Scrolls |
+| **Rarity** | Uncommon |
+| **Curio slot** | Scroll |
+
+</div>
+
+## Description
+
+Deactivated
+
+Absorption
+
+Extraction
+
+Can store limitless amount of experience.
+
+Press Shift+Right-Click while holding it
+
+to toggle it active.
+
+Press Right-Click to switch modes.
+
+You can also use related keybind.
+
+In Absorption mode, it will consume your
+
+experience, while carried in scroll slot.
+
+In Extraction mode, this behavior is
+
+reversed, and the scroll transfers all
+
+stored experience back to you.
+
+While active, collects experience orbs
+
+within ? blocks radius.
+
+Mode: ?
+
+Stored Experience:
+
+? units, or ? levels
+
+Current Keybind: ?
+
+Arcane Scroll Active Ability
+
+## Obtaining
+
+### Recipes
+
+**Crafting (shaped)** &rarr; ![](assets/icons/enigmaticlegacyplus/item/xp_scroll.png) [Scroll of Ageless Wisdom](Scroll-of-Ageless-Wisdom-(EnigmaticLegacy-Plus))
+
+<div class="recipe">
+
+| | | |
+|---|---|---|
+|  [Experience Bottle](https://minecraft.wiki/w/Experience_Bottle) |  [Ender Eye](https://minecraft.wiki/w/Ender_Eye) |  [Experience Bottle](https://minecraft.wiki/w/Experience_Bottle) |
+|  [Ink Sac](https://minecraft.wiki/w/Ink_Sac) | ![](assets/icons/enigmaticlegacyplus/item/blank_scroll.png) [Blank Scroll](Blank-Scroll-(EnigmaticLegacy-Plus)) |  [Feather](https://minecraft.wiki/w/Feather) |
+|  [Experience Bottle](https://minecraft.wiki/w/Experience_Bottle) |  [Emerald](https://minecraft.wiki/w/Emerald) |  [Experience Bottle](https://minecraft.wiki/w/Experience_Bottle) |
+
+</div>
+
+## Config
+
+Set in [`serverconfig/enigmaticlegacyplus-server.toml`](EnigmaticLegacy-Plus-config-enigmaticlegacyplus-server).
+
+| Option | Default | Description |
+|---|---|---|
+| `xpScroll.magneticRange` | 16 (1 to 256) |  |
+
+## Tags
+
+`curios:scroll`
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/scrolls/xp-scroll/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/scrolls/xp-scroll/)</sub>

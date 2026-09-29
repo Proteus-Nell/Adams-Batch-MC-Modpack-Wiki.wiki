@@ -1,0 +1,33 @@
+# Exterminato
+
+<small>[EnigmaticLegacy+](EnigmaticLegacy-Plus) &rsaquo; [Items](EnigmaticLegacy-Plus-Items) &rsaquo; [Food](EnigmaticLegacy-Plus-Food)</small>
+
+<div class="infobox">
+
+![Exterminato](assets/icons/enigmaticlegacyplus/item/exterminato.png)
+
+| | |
+|---|---|
+| **ID** | `enigmaticlegacyplus:exterminato` |
+| **Category** | Food |
+
+</div>
+
+## Obtaining
+
+### Recipes
+
+**Crafting (shaped)** &rarr; ![](assets/icons/enigmaticlegacyplus/item/exterminato.png) [Exterminato](Exterminato-(EnigmaticLegacy-Plus))
+
+<div class="recipe">
+
+| | | |
+|---|---|---|
+|  [Blaze Powder](https://minecraft.wiki/w/Blaze_Powder) |  [Baked Potato](https://minecraft.wiki/w/Baked_Potato) |  [Blaze Powder](https://minecraft.wiki/w/Blaze_Powder) |
+|  [Baked Potato](https://minecraft.wiki/w/Baked_Potato) | ![](assets/icons/enigmaticlegacyplus/item/infernal_cinder.png) [Infernal Cinder](Infernal-Cinder-(EnigmaticLegacy-Plus)) |  [Baked Potato](https://minecraft.wiki/w/Baked_Potato) |
+|  [Blaze Powder](https://minecraft.wiki/w/Blaze_Powder) |  [Baked Potato](https://minecraft.wiki/w/Baked_Potato) |  [Blaze Powder](https://minecraft.wiki/w/Blaze_Powder) |
+
+</div>
+
+---
+<sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/food/exterminato/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/food/exterminato/)</sub>
