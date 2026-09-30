@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Adamantite Bone Golem](Adamantite-Bone-Golem-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [High Magisteel Bone Golem](High-Magisteel-Bone-Golem-(Tensura-Reincarnated)), [Hihi'irokane Bone Golem](Hihi'irokane-Bone-Golem-(Tensura-Reincarnated)), [Low Magisteel Bone Golem](Low-Magisteel-Bone-Golem-(Tensura-Reincarnated)) and 4 more. It is crafted and made at the Smithing Bench.
+
 ## Obtaining
 
 ### Recipes

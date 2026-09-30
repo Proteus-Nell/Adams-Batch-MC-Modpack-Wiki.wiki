@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Etherium Ingot](Etherium-Ingot-(EnigmaticLegacy-Plus)) packed into one block. Used to make [Etherium Ingot](Etherium-Ingot-(EnigmaticLegacy-Plus)) and [Etherium Core](Etherium-Core-(EnigmaticLegacy-Plus)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

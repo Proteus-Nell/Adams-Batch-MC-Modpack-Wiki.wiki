@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Enchanted Golden Apple](https://minecraft.wiki/w/Enchanted_Golden_Apple), [Skill Reset Scroll](Skill-Reset-Scroll-(Tensura-Reincarnated)), [Orichalcum Axe](Orichalcum-Axe-(Tensura-Reincarnated)), [Orichalcum Boots](Orichalcum-Boots-(Tensura-Reincarnated)), [Orichalcum Chestplate](Orichalcum-Chestplate-(Tensura-Reincarnated)), [Orichalcum Great Sword](Orichalcum-Great-Sword-(Tensura-Reincarnated)) and 15 more.
+
 ## Obtaining
 
 ### Loot

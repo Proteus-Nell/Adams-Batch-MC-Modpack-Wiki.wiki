@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Diamond Horse Armor](https://minecraft.wiki/w/Diamond_Horse_Armor), [Coin Pouch (B)](Coin-Pouch-(B)-(Tensura-Reincarnated)), [Dark Boots](Dark-Boots-(Tensura-Reincarnated)), [Dark Jacket](Dark-Jacket-(Tensura-Reincarnated)), [Dark Leggings](Dark-Leggings-(Tensura-Reincarnated)) and 6 more. It is dropped by [Basilisk](Basilisk-(Tensura-Reincarnated)) and [Unicorn](Unicorn-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

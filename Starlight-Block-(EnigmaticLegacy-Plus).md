@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Starlight Ingot](Starlight-Ingot-(EnigmaticLegacy-Plus)) packed into one block. Used to make [Starlight Ingot](Starlight-Ingot-(EnigmaticLegacy-Plus)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

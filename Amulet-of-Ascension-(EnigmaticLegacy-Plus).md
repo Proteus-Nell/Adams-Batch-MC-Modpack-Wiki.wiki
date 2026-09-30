@@ -36,6 +36,10 @@ lost memories...
 
 Name is engraved upon it: ?
 
+## What it does
+
+Used to make [The Testament of Contempt](The-Testament-of-Contempt-(EnigmaticLegacy-Plus)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

@@ -1,24 +1,33 @@
 # Horned Rabbit
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:horned_rabbit` |
+| **Type** | Monster |
+| **Health** | 20 |
+| **Attack damage** | 10 |
+| **Speed** | 0.3 |
 | **Magicule (EP)** | 2,000 - 3,000 |
 | **Aura** | 1,000 - 3,000 |
 | **Spiritual health** | 50 |
+| **Hitbox** | 0.5 x 0.8 blocks |
 | **Spawn egg** |  [Horned Rabbit Spawn Egg](Horned-Rabbit-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **20** health, **10** attack damage and **2,000-3,000** magicule. Spawns naturally in Horned Rabbit Spawn. Drops [Monster Leather (C)](Monster-Leather-(C)-(Tensura-Reincarnated)), [Beast Horn](Beast-Horn-(Tensura-Reincarnated)) and [Rabbit Foot](https://minecraft.wiki/w/Rabbit_Foot).
 
 ## Spawning
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:horned_rabbit_spawn` | 20 | 1-2 |
+| Is Taiga, Cherry Grove | 20 | 1-2 |
 
 ## Drops
 

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Emblem of Bloodstained Valor](Emblem-of-Bloodstained-Valor-(EnigmaticLegacy-Plus)), [Scroll of a Thousand Curses](Scroll-of-a-Thousand-Curses-(EnigmaticLegacy-Plus)), [Unholy Stone](Unholy-Stone-(EnigmaticLegacy-Plus)), [Axe of Executioner](Axe-of-Executioner-(EnigmaticLegacy-Plus)), [Exterminato](Exterminato-(EnigmaticLegacy-Plus)) and 5 more. It is crafted, dropped by Blaze Addon and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

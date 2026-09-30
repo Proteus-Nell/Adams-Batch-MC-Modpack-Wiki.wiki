@@ -77,7 +77,7 @@
 - **Related skills:** [Gourmet](Gourmet-(Tensura-Reincarnated)), [Guardian](Guardian-(Tensura-Reincarnated))
 - **Effects:** [Guarded](Guarded-(Tensura-Reincarnated)), [Corrosion](Corrosion-(Tensura-Reincarnated))
 - **Items:** [Meat Crusher](Meat-Crusher-(Tensura-Reincarnated))
-- **Summons / entities:** Beelzebuth Mist
+- **Summons / entities:** Beelzebuth Mist, Chaos Eater
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

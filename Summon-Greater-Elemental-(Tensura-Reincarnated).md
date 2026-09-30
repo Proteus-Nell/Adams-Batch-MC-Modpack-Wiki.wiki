@@ -46,6 +46,10 @@
 - Innate to mobs: [Gazel Dwargo](Gazel-Dwargo-(Tensura-Reincarnated)), [Hinata Sakaguchi](Hinata-Sakaguchi-(Tensura-Reincarnated))
 - Removed and re-rolled when you change race
 
+## Related
+
+- **Summons / entities:** [War Gnome](War-Gnome-(Tensura-Reincarnated)), [Ifrit](Ifrit-(Tensura-Reincarnated-mob)), [Akash](Akash-(Tensura-Reincarnated)), [Undine](Undine-(Tensura-Reincarnated)), [Sylphide](Sylphide-(Tensura-Reincarnated))
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/magic/summoning_config.toml`](Tensura-Reincarnated-config-summoning_config).

@@ -27,6 +27,7 @@
 ## Related
 
 - **Related skills:** [Holy Magic Release](Holy-Magic-Release-(TR-Nightmares))
+- **Summons / entities:** Trnightmare
 
 ## Tags
 

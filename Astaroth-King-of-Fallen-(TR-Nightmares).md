@@ -65,6 +65,7 @@
 
 - **Related skills:** [Hand of Creation](Hand-of-Creation-(TR-Nightmares)), [Hand of Destruction](Hand-of-Destruction-(TR-Nightmares)), [｢ Astarte, Lord of Heaven ｣](Astarte-Lord-of-Heaven-(TR-Nightmares)), [｢ Belphegor, Lord of Sloth ｣](Belphegor-Lord-of-Sloth-(TR-Nightmares)), [Spiritual Attack Nullification](Spiritual-Attack-Nullification-(Tensura-Reincarnated)), [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Shadow Step](Shadow-Step-(Tensura-Reincarnated)), [Drowsiness](Drowsiness-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

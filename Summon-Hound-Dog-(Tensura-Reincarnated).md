@@ -30,6 +30,10 @@
 - Triggers when the held key is released
 - Triggers when one of your subordinates dies
 
+## Related
+
+- **Summons / entities:** [Hound Dog](Hound-Dog-(Tensura-Reincarnated))
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/magic/summoning_config.toml`](Tensura-Reincarnated-config-summoning_config).

@@ -47,7 +47,7 @@
 
 ## Related
 
-- **Related skills:** [Barrier](Barrier-(Tensura-Reincarnated-abilitie)), [Magic Barrier](Magic-Barrier-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Barrier](Barrier-(Tensura-Reincarnated)), [Magic Barrier](Magic-Barrier-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Physical Barrier](Physical-Barrier-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [High Magic Staff](High-Magic-Staff-(Tensura-Reincarnated)), [Low Magic Staff](Low-Magic-Staff-(Tensura-Reincarnated)), [Medium Magic Staff](Medium-Magic-Staff-(Tensura-Reincarnated)) and [Staff of Slime](Staff-of-Slime-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:schematics`

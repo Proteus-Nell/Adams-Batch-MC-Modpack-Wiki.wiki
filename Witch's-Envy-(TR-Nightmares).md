@@ -51,6 +51,7 @@
 
 - **Related skills:** [Witch's Greed](Witch's-Greed-(TR-Nightmares))
 - **Effects:** [Witch's Curse](Witch's-Curse-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

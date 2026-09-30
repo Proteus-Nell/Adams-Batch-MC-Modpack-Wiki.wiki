@@ -49,7 +49,7 @@
 
 - **Effects:** [Severance Blade](Severance-Blade-(Tensura-Reincarnated))
 - **Items:** [Spatial Blade](Spatial-Blade-(Tensura-Reincarnated))
-- **Summons / entities:** [Severance](Severance-(Tensura-Reincarnated))
+- **Summons / entities:** [Severance](Severance-(Tensura-Reincarnated)), Severer Blade
 - **Referenced by:** [Pride Manas](Pride-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

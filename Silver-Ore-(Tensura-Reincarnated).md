@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+Silver ore, found throughout the Overworld from Y −64 to 32 (most common around Y −16), with rare large veins deep down. It drops Raw Silver. Silver is used for Tensura's silver gear and, in a [Kiln](Kiln-(Tensura-Reincarnated)), for Mithril.
+
+Ore block. Mining it drops [Raw Silver](Raw-Silver-(Tensura-Reincarnated)). You need a stone pickaxe or better. Used to make [Silver Ingot](Silver-Ingot-(Tensura-Reincarnated)) and [Raw Silver](Raw-Silver-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -2,11 +2,11 @@
 
 <small>[Elite Tensura](Elite-Tensura)</small>
 
-Elite Tensura adds **30** items.
+Elite Tensura adds **26** items.
 
 | Group | Count |
 |---|---|
-| [Armor](Elite-Tensura-Armor) | 8 |
+| [Armor](Elite-Tensura-Armor) | 4 |
 | [Books &amp; Scrolls](Elite-Tensura-Books-and-Scrolls) | 1 |
 | [Potions](Elite-Tensura-Potions) | 3 |
 | [Weapons](Elite-Tensura-Weapons) | 10 |
@@ -20,10 +20,6 @@ Elite Tensura adds **30** items.
 | ![](assets/icons/elitetensura/item/aetherforged_chestplate.png) | [Aetherforged Chestplate](Aetherforged-Chestplate-(Elite-Tensura)) | `elitetensura:aetherforged_chestplate` |
 | ![](assets/icons/elitetensura/item/aetherforged_helmet.png) | [Aetherforged Helmet](Aetherforged-Helmet-(Elite-Tensura)) | `elitetensura:aetherforged_helmet` |
 | ![](assets/icons/elitetensura/item/aetherforged_leggings.png) | [Aetherforged Leggings](Aetherforged-Leggings-(Elite-Tensura)) | `elitetensura:aetherforged_leggings` |
-|  | [Nightingale Armor](Nightingale-Armor-(Elite-Tensura)) | `elitetensura:nightingale_chestplate` |
-|  | [Nightingale Boots](Nightingale-Boots-(Elite-Tensura)) | `elitetensura:nightingale_boots` |
-|  | [Nightingale Helmet](Nightingale-Helmet-(Elite-Tensura)) | `elitetensura:nightingale_helmet` |
-|  | [Nightingale Leggings](Nightingale-Leggings-(Elite-Tensura)) | `elitetensura:nightingale_leggings` |
 
 ## Books &amp; Scrolls
 

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Paralysis](Paralysis-(Tensura-Reincarnated)) for 5 s.
+
 ## Tags
 
 `ascension:essences`, `minecraft:indestructible_by_environmental_cause`, `tensura:evolution_essences`

@@ -17,5 +17,9 @@
 
 </div>
 
+## What it does
+
+An entity with **1,500** health and **15** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/star-king-vessel/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/star-king-vessel/)</sub>

@@ -1,18 +1,29 @@
 # Shizu
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:shizu` |
+| **Type** | Monster |
+| **Health** | 60 |
+| **Attack damage** | 10 |
+| **Armor** | 5 |
+| **Speed** | 0.25 |
+| **Knockback resistance** | 0.2 |
 | **Magicule (EP)** | 50,000 - 50,000 |
 | **Aura** | 143,543 - 143,543 |
 | **Spiritual health** | 2,000 |
+| **Hitbox** | 0.6 x 1.8 blocks |
 | **Spawn egg** |  [Shizu Spawn Egg](Shizu-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **60** health, **10** attack damage and **50,000** magicule. It has 10 skills you can take from it with Predator-type skills. Drops [Anti-Magic Mask Schematic](Anti-Magic-Mask-Schematic-(Tensura-Reincarnated)).
 
 ## Abilities
 
@@ -26,8 +37,8 @@ This mob has these skills (and they can be obtained from it, for example with Pr
 - ![](assets/icons/tensura/skill/ranged_barrier.png) [Ranged Barrier](Ranged-Barrier-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/flame_attack_nullification.png) [Flame Attack Nullification](Flame-Attack-Nullification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/physical_attack_resistance.png) [Physical Attack Resistance](Physical-Attack-Resistance-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/fire_bolt.png) [Fire Bolt](Fire-Bolt-(Tensura-Reincarnated-abilitie))
-- ![](assets/icons/tensura/skill/hellfire.png) [Hellfire](Hellfire-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/fire_bolt.png) [Fire Bolt](Fire-Bolt-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/hellfire.png) [Hellfire](Hellfire-(Tensura-Reincarnated))
 
 ## Drops
 

@@ -19,5 +19,9 @@
 
 </div>
 
+## What it does
+
+A hostile mob with **800** health and **120** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/feldway-angel/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/feldway-angel/)</sub>

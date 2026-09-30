@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Armorsaurus Scalemail Boots](Armorsaurus-Scalemail-Boots-(Tensura-Reincarnated)), [Armorsaurus Scalemail Chestplate](Armorsaurus-Scalemail-Chestplate-(Tensura-Reincarnated)), [Armorsaurus Scalemail Helmet](Armorsaurus-Scalemail-Helmet-(Tensura-Reincarnated)), [Armorsaurus Scalemail Leggings](Armorsaurus-Scalemail-Leggings-(Tensura-Reincarnated)) and [Armorsaurus Shield](Armorsaurus-Shield-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

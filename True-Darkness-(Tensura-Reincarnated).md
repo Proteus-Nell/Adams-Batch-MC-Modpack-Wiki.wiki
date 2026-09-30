@@ -35,7 +35,7 @@
 
 ## Related
 
-- **Related skills:** [Dark Cube](Dark-Cube-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Dark Cube](Dark-Cube-(Tensura-Reincarnated))
 - **Referenced by:** [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills)), [Satella](Satella-(TensuraMoreSkills))
 
 ## Stats (config defaults)

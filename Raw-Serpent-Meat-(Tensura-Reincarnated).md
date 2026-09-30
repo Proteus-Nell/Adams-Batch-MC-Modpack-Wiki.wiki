@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **5** hunger (2.5 shanks) and **3.6** saturation. Used to make [Cooked Serpent Meat](Cooked-Serpent-Meat-(Tensura-Reincarnated)), [Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Tempest Serpent](Tempest-Serpent-(Tensura-Reincarnated-mob)).
+
 ## Obtaining
 
 ### Loot

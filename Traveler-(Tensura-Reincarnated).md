@@ -51,6 +51,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura, Spatial Arrow
 - **Referenced by:** [Pride Manas](Pride-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

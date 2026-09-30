@@ -28,6 +28,7 @@
 ## Related
 
 - **Related skills:** [Sound Manipulation](Sound-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Sound Manipulation](Sound-Manipulation-(Tensura-Reincarnated)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares))
 
 ## Stats (config defaults)

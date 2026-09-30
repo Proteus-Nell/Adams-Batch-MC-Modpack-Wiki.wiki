@@ -34,6 +34,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Nodens, God of Abyss ｣](Nodens-God-of-Abyss-(TR-Nightmares))
 
 ## Stats (config defaults)

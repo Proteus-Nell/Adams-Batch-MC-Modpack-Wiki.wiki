@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion), [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated)) and [Scroll of Feather Falling](Scroll-of-Feather-Falling-(Corail-Tombstone)). It is dropped by [One-eyed Owl](One-eyed-Owl-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot
@@ -24,7 +28,7 @@
 
 ## Used in
 
-[Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion), [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated-item)), [Scroll of Feather Falling](Scroll-of-Feather-Falling-(Corail-Tombstone))
+[Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion), [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated)), [Scroll of Feather Falling](Scroll-of-Feather-Falling-(Corail-Tombstone))
 
 ## Tags
 

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Long Sword](Adamantite-Long-Sword-(Tensura-Reincarnated)), [Adamantite Tachi](Adamantite-Tachi-(Tensura-Reincarnated)), [Diamond Long Sword](Diamond-Long-Sword-(Tensura-Reincarnated)), [Diamond Tachi](Diamond-Tachi-(Tensura-Reincarnated)), [Golden Long Sword](Golden-Long-Sword-(Tensura-Reincarnated)), [Golden Tachi](Golden-Tachi-(Tensura-Reincarnated)) and 27 more. It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

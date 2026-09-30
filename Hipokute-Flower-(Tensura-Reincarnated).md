@@ -13,6 +13,12 @@
 
 </div>
 
+## What it does
+
+The flower of Hipokute grass (right-click a grown [Hipokute Grass](Hipokute-Grass-(Tensura-Reincarnated)) to pick it). It's used to brew Tensura's potions and can be put in a flower pot, where it glows faintly. Dwarf alchemists sell it.
+
+Used to make [White Dye](https://minecraft.wiki/w/White_Dye), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Full Potion](Full-Potion-(Tensura-Reincarnated)) and [High Arcane Potion](High-Arcane-Potion-(Tensura-Reincarnated)). It is dropped by Rimuru Tempest and dropped when you break [Hipokute Grass](Hipokute-Grass-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

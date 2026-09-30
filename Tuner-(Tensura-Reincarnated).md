@@ -31,6 +31,7 @@
 ## Related
 
 - **Effects:** [Fate Change](Fate-Change-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Mood Maker, Lord of Psychology ｣](Mood-Maker-Lord-of-Psychology-(TR-Nightmares))
 
 ## Stats (config defaults)

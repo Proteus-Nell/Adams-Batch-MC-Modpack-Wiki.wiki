@@ -8,13 +8,19 @@
 |---|---|
 | **ID** | `tensura:charybdis_cave/ice` |
 | **Type** | `minecraft:jigsaw` |
-| **Biomes** | `#tensura:has_structure/charybdis_cave_ice` |
+| **Biomes** | Is Cold, Ice Spikes |
 | **Generation step** | surface_structures |
 | **Spacing / separation** | 90 / 20 chunks |
 | **Terrain adaptation** | beard_box |
 | **Size (jigsaw depth)** | 7 |
 
 </div>
+
+## What it does
+
+A cave holding a dormant [Charybdis Core](Charybdis-Core-(Tensura-Reincarnated)), the seed of [Charybdis](Charybdis-(Tensura-Reincarnated)). Feed the core EP by killing creatures around it to wake the boss.
+
+Generates in Is Cold, Ice Spikes, about one every 90 chunks (at least 20 chunks apart).
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/structures/charybdis-cave-ice/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/structures/charybdis-cave-ice/)</sub>

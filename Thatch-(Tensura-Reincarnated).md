@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Tatami Block](Tatami-Block-(Tensura-Reincarnated)), [Thatch Bed](Thatch-Bed-(Tensura-Reincarnated)), [Thatch Block](Thatch-Block-(Tensura-Reincarnated)) and [Training Dummy](Training-Dummy-(Tensura-Reincarnated)). It is crafted and found in 13 kinds of loot chest.
+
 ## Obtaining
 
 ### Recipes

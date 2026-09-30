@@ -55,6 +55,7 @@
 
 - **Related skills:** [Multilayer Barrier](Multilayer-Barrier-(Tensura-Reincarnated)), [Black Flame](Black-Flame-(Tensura-Reincarnated)), [Wind Domination](Wind-Domination-(Tensura-Reincarnated)), [Sound Domination](Sound-Domination-(Tensura-Reincarnated)), [Thought Acceleration](Thought-Acceleration-(Tensura-Reincarnated)), [Universal Perception](Universal-Perception-(Tensura-Reincarnated)), [Demon Lord Haki](Demon-Lord-Haki-(Tensura-Reincarnated)), [Weather Domination](Weather-Domination-(Tensura-Reincarnated)), [Spatial Domination](Spatial-Domination-(Tensura-Reincarnated)), [Voice Cannon](Voice-Cannon-(Tensura-Reincarnated))
 - **Effects:** [Black Burn](Black-Burn-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Black Lightning Bolt
 
 ## Stats (config defaults)
 

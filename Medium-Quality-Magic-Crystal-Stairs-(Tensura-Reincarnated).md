@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Medium Quality Magic Crystal Block](Medium-Quality-Magic-Crystal-Block-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

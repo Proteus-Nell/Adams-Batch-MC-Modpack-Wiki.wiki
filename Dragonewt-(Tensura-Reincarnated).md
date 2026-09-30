@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `tensura:dragonewt` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Default |
 | **Aura** | 6,000 - 6,000 |
@@ -23,7 +24,7 @@
 ## Evolution
 
 - **Evolves from:** [Lizardman](Lizardman-(Tensura-Reincarnated-race))
-- **Evolves into:** [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated))
+- **Evolves into:** [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)), [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)), [Ender Dragonewt](Ender-Dragonewt-(Ascension))
 - **Default evolution:** [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated))
 - **On awakening (True Demon Lord / True Hero):** [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated))
 
@@ -73,9 +74,6 @@ Granted automatically when you become this race.
 
 - ![](assets/icons/tensura/skill/dragon_eye.png) [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/dragon_ear.png) [Dragon Ear](Dragon-Ear-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/flame_breath.png) [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie))
-- ![](assets/icons/tensura/skill/ice_breath.png) [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie))
-- ![](assets/icons/tensura/skill/thunder_breath.png) [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/magic_resistance.png) [Magic Resistance](Magic-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/scale_armor.png) [Scale Armor](Scale-Armor-(Tensura-Reincarnated))
 

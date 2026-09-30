@@ -22,6 +22,10 @@ When the effect level of Blazing Might reaches its maximum,
 
 Right-click to release a piercing attack and clear the effect.
 
+## What it does
+
+It is crafted.
+
 ## Obtaining
 
 ### Recipes
@@ -33,7 +37,7 @@ Right-click to release a piercing attack and clear the effect.
 | | | |
 |---|---|---|
 |   | ![](assets/icons/enigmaticlegacyplus/item/infernal_cinder.png) [Infernal Cinder](Infernal-Cinder-(EnigmaticLegacy-Plus)) |  [Netherite Scrap](https://minecraft.wiki/w/Netherite_Scrap) |
-|  [Magma Cream](https://minecraft.wiki/w/Magma_Cream) | ![](assets/icons/enigmaticlegacyplus/item/ichor_spear.png) [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus-item)) | ![](assets/icons/enigmaticlegacyplus/item/infernal_cinder.png) [Infernal Cinder](Infernal-Cinder-(EnigmaticLegacy-Plus)) |
+|  [Magma Cream](https://minecraft.wiki/w/Magma_Cream) | ![](assets/icons/enigmaticlegacyplus/item/ichor_spear.png) [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus)) | ![](assets/icons/enigmaticlegacyplus/item/infernal_cinder.png) [Infernal Cinder](Infernal-Cinder-(EnigmaticLegacy-Plus)) |
 | ![](assets/icons/enigmaticlegacyplus/item/infernal_cinder.png) [Infernal Cinder](Infernal-Cinder-(EnigmaticLegacy-Plus)) |  [Magma Cream](https://minecraft.wiki/w/Magma_Cream) |   |
 
 </div>

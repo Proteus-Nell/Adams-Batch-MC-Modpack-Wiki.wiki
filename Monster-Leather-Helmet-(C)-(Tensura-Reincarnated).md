@@ -12,8 +12,15 @@
 | **Category** | Armor |
 | **Gear EP** | 2,500 - 5,000 |
 | **Evolves into** | [Monster Leather Helmet (B)](Monster-Leather-Helmet-(B)-(Tensura-Reincarnated)) |
+| **Armor** | 2 |
+| **Armor toughness** | 1 |
+| **Knockback resistance** | 20% |
 
 </div>
+
+## What it does
+
+Monster Leather C armor for the helmet slot: **2** armor, **1** toughness and **20%** knockback resistance. It is made at the Smithing Bench.
 
 ## Obtaining
 

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Building block. Used to make [Cut Sarasa Sandstone Slab](Cut-Sarasa-Sandstone-Slab-(Tensura-Reincarnated)), [Sarasa Sandstone](Sarasa-Sandstone-(Tensura-Reincarnated)) and [Sarasa Sandstone Warp Pad](Sarasa-Sandstone-Warp-Pad-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

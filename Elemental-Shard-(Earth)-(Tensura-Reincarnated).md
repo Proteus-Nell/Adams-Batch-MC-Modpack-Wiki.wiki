@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Element Core (Earth)](Element-Core-(Earth)-(Tensura-Reincarnated)). It is dropped by [Beast Gnome](Beast-Gnome-(Tensura-Reincarnated)) and [War Gnome](War-Gnome-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

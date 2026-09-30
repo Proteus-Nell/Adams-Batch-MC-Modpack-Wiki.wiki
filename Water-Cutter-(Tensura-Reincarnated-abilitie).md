@@ -41,6 +41,10 @@
 - Removed and re-rolled when you change race
 - Listed in the `grantedSkillIds` config option (config/tensuramoreskills-grand.toml): Skill registry IDs automatically granted with Albis Vina.
 
+## Related
+
+- **Summons / entities:** [Water Blade](Water-Blade-(Tensura-Reincarnated))
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/magic/spiritual_config.toml`](Tensura-Reincarnated-config-spiritual_config).

@@ -48,6 +48,7 @@
 
 - **Related skills:** [Mud Hand](Mud-Hand-(Tensura-Reincarnated))
 - **Effects:** [Anti-Magic](Anti-Magic-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Mud Spike
 
 ## Stats (config defaults)
 

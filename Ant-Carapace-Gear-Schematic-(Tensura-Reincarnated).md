@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Ant Carapace Boots](Ant-Carapace-Boots-(Tensura-Reincarnated)), [Ant Carapace Chestplate](Ant-Carapace-Chestplate-(Tensura-Reincarnated)), [Ant Carapace Helmet](Ant-Carapace-Helmet-(Tensura-Reincarnated)), [Ant Carapace Leggings](Ant-Carapace-Leggings-(Tensura-Reincarnated)) and [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

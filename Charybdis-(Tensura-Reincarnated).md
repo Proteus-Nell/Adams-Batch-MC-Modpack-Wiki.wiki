@@ -1,18 +1,32 @@
 # Charybdis
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Bosses</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:charybdis` |
+| **Type** | Boss |
+| **Health** | 3,000 |
+| **Attack damage** | 100 |
+| **Armor** | 20 |
+| **Speed** | 0.3 |
+| **Follow range** | 256 |
+| **Knockback resistance** | 1 |
 | **Magicule (EP)** | 1,200,000 - 1,200,000 |
 | **Aura** | 200,000 - 400,000 |
 | **Spiritual health** | 3,200 |
+| **Hitbox** | 14 x 13 blocks |
 | **Spawn egg** |  [Charybdis Spawn Egg](Charybdis-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A colossal flying sky-fish boss, Tempest's calamity. It doesn't spawn on its own: it's awakened from a [Charybdis Core](Charybdis-Core-(Tensura-Reincarnated)). Place the core and kill creatures near it; instead of dropping their EP, they feed it to the core. Once the core holds **100,000** EP it wakes up (with a Wither-like roar), and right-clicking it then releases Charybdis.
+
+A boss with **3,000** health, **100** attack damage and **1,200,000** magicule. It has 8 skills you can take from it with Predator-type skills. Drops [Dragon Essence](Dragon-Essence-(Tensura-Reincarnated)), [Charybdis Scale](Charybdis-Scale-(Tensura-Reincarnated)) and [Raw Charybdis Meat](Raw-Charybdis-Meat-(Tensura-Reincarnated)).
 
 ## Abilities
 

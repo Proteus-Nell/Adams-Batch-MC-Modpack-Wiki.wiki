@@ -16,7 +16,11 @@
 
 </div>
 
-Found in: [Hell](Hell-(Tensura-Reincarnated))
+## What it does
+
+Hell's red sand dunes (ambient magicule +1,500). Sand ruins can generate here.
+
+A temperate biome in [Hell](Hell-(Tensura-Reincarnated)) where it never rains or snows. Mobs that spawn here: [Megalodon](Megalodon-(Tensura-Reincarnated)), [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated)) and [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated)).
 
 ## Mob spawns
 

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:bog_ancient` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Default |
 | **Aura** | 300 - 300 |
@@ -62,7 +63,6 @@ Granted automatically when you become this race.
 
 - ![](assets/icons/tensura/skill/drain.png) [Drain](Drain-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/body_armor.png) [Body Armor](Body-Armor-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/poisonous_breath.png) [Poisonous Breath](Poisonous-Breath-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/giantification.png) [Giantification](Giantification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/water_breathing.png) [Water Breathing](Water-Breathing-(Tensura-Reincarnated))
 

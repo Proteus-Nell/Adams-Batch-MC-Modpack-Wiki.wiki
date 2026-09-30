@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative wall made from [Sarasa Sandstone](Sarasa-Sandstone-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

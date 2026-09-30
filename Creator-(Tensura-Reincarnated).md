@@ -39,6 +39,7 @@
 ## Related
 
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Astral Light, Lord of Creation ｣](Astral-Light-Lord-of-Creation-(TR-Nightmares)), [Hephaestus, Lord of Creation](Hephaestus-Lord-of-Creation-(Elite-Tensura))
 
 ## Stats (config defaults)

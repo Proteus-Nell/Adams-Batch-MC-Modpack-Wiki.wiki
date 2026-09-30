@@ -62,6 +62,7 @@
 ## Related
 
 - **Related skills:** [Spatial Manipulation](Spatial-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Spatial Ray
 - **Referenced by:** [Spatial Manipulation](Spatial-Manipulation-(Tensura-Reincarnated)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares)), [Spacetime Domination](Spacetime-Domination-(TR-Nightmares)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares)), [｢ Uriel, Lord of Oaths ｣](Uriel-Lord-of-Oaths-(TR-Nightmares))
 
 ## Stats (config defaults)

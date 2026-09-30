@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative button made from [Palm Planks](Palm-Planks-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

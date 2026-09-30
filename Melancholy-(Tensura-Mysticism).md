@@ -59,6 +59,8 @@
 
 - **Related skills:** [Thrower](Thrower-(Tensura-Reincarnated)), [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Burden](Burden-(Tensura-Reincarnated-abilitie)), [Gravity Domination](Gravity-Domination-(Tensura-Reincarnated)), [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated))
 - **Effects:** [True Blindness](True-Blindness-(Tensura-Reincarnated))
+- **Items:** [Kunai](Kunai-(Tensura-Reincarnated))
+- **Summons / entities:** Web Bullet, Spear, Thrown Item
 
 ## Stats (config defaults)
 

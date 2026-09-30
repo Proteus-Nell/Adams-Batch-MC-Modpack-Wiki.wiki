@@ -22,9 +22,9 @@ Mysterious rings, amulets, spellstones, scrolls and cursed items, with the Seven
 
 | Section | Entries |
 |---|---|
-| [Items](EnigmaticLegacy-Plus-Items) | 152 |
+| [Items](EnigmaticLegacy-Plus-Items) | 149 |
 | [Blocks](EnigmaticLegacy-Plus-Blocks) | 11 |
-| [Mobs](EnigmaticLegacy-Plus-Mobs) | 9 |
+| [Mobs](EnigmaticLegacy-Plus-Mobs) | 2 |
 | [Effects](EnigmaticLegacy-Plus-Effects) | 10 |
 | [Enchantments](EnigmaticLegacy-Plus-Enchantments) | 9 |
 | [Structures](EnigmaticLegacy-Plus-Structures) | 1 |

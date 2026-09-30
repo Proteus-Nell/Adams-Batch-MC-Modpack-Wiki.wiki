@@ -62,6 +62,7 @@
 ## Related
 
 - **Effects:** [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** Gourmet Mist, Tensura
 - **Referenced by:** [Food Chain](Food-Chain-(TR-Nightmares)), [｢ Beelzebub, Lord of Gourmet ｣](Beelzebub-Lord-of-Gourmet-(TR-Nightmares)), [Ouroboros, Lord of Eternity](Ouroboros-Lord-of-Eternity-(Elite-Tensura))
 
 ## Stats (config defaults)

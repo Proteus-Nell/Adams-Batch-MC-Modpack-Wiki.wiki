@@ -55,6 +55,7 @@
 ## Related
 
 - **Related skills:** [Cook](Cook-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [｢ Sariel, Lord of Hope ｣](Sariel-Lord-of-Hope-(TR-Nightmares)), [Envy Manas](Envy-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

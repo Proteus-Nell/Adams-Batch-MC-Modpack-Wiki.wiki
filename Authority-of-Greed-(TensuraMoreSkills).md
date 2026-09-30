@@ -41,6 +41,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills)), [Satella](Satella-(TensuraMoreSkills)), [True Authority of Greed](True-Authority-of-Greed-(TensuraMoreSkills))
 
 ## In-game messages

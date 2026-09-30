@@ -39,6 +39,7 @@
 ## Related
 
 - **Related skills:** [Stasis](Stasis-(TR-Nightmares)), [Cadence](Cadence-(TR-Nightmares)), [｢ Gabriel, Lord of Patience ｣](Gabriel-Lord-of-Patience-(TR-Nightmares)), [Time Traveler](Time-Traveler-(TR-Nightmares)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares)), [｢ Yog-Sotohort, God of Space-Time ｣](Yog-Sotohort-God-of-Space-Time-(TR-Nightmares)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares)), [Spacetime Domination](Spacetime-Domination-(TR-Nightmares))
+- **Summons / entities:** Judgment Cutter
 - **Referenced by:** [Witch's Envy](Witch's-Envy-(TR-Nightmares)), [Hive King](Hive-King-(TR-Nightmares))
 
 ---

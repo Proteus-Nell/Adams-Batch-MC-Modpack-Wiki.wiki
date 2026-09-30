@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [Cut Sarasa Sandstone](Cut-Sarasa-Sandstone-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -48,7 +48,8 @@
 
 ## Related
 
-- **Related skills:** [Shadow Motion](Shadow-Motion-(Tensura-Reincarnated)), [Physical Attack Nullification](Physical-Attack-Nullification-(Tensura-Reincarnated)), [Magic Darkness Transform](Magic-Darkness-Transform-(Tensura-Reincarnated)), [Darkness Attack Nullification](Darkness-Attack-Nullification-(Tensura-Reincarnated)), [Authority of Greed](Authority-of-Greed-(TensuraMoreSkills)), [True Authority of Greed](True-Authority-of-Greed-(TensuraMoreSkills)), [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills)), [Darkness](Darkness-(Tensura-Reincarnated)), [Shadow Bind](Shadow-Bind-(Tensura-Reincarnated)), [Dark Cube](Dark-Cube-(Tensura-Reincarnated-abilitie)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie)), [True Darkness](True-Darkness-(Tensura-Reincarnated))
+- **Related skills:** [Shadow Motion](Shadow-Motion-(Tensura-Reincarnated)), [Physical Attack Nullification](Physical-Attack-Nullification-(Tensura-Reincarnated)), [Magic Darkness Transform](Magic-Darkness-Transform-(Tensura-Reincarnated)), [Darkness Attack Nullification](Darkness-Attack-Nullification-(Tensura-Reincarnated)), [Authority of Greed](Authority-of-Greed-(TensuraMoreSkills)), [True Authority of Greed](True-Authority-of-Greed-(TensuraMoreSkills)), [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills)), [Darkness](Darkness-(Tensura-Reincarnated)), [Shadow Bind](Shadow-Bind-(Tensura-Reincarnated)), [Dark Cube](Dark-Cube-(Tensura-Reincarnated)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated)), [True Darkness](True-Darkness-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills))
 
 ## In-game messages

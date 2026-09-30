@@ -47,6 +47,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Stillness](Stillness-(Elite-Tensura))
 
 ## Stats (config defaults)

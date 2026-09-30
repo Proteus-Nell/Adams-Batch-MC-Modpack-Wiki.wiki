@@ -1,14 +1,24 @@
 # Purified Ichor Spirit
 
-<small>[EnigmaticLegacy+](EnigmaticLegacy-Plus) &rsaquo; [Mobs](EnigmaticLegacy-Plus-Mobs) &rsaquo; Other</small>
+<small>[EnigmaticLegacy+](EnigmaticLegacy-Plus) &rsaquo; [Mobs](EnigmaticLegacy-Plus-Mobs) &rsaquo; Creature</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `enigmaticlegacyplus:ichor_sprite` |
+| **Type** | Creature |
+| **Health** | 32 |
+| **Attack damage** | 4 |
+| **Speed** | 0.16 |
+| **Follow range** | 48 |
+| **Hitbox** | 0.35 x 0.6 blocks |
 
 </div>
+
+## What it does
+
+A passive mob with **32** health and **4** attack damage. Drops [Sacred Crystal](Sacred-Crystal-(EnigmaticLegacy-Plus)) and [Ichor Droplet](Ichor-Droplet-(EnigmaticLegacy-Plus)).
 
 ## Drops
 

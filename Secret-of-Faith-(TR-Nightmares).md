@@ -35,5 +35,9 @@
 |---|---|---|
 | attr | 1 | add |
 
+## Related
+
+- **Summons / entities:** Trnightmare
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/secret-of-faith/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/secret-of-faith/)</sub>

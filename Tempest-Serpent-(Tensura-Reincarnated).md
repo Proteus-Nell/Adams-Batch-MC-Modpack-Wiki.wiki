@@ -1,15 +1,23 @@
 # Tempest Serpent
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Misc</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:tempest_serpent_body` |
+| **Type** | Misc |
+| **Follow range** | 32 |
+| **Hitbox** | 1.1 x 1 blocks |
+| **Fire immune** | Yes |
 | **Spawn egg** |  Tempest Serpent Spawn Egg |
 
 </div>
+
+## What it does
+
+An entity.
 
 ## Tags
 

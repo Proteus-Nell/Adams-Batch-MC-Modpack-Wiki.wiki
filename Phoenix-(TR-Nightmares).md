@@ -30,6 +30,7 @@
 ## Related
 
 - **Effects:** [Fate Change](Fate-Change-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Gift](Gift-(TR-Nightmares)), [｢ Astraea, Lord of Gifts ｣](Astraea-Lord-of-Gifts-(TR-Nightmares)), [｢ Zehirete, God of Faith ｣](Zehirete-God-of-Faith-(TR-Nightmares))
 
 ## Stats (config defaults)

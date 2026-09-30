@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **5** hunger (2.5 shanks) and **3.6** saturation. Used to make [Cooked Armorsaurus Meat](Cooked-Armorsaurus-Meat-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Armorsaurus](Armorsaurus-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

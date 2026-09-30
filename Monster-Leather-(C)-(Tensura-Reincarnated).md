@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Golden Horse Armor](https://minecraft.wiki/w/Golden_Horse_Armor), [Coin Pouch (C)](Coin-Pouch-(C)-(Tensura-Reincarnated)), [Bat Glider](Bat-Glider-(Tensura-Reincarnated)), [High Magisteel Chestplate](High-Magisteel-Chestplate-(Tensura-Reincarnated)), [High Magisteel Leggings](High-Magisteel-Leggings-(Tensura-Reincarnated)) and 6 more. It is dropped by [Barghest](Barghest-(Tensura-Reincarnated)), [Direwolf](Direwolf-(Tensura-Reincarnated)), [Giant Bear](Giant-Bear-(Tensura-Reincarnated)), [Horned Bear](Horned-Bear-(Tensura-Reincarnated)) and 4 more.
+
 ## Obtaining
 
 ### Loot

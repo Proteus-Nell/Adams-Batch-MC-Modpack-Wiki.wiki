@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `mysticism:purple_centipede_insectar` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Majin |
 | **Aura** | 100,000 - 100,000 |
@@ -24,7 +25,7 @@
 ## Evolution
 
 - **Evolves from:** [Purple Centipede](Purple-Centipede-(Tensura-Mysticism))
-- **Evolves into:** [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism))
+- **Evolves into:** [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)), [Purple Centipede](Purple-Centipede-(Tensura-Mysticism))
 - **Default evolution:** [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism))
 - **On awakening (True Demon Lord / True Hero):** [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism))
 

@@ -18,7 +18,9 @@
 
 </div>
 
-Found in: [Kingdom of Avalon](Kingdom-of-Avalon-(TensuraMoreSkills))
+## What it does
+
+A warm biome in [Kingdom of Avalon](Kingdom-of-Avalon-(TensuraMoreSkills)) where it never rains or snows. It has no mob spawns and no terrain features of its own. It's the only biome of the [Kingdom of Avalon](Kingdom-of-Avalon-(TensuraMoreSkills)).
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/biomes/avalon-plains/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/biomes/avalon-plains/)</sub>

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Kodachi](Adamantite-Kodachi-(Tensura-Reincarnated)), [Adamantite Short Sword](Adamantite-Short-Sword-(Tensura-Reincarnated)), [Diamond Kodachi](Diamond-Kodachi-(Tensura-Reincarnated)), [Diamond Short Sword](Diamond-Short-Sword-(Tensura-Reincarnated)), [Golden Kodachi](Golden-Kodachi-(Tensura-Reincarnated)), [Golden Short Sword](Golden-Short-Sword-(Tensura-Reincarnated)) and 22 more. It is found in 7 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

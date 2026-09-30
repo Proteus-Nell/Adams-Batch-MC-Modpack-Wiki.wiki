@@ -33,6 +33,7 @@
 
 - **Related skills:** [Possession](Possession-(Tensura-Reincarnated)), [Spiritual Attack Nullification](Spiritual-Attack-Nullification-(Tensura-Reincarnated)), [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** [Bone Golem](Bone-Golem-(Tensura-Reincarnated)), Tensura, [Clone](Clone-(Tensura-Reincarnated))
 - **Referenced by:** [Divine Wisdom Core](Divine-Wisdom-Core-(TR-Nightmares)), [Relapse](Relapse-(Tensura-Mysticism))
 
 ## Stats (config defaults)

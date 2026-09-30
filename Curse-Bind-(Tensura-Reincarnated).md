@@ -37,6 +37,7 @@
 
 - **Related skills:** [Curse](Curse-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Paralysis](Paralysis-(Tensura-Reincarnated)), [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** Curse Bind Hands
 - **Referenced by:** [Curse](Curse-(Tensura-Reincarnated-abilitie))
 
 ## Stats (config defaults)

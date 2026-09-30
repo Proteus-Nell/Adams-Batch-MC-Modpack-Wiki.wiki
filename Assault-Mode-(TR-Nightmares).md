@@ -26,6 +26,7 @@
 ## Related
 
 - **Effects:** [Assault Moded](Assault-Moded-(TR-Nightmares)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

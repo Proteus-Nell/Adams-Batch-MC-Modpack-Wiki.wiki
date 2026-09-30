@@ -38,6 +38,7 @@
 ## Related
 
 - **Related skills:** [Analyze](Analyze-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Divine Protection of Judgement](Divine-Protection-of-Judgement-(TR-Nightmares))
 
 ## Stats (config defaults)

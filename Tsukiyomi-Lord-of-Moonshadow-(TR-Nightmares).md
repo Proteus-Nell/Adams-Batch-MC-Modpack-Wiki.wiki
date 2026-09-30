@@ -67,6 +67,7 @@
 
 - **Related skills:** [Shadow Striker](Shadow-Striker-(Tensura-Reincarnated))
 - **Effects:** [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Shadow Bind Hands
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

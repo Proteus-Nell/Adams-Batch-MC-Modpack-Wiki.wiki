@@ -24,7 +24,7 @@ The base mod: reincarnate as a slime, goblin, daemon and more, grow your EP, lea
 | [Races](Tensura-Reincarnated-Races) | 68 |
 | [Items](Tensura-Reincarnated-Items) | 566 |
 | [Blocks](Tensura-Reincarnated-Blocks) | 230 |
-| [Mobs](Tensura-Reincarnated-Mobs) | 206 |
+| [Mobs](Tensura-Reincarnated-Mobs) | 77 |
 | [Effects](Tensura-Reincarnated-Effects) | 77 |
 | [Enchantments](Tensura-Reincarnated-Enchantments) | 35 |
 | [Biomes](Tensura-Reincarnated-Biomes) | 8 |

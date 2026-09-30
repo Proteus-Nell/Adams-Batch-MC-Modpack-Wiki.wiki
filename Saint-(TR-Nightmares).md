@@ -51,6 +51,7 @@
 ## Related
 
 - **Effects:** [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Disintegration
 - **Referenced by:** [Secret of Grace](Secret-of-Grace-(TR-Nightmares)), [｢ Metatron, Lord of Purity ｣](Metatron-Lord-of-Purity-(TR-Nightmares))
 
 ## Stats (config defaults)

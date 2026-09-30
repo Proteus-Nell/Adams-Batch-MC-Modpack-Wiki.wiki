@@ -34,6 +34,7 @@
 ## Related
 
 - **Related skills:** [Saint](Saint-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/secret-of-grace/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/extra-skills/secret-of-grace/)</sub>

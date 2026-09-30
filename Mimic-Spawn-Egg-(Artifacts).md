@@ -13,5 +13,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Mimic](Mimic-(Artifacts)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/artifacts/items/spawn-eggs/mimic-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/artifacts/items/spawn-eggs/mimic-spawn-egg/)</sub>

@@ -33,6 +33,10 @@
 
 - Intrinsic skill of: [Demonic Dragon](Demonic-Dragon-(Ascension)), [Demon Dragon God](Demon-Dragon-God-(Ascension))
 
+## Related
+
+- **Summons / entities:** Purple Lightning Bolt
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/magic/aspectual_config.toml`](Tensura-Reincarnated-config-aspectual_config).

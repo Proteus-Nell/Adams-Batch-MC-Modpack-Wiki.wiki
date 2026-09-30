@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative wall made from [Webbed Cobblestone](Webbed-Cobblestone-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

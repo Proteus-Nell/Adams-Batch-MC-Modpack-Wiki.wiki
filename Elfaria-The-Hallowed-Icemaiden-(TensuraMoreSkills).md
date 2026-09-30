@@ -51,7 +51,7 @@
 ## Related
 
 - **Effects:** [Frost](Frost-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
-- **Summons / entities:** [Ars Weiss Body](Ars-Weiss-Body-(TensuraMoreSkills))
+- **Summons / entities:** [Ars Weiss Body](Ars-Weiss-Body-(TensuraMoreSkills)), Tensura
 
 ## Stats (config defaults)
 

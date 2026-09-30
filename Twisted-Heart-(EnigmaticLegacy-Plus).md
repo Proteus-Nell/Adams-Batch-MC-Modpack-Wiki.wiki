@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+A Heart of the Earth corrupted by the Seven Curses. While a player bearing the Ring of the Seven Curses carries it, it becomes **tainted**, which some recipes (such as the Annihilating recipes) need. It's used in many cursed items.
+
+Used to make [Pact of Infinite Avarice](Pact-of-Infinite-Avarice-(EnigmaticLegacy-Plus)), [Emblem of Bloodstained Valor](Emblem-of-Bloodstained-Valor-(EnigmaticLegacy-Plus)), [Scroll of a Thousand Curses](Scroll-of-a-Thousand-Curses-(EnigmaticLegacy-Plus)), [Unholy Stone](Unholy-Stone-(EnigmaticLegacy-Plus)), [Scroll of Ignorance Curse](Scroll-of-Ignorance-Curse-(EnigmaticLegacy-Plus)) and 8 more. It is made at the Crafting (cursed).
+
 ## Obtaining
 
 ### Recipes

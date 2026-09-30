@@ -15,5 +15,9 @@
 
 </div>
 
+## What it does
+
+An entity with **40** health.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/domicile-shopkeeper/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/domicile-shopkeeper/)</sub>

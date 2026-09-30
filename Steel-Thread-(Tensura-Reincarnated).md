@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)), [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)), [Monster Saddle](Monster-Saddle-(Tensura-Reincarnated)), [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)), [Spider Bow](Spider-Bow-(Tensura-Reincarnated)) and 3 more. It is dropped by [Black Spider](Black-Spider-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -33,7 +33,8 @@
 
 ## Related
 
-- **Related skills:** [Ice Manipulation](Ice-Manipulation-(Tensura-Mysticism)), [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Ice Manipulation](Ice-Manipulation-(Tensura-Mysticism))
+- **Summons / entities:** Mysticism, [Ice Breath](Ice-Breath-(Tensura-Reincarnated))
 - **Referenced by:** [Ice Manipulation](Ice-Manipulation-(Tensura-Mysticism))
 
 ## Stats (config defaults)

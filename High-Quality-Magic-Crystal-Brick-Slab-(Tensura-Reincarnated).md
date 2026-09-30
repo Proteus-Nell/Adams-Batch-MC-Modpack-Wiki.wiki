@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [High Quality Magic Crystal Bricks](High-Quality-Magic-Crystal-Bricks-(Tensura-Reincarnated)). Used to make [Chiseled High Quality Magic Crystal Bricks](Chiseled-High-Quality-Magic-Crystal-Bricks-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

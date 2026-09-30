@@ -26,7 +26,7 @@
 
 ## Compatible items
 
-[Etherium Sledgehammer](Etherium-Sledgehammer-(EnigmaticLegacy-Plus)), [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)), [Kunai](Kunai-(Tensura-Reincarnated-item)), [Pure Magisteel Kunai](Pure-Magisteel-Kunai-(Tensura-Reincarnated)), [Walther P99](Walther-P99-(Tensura-Reincarnated))
+[Etherium Sledgehammer](Etherium-Sledgehammer-(EnigmaticLegacy-Plus)), [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)), [Kunai](Kunai-(Tensura-Reincarnated)), [Pure Magisteel Kunai](Pure-Magisteel-Kunai-(Tensura-Reincarnated)), [Walther P99](Walther-P99-(Tensura-Reincarnated))
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/enchantments/ceaseless/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/enchantments/ceaseless/)</sub>

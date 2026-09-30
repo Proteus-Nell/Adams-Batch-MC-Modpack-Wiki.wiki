@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+**Magic Quartz Ring** (Curios slot): **+2 armor**, **+1.5 Luck** and **25%** less magic damage. One per player.
+
+Used to make [The Forger's Gem](The-Forger's-Gem-(EnigmaticLegacy-Plus)), [Ring of Starlight](Ring-of-Starlight-(EnigmaticLegacy-Plus)) and [Angel's Blessing](Angel's-Blessing-(EnigmaticLegacy-Plus)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

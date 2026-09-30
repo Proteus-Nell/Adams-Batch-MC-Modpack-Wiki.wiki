@@ -43,6 +43,7 @@
 ## Related
 
 - **Effects:** [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated))
+- **Summons / entities:** [Supermassive Slime](Supermassive-Slime-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

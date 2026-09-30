@@ -38,6 +38,7 @@
 
 ## Related
 
+- **Summons / entities:** Gravity Sphere
 - **Referenced by:** [Magma Surge](Magma-Surge-(Tensura-Reincarnated)), [Earth Jail](Earth-Jail-(Tensura-Reincarnated)), [Oppressor](Oppressor-(Tensura-Reincarnated)), [Reverser](Reverser-(Tensura-Reincarnated)), [Survivor](Survivor-(Tensura-Reincarnated)), [Earth Transform](Earth-Transform-(Tensura-Reincarnated)), [Abnormal Condition Resistance](Abnormal-Condition-Resistance-(Tensura-Reincarnated)), [Abnormal Condition Nullification](Abnormal-Condition-Nullification-(Tensura-Reincarnated)), [Gravity Attack Nullification](Gravity-Attack-Nullification-(Tensura-Reincarnated)), [Imaginator](Imaginator-(TR-Nightmares)), [｢ Mammon, Lord of Greed ｣](Mammon-Lord-of-Greed-(TR-Nightmares)), [Gravity Well](Gravity-Well-(Elite-Tensura)), [Naberius](Naberius-(TensuraMoreSkills)), [Caedros, God of Conquest](Caedros-God-of-Conquest-(TensuraMoreSkills)), [Pain, Lord of Six Paths](Pain-Lord-of-Six-Paths-(TensuraMoreSkills)), [Gravity Flux](Gravity-Flux-(Tensura-Mysticism)), [Coalescence](Coalescence-(Tensura-Mysticism)), [Melancholy](Melancholy-(Tensura-Mysticism)), [Restricted](Restricted-(Tensura-Mysticism))
 
 ## Stats (config defaults)

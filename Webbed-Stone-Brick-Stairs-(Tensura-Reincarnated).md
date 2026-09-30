@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Webbed Stone Bricks](Webbed-Stone-Bricks-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -2,79 +2,100 @@
 
 <small>[Ascension](Ascension)</small>
 
-Ascension adds **69** races. Starting races can be chosen or rolled when you reincarnate; the rest are reached by evolving.
+Ascension adds **69** races: **7** starting, **49** in-between and **13** final.
 
-| Race | Difficulty | Alignment | Evolves into |
-|---|---|---|---|
-| [3 Tailed Fox](3-Tailed-Fox-(Ascension)) | Intermediate | Default | [6 Tailed Fox](6-Tailed-Fox-(Ascension)) |
-| [6 Tailed Fox](6-Tailed-Fox-(Ascension)) | Hard | Default | [9 Tailed Fox](9-Tailed-Fox-(Ascension)) |
-| [9 Tailed Fox](9-Tailed-Fox-(Ascension)) | Extreme | Default | [Divine Kitsune](Divine-Kitsune-(Ascension)) |
-| [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)) | Extreme | Majin | [Chaos Dragon](Chaos-Dragon-(Ascension)) |
-| [Angel](Angel-(Ascension)) | Hard | Holy | [Archangel](Archangel-(Ascension)) |
-| [Archangel](Archangel-(Ascension)) | Hard | Holy | [Seraphim](Seraphim-(Ascension)) |
-| [Ascended Djinn](Ascended-Djinn-(Ascension)) | Extreme | Holy | [Sovereign Djinn](Sovereign-Djinn-(Ascension)) |
-| [Beholder](Beholder-(Ascension)) | Extreme | Majin | [Death Tyrant](Death-Tyrant-(Ascension)) |
-| [Blood Noble](Blood-Noble-(Ascension)) | Intermediate | Default | [Elder Bloodfiend](Elder-Bloodfiend-(Ascension)) |
-| [Bog Ancient](Bog-Ancient-(Ascension)) | Hard | Default | [Frog Monarch](Frog-Monarch-(Ascension)) |
-| [Chaos Dragon](Chaos-Dragon-(Ascension)) | Extreme | Majin |  |
-| [Chaotic Deity](Chaotic-Deity-(Ascension)) | Extreme | Majin |  |
-| [Corrupted Dragon](Corrupted-Dragon-(Ascension)) | Hard | Majin | [Cursed Dragon](Cursed-Dragon-(Ascension)) |
-| [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)) | Hard | Majin | [Corrupted Dragon](Corrupted-Dragon-(Ascension)) |
-| [Cosmic Deity](Cosmic-Deity-(Ascension)) | Extreme | Holy |  |
-| [Cursed Dragon](Cursed-Dragon-(Ascension)) | Extreme | Majin | [Demonic Dragon](Demonic-Dragon-(Ascension)) |
-| [Cursed Dreadnaught](Cursed-Dreadnaught-(Ascension)) | Hard | Majin | [Phantom Corsair](Phantom-Corsair-(Ascension)) |
-| [Cursed Mariner](Cursed-Mariner-(Ascension)) | Hard | Majin | [Cursed Dreadnaught](Cursed-Dreadnaught-(Ascension)) |
-| [Dark Lord Dullahan](Dark-Lord-Dullahan-(Ascension)) | Extreme | Majin |  |
-| [Davy Jones](Davy-Jones-(Ascension)) | Extreme | Majin |  |
-| [Death Knight](Death-Knight-(Ascension)) | Hard | Majin | [Dullahan](Dullahan-(Ascension)) |
-| [Death Tyrant](Death-Tyrant-(Ascension)) | Extreme | Majin |  |
-| [Demon Dragon God](Demon-Dragon-God-(Ascension)) | Extreme | Majin |  |
-| [Demonic Dragon](Demonic-Dragon-(Ascension)) | Extreme | Majin | [Demon Dragon God](Demon-Dragon-God-(Ascension)) |
-| [Divine Angel](Divine-Angel-(Ascension)) | Extreme | Holy | [Cosmic Deity](Cosmic-Deity-(Ascension)) |
-| [Divine King](Divine-King-(Ascension)) | Hard | Holy | [Sun Wukong](Sun-Wukong-(Ascension)) |
-| [Divine Kitsune](Divine-Kitsune-(Ascension)) | Extreme | Default |  |
-| [Dullahan](Dullahan-(Ascension)) | Hard | Majin | [Dark Lord Dullahan](Dark-Lord-Dullahan-(Ascension)) |
-| [Elder Bloodfiend](Elder-Bloodfiend-(Ascension)) | Hard | Default | [Progenitor Bloodfiend](Progenitor-Bloodfiend-(Ascension)) |
-| [Elder Lich](Elder-Lich-(Ascension)) | Hard | Majin | [Lich](Lich-(Ascension)) |
-| [Ender Dragonewt](Ender-Dragonewt-(Ascension)) | Hard | Majin | [Void Dragonewt](Void-Dragonewt-(Ascension)) |
-| [Fallen Angel](Fallen-Angel-(Ascension)) | Extreme | Majin | [Chaotic Deity](Chaotic-Deity-(Ascension)) |
-| [Fledgling Bloodfiend](Fledgling-Bloodfiend-(Ascension)) | Easy | Default | [Kindred Bloodfiend](Kindred-Bloodfiend-(Ascension)) |
-| [Frog](Frog-(Ascension)) | Easy | Default | [Giant Frog](Giant-Frog-(Ascension)) |
-| [Frog Monarch](Frog-Monarch-(Ascension)) | Extreme | Default |  |
-| [Gauth](Gauth-(Ascension)) | Extreme | Majin | [Beholder](Beholder-(Ascension)) |
-| [Gazer](Gazer-(Ascension)) | Hard | Majin | [Spectator](Spectator-(Ascension)) |
-| [Giant Frog](Giant-Frog-(Ascension)) | Easy | Default | [Poison Toad](Poison-Toad-(Ascension)) |
-| [Infinite Djinn](Infinite-Djinn-(Ascension)) | Extreme | Holy | [Omniversal Djinn](Omniversal-Djinn-(Ascension)) |
-| [Kindred Bloodfiend](Kindred-Bloodfiend-(Ascension)) | Easy | Default | [Blood Noble](Blood-Noble-(Ascension)) |
-| [Kitsune](Kitsune-(Ascension)) | Intermediate | Default | [3 Tailed Fox](3-Tailed-Fox-(Ascension)) |
-| [Lich](Lich-(Ascension)) | Hard | Majin | [Lich King](Lich-King-(Ascension)) |
-| [Lich King](Lich-King-(Ascension)) | Extreme | Majin |  |
-| [Mage Skeleton](Mage-Skeleton-(Ascension)) | Intermediate | Majin | [Elder Lich](Elder-Lich-(Ascension)) |
-| [Mindwitness](Mindwitness-(Ascension)) | Hard | Majin | [Gauth](Gauth-(Ascension)) |
-| [Monkey](Monkey-(Ascension)) | Easy | Default | [Monkey Warrior](Monkey-Warrior-(Ascension)) |
-| [Monkey King](Monkey-King-(Ascension)) | Intermediate | Default | [Divine King](Divine-King-(Ascension)) |
-| [Monkey Martial Artist](Monkey-Martial-Artist-(Ascension)) | Intermediate | Default | [Monkey King](Monkey-King-(Ascension)) |
-| [Monkey Warrior](Monkey-Warrior-(Ascension)) | Easy | Default | [Monkey Martial Artist](Monkey-Martial-Artist-(Ascension)) |
-| [Omniversal Djinn](Omniversal-Djinn-(Ascension)) | Extreme | Holy |  |
-| [Phantom Corsair](Phantom-Corsair-(Ascension)) | Hard | Majin | [Davy Jones](Davy-Jones-(Ascension)) |
-| [Phantom Djinn](Phantom-Djinn-(Ascension)) | Intermediate | Default | [Royal Djinn](Royal-Djinn-(Ascension)) |
-| [Poison Toad](Poison-Toad-(Ascension)) | Intermediate | Default | [Swamp Sovereign](Swamp-Sovereign-(Ascension)) |
-| [Primordial Djinn](Primordial-Djinn-(Ascension)) | Hard | Holy | [Ascended Djinn](Ascended-Djinn-(Ascension)) |
-| [Progenitor Bloodfiend](Progenitor-Bloodfiend-(Ascension)) | Extreme | Default |  |
-| [Royal Djinn](Royal-Djinn-(Ascension)) | Intermediate | Holy | [Wishbound Djinn](Wishbound-Djinn-(Ascension)) |
-| [Seraphim](Seraphim-(Ascension)) | Extreme | Holy | [Divine Angel](Divine-Angel-(Ascension)), [Fallen Angel](Fallen-Angel-(Ascension)) |
-| [Skeleton](Skeleton-(Ascension)) | Intermediate | Majin | [Skeleton Warrior](Skeleton-Warrior-(Ascension)), [Mage Skeleton](Mage-Skeleton-(Ascension)) |
-| [Skeleton Warrior](Skeleton-Warrior-(Ascension)) | Intermediate | Majin | [Death Knight](Death-Knight-(Ascension)) |
-| [Sovereign Djinn](Sovereign-Djinn-(Ascension)) | Extreme | Holy | [Infinite Djinn](Infinite-Djinn-(Ascension)) |
-| [Spectator](Spectator-(Ascension)) | Hard | Majin | [Mindwitness](Mindwitness-(Ascension)) |
-| [Sun Wukong](Sun-Wukong-(Ascension)) | Extreme | Holy |  |
-| [Swamp Sovereign](Swamp-Sovereign-(Ascension)) | Intermediate | Default | [Bog Ancient](Bog-Ancient-(Ascension)), [Venom Lord](Venom-Lord-(Ascension)) |
-| [Trickster Djinn](Trickster-Djinn-(Ascension)) | Easy | Default | [Phantom Djinn](Phantom-Djinn-(Ascension)) |
-| [Venom Lord](Venom-Lord-(Ascension)) | Hard | Default | [Frog Monarch](Frog-Monarch-(Ascension)) |
-| [Void Dragonewt](Void-Dragonewt-(Ascension)) | Hard | Majin | [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)) |
-| [Whisper Djinn](Whisper-Djinn-(Ascension)) | Easy | Default | [Trickster Djinn](Trickster-Djinn-(Ascension)) |
-| [Wishbound Djinn](Wishbound-Djinn-(Ascension)) | Hard | Holy | [Primordial Djinn](Primordial-Djinn-(Ascension)) |
-| [Zombie](Zombie-(Ascension)) | Easy | Majin | [Skeleton](Skeleton-(Ascension)) |
+- **Starting:** the first race of its evolution line. Nothing evolves into it, so you get it by reincarnating into it or through a special item, skill or event.
+- **In-between:** reached by evolving, and can evolve further.
+- **Final:** the last step of its line. It does not evolve any further.
+
+Races that link to other mods' races (for example an addon race that evolves from a Tensura race) are placed using the whole pack's evolution trees.
+
+Jump to: [Starting races (7)](#starting-races) &middot; [In-between races (49)](#in-between-races) &middot; [Final evolutions (13)](#final-evolutions)
+
+## Starting races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Angel](Angel-(Ascension)) | Starting | Hard | Holy |  | [Archangel](Archangel-(Ascension)), [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)), [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)) |
+| [Fledgling Bloodfiend](Fledgling-Bloodfiend-(Ascension)) | Starting | Easy | Default |  | [Kindred Bloodfiend](Kindred-Bloodfiend-(Ascension)) |
+| [Frog](Frog-(Ascension)) | Starting | Easy | Default |  | [Giant Frog](Giant-Frog-(Ascension)) |
+| [Gazer](Gazer-(Ascension)) | Starting | Hard | Majin |  | [Spectator](Spectator-(Ascension)) |
+| [Kitsune](Kitsune-(Ascension)) | Starting | Intermediate | Default |  | [3 Tailed Fox](3-Tailed-Fox-(Ascension)) |
+| [Monkey](Monkey-(Ascension)) | Starting | Easy | Default |  | [Monkey Warrior](Monkey-Warrior-(Ascension)) |
+| [Whisper Djinn](Whisper-Djinn-(Ascension)) | Starting | Easy | Default |  | [Trickster Djinn](Trickster-Djinn-(Ascension)) |
+
+## In-between races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [3 Tailed Fox](3-Tailed-Fox-(Ascension)) | In-between | Intermediate | Default | [Kitsune](Kitsune-(Ascension)) | [6 Tailed Fox](6-Tailed-Fox-(Ascension)) |
+| [6 Tailed Fox](6-Tailed-Fox-(Ascension)) | In-between | Hard | Default | [3 Tailed Fox](3-Tailed-Fox-(Ascension)) | [9 Tailed Fox](9-Tailed-Fox-(Ascension)) |
+| [9 Tailed Fox](9-Tailed-Fox-(Ascension)) | In-between | Extreme | Default | [6 Tailed Fox](6-Tailed-Fox-(Ascension)) | [Divine Kitsune](Divine-Kitsune-(Ascension)) |
+| [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)) | In-between | Extreme | Majin | [Void Dragonewt](Void-Dragonewt-(Ascension)) | [Chaos Dragon](Chaos-Dragon-(Ascension)) |
+| [Archangel](Archangel-(Ascension)) | In-between | Hard | Holy | [Angel](Angel-(Ascension)) | [Seraphim](Seraphim-(Ascension)), [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)), [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)) |
+| [Ascended Djinn](Ascended-Djinn-(Ascension)) | In-between | Extreme | Holy | [Primordial Djinn](Primordial-Djinn-(Ascension)) | [Sovereign Djinn](Sovereign-Djinn-(Ascension)) |
+| [Beholder](Beholder-(Ascension)) | In-between | Extreme | Majin | [Gauth](Gauth-(Ascension)) | [Death Tyrant](Death-Tyrant-(Ascension)) |
+| [Blood Noble](Blood-Noble-(Ascension)) | In-between | Intermediate | Default | [Kindred Bloodfiend](Kindred-Bloodfiend-(Ascension)) | [Elder Bloodfiend](Elder-Bloodfiend-(Ascension)) |
+| [Bog Ancient](Bog-Ancient-(Ascension)) | In-between | Hard | Default | [Swamp Sovereign](Swamp-Sovereign-(Ascension)) | [Frog Monarch](Frog-Monarch-(Ascension)) |
+| [Corrupted Dragon](Corrupted-Dragon-(Ascension)) | In-between | Hard | Majin | [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)) | [Cursed Dragon](Cursed-Dragon-(Ascension)) |
+| [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)) | In-between | Hard | Majin | [Dragonewt](Dragonewt-(Tensura-Reincarnated)) | [Corrupted Dragon](Corrupted-Dragon-(Ascension)) |
+| [Cursed Dragon](Cursed-Dragon-(Ascension)) | In-between | Extreme | Majin | [Corrupted Dragon](Corrupted-Dragon-(Ascension)) | [Demonic Dragon](Demonic-Dragon-(Ascension)) |
+| [Cursed Dreadnaught](Cursed-Dreadnaught-(Ascension)) | In-between | Hard | Majin | [Cursed Mariner](Cursed-Mariner-(Ascension)) | [Phantom Corsair](Phantom-Corsair-(Ascension)) |
+| [Cursed Mariner](Cursed-Mariner-(Ascension)) | In-between | Hard | Majin | [Wight](Wight-(Tensura-Reincarnated)) | [Cursed Dreadnaught](Cursed-Dreadnaught-(Ascension)) |
+| [Death Knight](Death-Knight-(Ascension)) | In-between | Hard | Majin | [Skeleton Warrior](Skeleton-Warrior-(Ascension)) | [Dullahan](Dullahan-(Ascension)) |
+| [Demonic Dragon](Demonic-Dragon-(Ascension)) | In-between | Extreme | Majin | [Cursed Dragon](Cursed-Dragon-(Ascension)) | [Demon Dragon God](Demon-Dragon-God-(Ascension)) |
+| [Divine Angel](Divine-Angel-(Ascension)) | In-between | Extreme | Holy | [Seraphim](Seraphim-(Ascension)) | [Cosmic Deity](Cosmic-Deity-(Ascension)) |
+| [Divine King](Divine-King-(Ascension)) | In-between | Hard | Holy | [Monkey King](Monkey-King-(Ascension)) | [Sun Wukong](Sun-Wukong-(Ascension)) |
+| [Dullahan](Dullahan-(Ascension)) | In-between | Hard | Majin | [Death Knight](Death-Knight-(Ascension)) | [Dark Lord Dullahan](Dark-Lord-Dullahan-(Ascension)) |
+| [Elder Bloodfiend](Elder-Bloodfiend-(Ascension)) | In-between | Hard | Default | [Blood Noble](Blood-Noble-(Ascension)) | [Progenitor Bloodfiend](Progenitor-Bloodfiend-(Ascension)) |
+| [Elder Lich](Elder-Lich-(Ascension)) | In-between | Hard | Majin | [Mage Skeleton](Mage-Skeleton-(Ascension)) | [Lich](Lich-(Ascension)) |
+| [Ender Dragonewt](Ender-Dragonewt-(Ascension)) | In-between | Hard | Majin | [Dragonewt](Dragonewt-(Tensura-Reincarnated)) | [Void Dragonewt](Void-Dragonewt-(Ascension)) |
+| [Fallen Angel](Fallen-Angel-(Ascension)) | In-between | Extreme | Majin | [Seraphim](Seraphim-(Ascension)) | [Chaotic Deity](Chaotic-Deity-(Ascension)) |
+| [Gauth](Gauth-(Ascension)) | In-between | Extreme | Majin | [Mindwitness](Mindwitness-(Ascension)) | [Beholder](Beholder-(Ascension)) |
+| [Giant Frog](Giant-Frog-(Ascension)) | In-between | Easy | Default | [Frog](Frog-(Ascension)) | [Poison Toad](Poison-Toad-(Ascension)) |
+| [Infinite Djinn](Infinite-Djinn-(Ascension)) | In-between | Extreme | Holy | [Sovereign Djinn](Sovereign-Djinn-(Ascension)) | [Omniversal Djinn](Omniversal-Djinn-(Ascension)) |
+| [Kindred Bloodfiend](Kindred-Bloodfiend-(Ascension)) | In-between | Easy | Default | [Fledgling Bloodfiend](Fledgling-Bloodfiend-(Ascension)) | [Blood Noble](Blood-Noble-(Ascension)) |
+| [Lich](Lich-(Ascension)) | In-between | Hard | Majin | [Elder Lich](Elder-Lich-(Ascension)) | [Lich King](Lich-King-(Ascension)) |
+| [Mage Skeleton](Mage-Skeleton-(Ascension)) | In-between | Intermediate | Majin | [Skeleton](Skeleton-(Ascension)) | [Elder Lich](Elder-Lich-(Ascension)) |
+| [Mindwitness](Mindwitness-(Ascension)) | In-between | Hard | Majin | [Spectator](Spectator-(Ascension)) | [Gauth](Gauth-(Ascension)) |
+| [Monkey King](Monkey-King-(Ascension)) | In-between | Intermediate | Default | [Monkey Martial Artist](Monkey-Martial-Artist-(Ascension)) | [Divine King](Divine-King-(Ascension)) |
+| [Monkey Martial Artist](Monkey-Martial-Artist-(Ascension)) | In-between | Intermediate | Default | [Monkey Warrior](Monkey-Warrior-(Ascension)) | [Monkey King](Monkey-King-(Ascension)) |
+| [Monkey Warrior](Monkey-Warrior-(Ascension)) | In-between | Easy | Default | [Monkey](Monkey-(Ascension)) | [Monkey Martial Artist](Monkey-Martial-Artist-(Ascension)) |
+| [Phantom Corsair](Phantom-Corsair-(Ascension)) | In-between | Hard | Majin | [Cursed Dreadnaught](Cursed-Dreadnaught-(Ascension)) | [Davy Jones](Davy-Jones-(Ascension)) |
+| [Phantom Djinn](Phantom-Djinn-(Ascension)) | In-between | Intermediate | Default | [Trickster Djinn](Trickster-Djinn-(Ascension)) | [Royal Djinn](Royal-Djinn-(Ascension)) |
+| [Poison Toad](Poison-Toad-(Ascension)) | In-between | Intermediate | Default | [Giant Frog](Giant-Frog-(Ascension)) | [Swamp Sovereign](Swamp-Sovereign-(Ascension)) |
+| [Primordial Djinn](Primordial-Djinn-(Ascension)) | In-between | Hard | Holy | [Wishbound Djinn](Wishbound-Djinn-(Ascension)) | [Ascended Djinn](Ascended-Djinn-(Ascension)) |
+| [Royal Djinn](Royal-Djinn-(Ascension)) | In-between | Intermediate | Holy | [Phantom Djinn](Phantom-Djinn-(Ascension)) | [Wishbound Djinn](Wishbound-Djinn-(Ascension)) |
+| [Seraphim](Seraphim-(Ascension)) | In-between | Extreme | Holy | [Archangel](Archangel-(Ascension)) | [Divine Angel](Divine-Angel-(Ascension)), [Fallen Angel](Fallen-Angel-(Ascension)) |
+| [Skeleton](Skeleton-(Ascension)) | In-between | Intermediate | Majin | [Zombie](Zombie-(Ascension)) | [Skeleton Warrior](Skeleton-Warrior-(Ascension)), [Mage Skeleton](Mage-Skeleton-(Ascension)) |
+| [Skeleton Warrior](Skeleton-Warrior-(Ascension)) | In-between | Intermediate | Majin | [Skeleton](Skeleton-(Ascension)) | [Death Knight](Death-Knight-(Ascension)) |
+| [Sovereign Djinn](Sovereign-Djinn-(Ascension)) | In-between | Extreme | Holy | [Ascended Djinn](Ascended-Djinn-(Ascension)) | [Infinite Djinn](Infinite-Djinn-(Ascension)) |
+| [Spectator](Spectator-(Ascension)) | In-between | Hard | Majin | [Gazer](Gazer-(Ascension)) | [Mindwitness](Mindwitness-(Ascension)) |
+| [Swamp Sovereign](Swamp-Sovereign-(Ascension)) | In-between | Intermediate | Default | [Poison Toad](Poison-Toad-(Ascension)) | [Bog Ancient](Bog-Ancient-(Ascension)), [Venom Lord](Venom-Lord-(Ascension)) |
+| [Trickster Djinn](Trickster-Djinn-(Ascension)) | In-between | Easy | Default | [Whisper Djinn](Whisper-Djinn-(Ascension)) | [Phantom Djinn](Phantom-Djinn-(Ascension)) |
+| [Venom Lord](Venom-Lord-(Ascension)) | In-between | Hard | Default | [Swamp Sovereign](Swamp-Sovereign-(Ascension)) | [Frog Monarch](Frog-Monarch-(Ascension)) |
+| [Void Dragonewt](Void-Dragonewt-(Ascension)) | In-between | Hard | Majin | [Ender Dragonewt](Ender-Dragonewt-(Ascension)) | [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)) |
+| [Wishbound Djinn](Wishbound-Djinn-(Ascension)) | In-between | Hard | Holy | [Royal Djinn](Royal-Djinn-(Ascension)) | [Primordial Djinn](Primordial-Djinn-(Ascension)) |
+| [Zombie](Zombie-(Ascension)) | In-between | Easy | Majin | [Wight](Wight-(Tensura-Reincarnated)) | [Skeleton](Skeleton-(Ascension)) |
+
+## Final evolutions
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Chaos Dragon](Chaos-Dragon-(Ascension)) | Final | Extreme | Majin | [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)) |  |
+| [Chaotic Deity](Chaotic-Deity-(Ascension)) | Final | Extreme | Majin | [Fallen Angel](Fallen-Angel-(Ascension)) |  |
+| [Cosmic Deity](Cosmic-Deity-(Ascension)) | Final | Extreme | Holy | [Divine Angel](Divine-Angel-(Ascension)) |  |
+| [Dark Lord Dullahan](Dark-Lord-Dullahan-(Ascension)) | Final | Extreme | Majin | [Dullahan](Dullahan-(Ascension)) |  |
+| [Davy Jones](Davy-Jones-(Ascension)) | Final | Extreme | Majin | [Phantom Corsair](Phantom-Corsair-(Ascension)) |  |
+| [Death Tyrant](Death-Tyrant-(Ascension)) | Final | Extreme | Majin | [Beholder](Beholder-(Ascension)) |  |
+| [Demon Dragon God](Demon-Dragon-God-(Ascension)) | Final | Extreme | Majin | [Demonic Dragon](Demonic-Dragon-(Ascension)) |  |
+| [Divine Kitsune](Divine-Kitsune-(Ascension)) | Final | Extreme | Default | [9 Tailed Fox](9-Tailed-Fox-(Ascension)) |  |
+| [Frog Monarch](Frog-Monarch-(Ascension)) | Final | Extreme | Default | [Bog Ancient](Bog-Ancient-(Ascension)), [Venom Lord](Venom-Lord-(Ascension)) |  |
+| [Lich King](Lich-King-(Ascension)) | Final | Extreme | Majin | [Lich](Lich-(Ascension)) |  |
+| [Omniversal Djinn](Omniversal-Djinn-(Ascension)) | Final | Extreme | Holy | [Infinite Djinn](Infinite-Djinn-(Ascension)) |  |
+| [Progenitor Bloodfiend](Progenitor-Bloodfiend-(Ascension)) | Final | Extreme | Default | [Elder Bloodfiend](Elder-Bloodfiend-(Ascension)) |  |
+| [Sun Wukong](Sun-Wukong-(Ascension)) | Final | Extreme | Holy | [Divine King](Divine-King-(Ascension)) |  |
+
 
 ## Evolution trees
 

@@ -14,5 +14,9 @@
 
 </div>
 
+## What it does
+
+A key for the matching Elite Tensura **crate** ([Common Crate](Common-Crate-(Elite-Tensura)), [Rare Crate](Rare-Crate-(Elite-Tensura)) or [Elite Crate](Elite-Crate-(Elite-Tensura))): use it on the crate to open it for a random reward. Chronicle dailies give Common keys.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/miscellaneous/elite-key/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/miscellaneous/elite-key/)</sub>

@@ -39,7 +39,8 @@
 
 ## Related
 
-- **Referenced by:** [Thunder Orb](Thunder-Orb-(Tensura-Reincarnated)), [Thunder Rain](Thunder-Rain-(Tensura-Reincarnated-abilitie))
+- **Summons / entities:** Lightning Bolt
+- **Referenced by:** [Thunder Orb](Thunder-Orb-(Tensura-Reincarnated)), [Thunder Rain](Thunder-Rain-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

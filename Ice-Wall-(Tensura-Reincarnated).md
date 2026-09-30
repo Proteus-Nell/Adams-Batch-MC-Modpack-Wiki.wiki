@@ -38,6 +38,7 @@
 ## Related
 
 - **Effects:** [Chill](Chill-(Tensura-Reincarnated)), [Frost](Frost-(Tensura-Reincarnated))
+- **Summons / entities:** Ice Pillar
 
 ## Stats (config defaults)
 

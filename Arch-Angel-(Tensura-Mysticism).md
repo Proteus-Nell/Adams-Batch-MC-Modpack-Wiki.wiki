@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `mysticism:arch_angel` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Holy |
 | **Aura** | 100,000 - 105,000 |
@@ -24,7 +25,7 @@
 ## Evolution
 
 - **Evolves from:** [Greater Angel](Greater-Angel-(Tensura-Mysticism))
-- **Evolves into:** [Cherub](Cherub-(Tensura-Mysticism))
+- **Evolves into:** [Cherub](Cherub-(Tensura-Mysticism)), [Tengu](Tengu-(Tensura-Mysticism))
 - **Default evolution:** [Cherub](Cherub-(Tensura-Mysticism))
 - **On awakening (True Demon Lord / True Hero):** [Cherub](Cherub-(Tensura-Mysticism))
 - **During the Harvest Festival:** [Cherub](Cherub-(Tensura-Mysticism))

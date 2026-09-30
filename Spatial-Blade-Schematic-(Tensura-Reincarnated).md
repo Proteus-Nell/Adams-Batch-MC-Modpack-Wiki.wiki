@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Severer Blade](Severer-Blade-(Tensura-Reincarnated)) and [Spatial Blade](Spatial-Blade-(Tensura-Reincarnated)). It is dropped by [Kyoya Tachibana](Kyoya-Tachibana-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

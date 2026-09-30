@@ -21,7 +21,7 @@ Strong skills that can be learned, evolved from Common skills or granted by race
 | ![](assets/icons/tensura/skill/godwolf_sense.png) | [Godwolf Sense](Godwolf-Sense-(Tensura-Reincarnated)) | Improve your senses to be able to see in the dark or even spot invisible entities nearby. |
 | ![](assets/icons/tensura/skill/gravity_domination.png) | [Gravity Domination](Gravity-Domination-(Tensura-Reincarnated)) | Boosts Gravity abilities by a large amount and allows you to fly without hindrance. |
 | ![](assets/icons/tensura/skill/gravity_manipulation.png) | [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated)) | Boosts Gravity abilities by a decent amount and allows you to fly without hindrance. |
-| ![](assets/icons/tensura/skill/haki.png) | [Haki](Haki-(Tensura-Reincarnated-abilitie)) | Project your aura to cow nearby foes into submission. |
+| ![](assets/icons/tensura/skill/haki.png) | [Haki](Haki-(Tensura-Reincarnated)) | Project your aura to cow nearby foes into submission. |
 | ![](assets/icons/tensura/skill/heat_wave.png) | [Heat Wave](Heat-Wave-(Tensura-Reincarnated)) | Shoot a fiery projectile or summon a short-ranged fire storm which will damage all nearby entities. |
 | ![](assets/icons/tensura/skill/heavenly_eye.png) | [Heavenly Eye](Heavenly-Eye-(Tensura-Reincarnated)) | Project your otherworldly gaze to see all nearby entities and partially ignore dodging abilities. |
 | ![](assets/icons/tensura/skill/hero_haki.png) | [Hero Haki](Hero-Haki-(Tensura-Reincarnated)) | Use your Hero Aura to inspire your allies and terrify your enemies. |
@@ -44,7 +44,7 @@ Strong skills that can be learned, evolved from Common skills or granted by race
 | ![](assets/icons/tensura/skill/molecular_manipulation.png) | [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)) | Use your intricate knowledge and power over the building blocks of the world to obtain blocks and move entities. |
 | ![](assets/icons/tensura/skill/mortal_fear.png) | [Mortal Fear](Mortal-Fear-(Tensura-Reincarnated)) | Inspire a gripping fear of death in weaker enemies while empowering your allies. |
 | ![](assets/icons/tensura/skill/multilayer_barrier.png) | [Multilayer Barrier](Multilayer-Barrier-(Tensura-Reincarnated)) | Protect yourself with a multitude of powerful defensive barriers. |
-| ![](assets/icons/tensura/skill/sacred_haki.png) | [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie)) | Strike fear into the hearts of evil and give strength to your allies. |
+| ![](assets/icons/tensura/skill/sacred_haki.png) | [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated)) | Strike fear into the hearts of evil and give strength to your allies. |
 | ![](assets/icons/tensura/skill/sage.png) | [Sage](Sage-(Tensura-Reincarnated)) | Increase the speed at which you learn and master skills, magic and arts. |
 | ![](assets/icons/tensura/skill/sense_heat_source.png) | [Sense Heat Source](Sense-Heat-Source-(Tensura-Reincarnated)) | Highlights entities that generate heat nearby. |
 | ![](assets/icons/tensura/skill/sense_soundwave.png) | [Sense Soundwave](Sense-Soundwave-(Tensura-Reincarnated)) | Empower your ears to precisely locate any nearby entities. |

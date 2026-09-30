@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Serpent Scalemail Boots](Serpent-Scalemail-Boots-(Tensura-Reincarnated)), [Serpent Scalemail Chestplate](Serpent-Scalemail-Chestplate-(Tensura-Reincarnated)), [Serpent Scalemail Helmet](Serpent-Scalemail-Helmet-(Tensura-Reincarnated)) and [Serpent Scalemail Leggings](Serpent-Scalemail-Leggings-(Tensura-Reincarnated)). It is dropped by [Tempest Serpent](Tempest-Serpent-(Tensura-Reincarnated-mob)).
+
 ## Obtaining
 
 ### Loot

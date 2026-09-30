@@ -1,15 +1,23 @@
 # Evil Centipede
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Misc</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:evil_centipede_body` |
+| **Type** | Misc |
+| **Follow range** | 32 |
+| **Hitbox** | 0.65 x 0.9 blocks |
+| **Fire immune** | Yes |
 | **Spawn egg** |  Evil Centipede Spawn Egg |
 
 </div>
+
+## What it does
+
+An entity.
 
 ## Tags
 

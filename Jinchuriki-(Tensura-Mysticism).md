@@ -41,7 +41,7 @@
 ## Related
 
 - **Effects:** [Tailed Beast Cloak](Tailed-Beast-Cloak-(Tensura-Mysticism))
-- **Summons / entities:** [Uncontrolled Jinchuriki](Uncontrolled-Jinchuriki-(Tensura-Mysticism))
+- **Summons / entities:** Tensura, Tailed Beast Bomb, [Uncontrolled Jinchuriki](Uncontrolled-Jinchuriki-(Tensura-Mysticism))
 
 ## Stats (config defaults)
 

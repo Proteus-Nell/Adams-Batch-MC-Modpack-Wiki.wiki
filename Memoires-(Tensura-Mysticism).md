@@ -1,18 +1,32 @@
 # Memoires
 
-<small>[Tensura: Mysticism](Tensura-Mysticism) &rsaquo; [Mobs](Tensura-Mysticism-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Mysticism](Tensura-Mysticism) &rsaquo; [Mobs](Tensura-Mysticism-Mobs) &rsaquo; Bosses</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `mysticism:memoires` |
+| **Type** | Boss |
+| **Health** | 1,800 |
+| **Attack damage** | 25 |
+| **Armor** | 100 |
+| **Speed** | 0.15 |
+| **Follow range** | 150 |
+| **Knockback resistance** | 0.8 |
 | **Magicule (EP)** | 325,000 - 350,000 |
 | **Aura** | 285,000 - 295,000 |
 | **Spiritual health** | 13,200 |
+| **Hitbox** | 0.6 x 1.8 blocks |
 | **Spawn egg** |  [Memoires Spawn Egg](Memoires-Spawn-Egg-(Tensura-Mysticism)) |
 
 </div>
+
+## What it does
+
+**Memoires**, a boss of the [Elemental Realm](Elemental-Realm-(Tensura-Mysticism)). It spawns naturally (rarely) in the realm's biomes, wielding [Axiom](Axiom-(Tensura-Mysticism)) and [Waltz](Waltz-(Tensura-Mysticism)). If it falls below Y -60 it's teleported back up. Slaying it is one of the requirements to evolve into [Divine Inferius](Divine-Inferius-(Tensura-Mysticism)).
+
+A boss with **1,800** health, **25** attack damage and **325,000-350,000** magicule. It has 20 skills you can take from it with Predator-type skills.
 
 ## Abilities
 

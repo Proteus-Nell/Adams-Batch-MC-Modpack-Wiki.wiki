@@ -43,6 +43,7 @@
 
 ## Related
 
+- **Summons / entities:** Heat Storm, Heat Sphere
 - **Referenced by:** [Flame Manipulation](Flame-Manipulation-(Tensura-Reincarnated)), [｢ Amaterasu, Lord of Shimmering Flames ｣](Amaterasu-Lord-of-Shimmering-Flames-(TR-Nightmares)), [Phainon, The Deliverer](Phainon-The-Deliverer-(TensuraMoreSkills))
 
 ## Stats (config defaults)

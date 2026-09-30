@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **1** hunger (0.5 shanks) and **1.4** saturation. Used to make [Cooked Sissie Fin](Cooked-Sissie-Fin-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Sissie](Sissie-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -62,6 +62,7 @@
 
 - **Related skills:** [｢ Gabriel, Lord of Patience ｣](Gabriel-Lord-of-Patience-(TR-Nightmares)), [｢ Leviathan, Lord of Envy ｣](Leviathan-Lord-of-Envy-(TR-Nightmares)), [Thermal Fluctuation Nullification](Thermal-Fluctuation-Nullification-(Tensura-Reincarnated))
 - **Effects:** [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated)), [Inferior](Inferior-(TR-Nightmares)), [Heat Death](Heat-Death-(TR-Nightmares)), [Ending Soul](Ending-Soul-(TR-Nightmares)), [Chill](Chill-(Tensura-Reincarnated)), [White Lock](White-Lock-(TR-Nightmares)), [Jealous](Jealous-(TR-Nightmares)), [Envied](Envied-(TR-Nightmares)), [Stolen Luck](Stolen-Luck-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Cessation](Cessation-(TR-Nightmares))
 
 ## Stats (config defaults)

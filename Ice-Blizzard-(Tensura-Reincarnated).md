@@ -40,7 +40,7 @@
 
 ## Related
 
-- **Related skills:** [Blizzard](Blizzard-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Blizzard](Blizzard-(Tensura-Reincarnated))
 - **Effects:** [Chill](Chill-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

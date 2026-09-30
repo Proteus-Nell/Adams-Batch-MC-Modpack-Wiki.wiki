@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated)), [Long Bow](Long-Bow-(Tensura-Reincarnated)), [Short Bow](Short-Bow-(Tensura-Reincarnated)), [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated)) and [War Bow](War-Bow-(Tensura-Reincarnated)). It is found in 2 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

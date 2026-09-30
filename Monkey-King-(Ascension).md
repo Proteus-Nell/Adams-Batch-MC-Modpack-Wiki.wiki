@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:monkey_king` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Intermediate |
 | **Alignment** | Default |
 | **Aura** | 300 - 300 |
@@ -65,10 +66,10 @@ Granted automatically when you become this race.
 
 This race can learn these skills through training.
 
-- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/thought_acceleration.png) [Thought Acceleration](Thought-Acceleration-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/magic_sense.png) [Magic Sense](Magic-Sense-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/haki.png) [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/haki.png) [Haki](Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/ultra_instinct.png) [Ultra-Instinct](Ultra-Instinct-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/steel_strength.png) [Steel Strength](Steel-Strength-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/strengthen_body.png) [Strengthen Body](Strengthen-Body-(Tensura-Reincarnated))

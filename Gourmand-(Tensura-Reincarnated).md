@@ -39,6 +39,7 @@
 ## Related
 
 - **Effects:** [Fear](Fear-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

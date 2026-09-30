@@ -42,6 +42,7 @@
 ## Related
 
 - **Effects:** [Future Vision](Future-Vision-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

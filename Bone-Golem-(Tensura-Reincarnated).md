@@ -1,14 +1,21 @@
 # Bone Golem
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:bone_golem` |
+| **Type** | Monster |
+| **Follow range** | 0 |
+| **Hitbox** | 0.6 x 2 blocks |
 
 </div>
+
+## What it does
+
+A hostile mob.
 
 ## Tags
 

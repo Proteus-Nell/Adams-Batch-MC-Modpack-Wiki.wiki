@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+The ore of Etherium, found in End Stone on the **outer End islands** (the biomes where End Cities generate), in small veins. It glows faintly, needs a diamond pickaxe, and drops Raw Etherium and some experience.
+
+Ore block. Mining it drops [Raw Etherium](Raw-Etherium-(EnigmaticLegacy-Plus)). You need a diamond pickaxe or better. Used to make [Raw Etherium](Raw-Etherium-(EnigmaticLegacy-Plus)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

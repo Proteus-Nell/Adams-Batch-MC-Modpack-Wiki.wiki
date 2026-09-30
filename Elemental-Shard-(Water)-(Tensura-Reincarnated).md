@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Element Core (Water)](Element-Core-(Water)-(Tensura-Reincarnated)). It is dropped by [Aqua Frog](Aqua-Frog-(Tensura-Reincarnated)) and [Undine](Undine-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

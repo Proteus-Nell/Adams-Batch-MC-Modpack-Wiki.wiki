@@ -11,5 +11,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Beast Gnome](Beast-Gnome-(Tensura-Reincarnated)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/beast-gnome-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/beast-gnome-spawn-egg/)</sub>

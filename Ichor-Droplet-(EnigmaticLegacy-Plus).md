@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Tome of Divination](Tome-of-Divination-(EnigmaticLegacy-Plus)), [Holy Stone](Holy-Stone-(EnigmaticLegacy-Plus)), [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus)), [Ichoroot](Ichoroot-(EnigmaticLegacy-Plus)), [Ode to Living Beings](Ode-to-Living-Beings-(EnigmaticLegacy-Plus)) and 4 more. It is dropped by [Purified Ichor Spirit](Purified-Ichor-Spirit-(EnigmaticLegacy-Plus)), [Piglin Wanderer](Piglin-Wanderer-(EnigmaticLegacy-Plus)) and Ghast Addon and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot
@@ -26,7 +30,7 @@
 
 ## Used in
 
-[Tome of Divination](Tome-of-Divination-(EnigmaticLegacy-Plus)), [Holy Stone](Holy-Stone-(EnigmaticLegacy-Plus)), [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus-item)), [Ichoroot](Ichoroot-(EnigmaticLegacy-Plus)), [Ode to Living Beings](Ode-to-Living-Beings-(EnigmaticLegacy-Plus)), [Pure Heart](Pure-Heart-(EnigmaticLegacy-Plus)), [Pseudo-Sacred Chalice](Pseudo-Sacred-Chalice-(EnigmaticLegacy-Plus)), [Spellstone Table](Spellstone-Table-(EnigmaticLegacy-Plus)), [Scroll of Thunder Embrace](Scroll-of-Thunder-Embrace-(EnigmaticLegacy-Plus))
+[Tome of Divination](Tome-of-Divination-(EnigmaticLegacy-Plus)), [Holy Stone](Holy-Stone-(EnigmaticLegacy-Plus)), [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus)), [Ichoroot](Ichoroot-(EnigmaticLegacy-Plus)), [Ode to Living Beings](Ode-to-Living-Beings-(EnigmaticLegacy-Plus)), [Pure Heart](Pure-Heart-(EnigmaticLegacy-Plus)), [Pseudo-Sacred Chalice](Pseudo-Sacred-Chalice-(EnigmaticLegacy-Plus)), [Spellstone Table](Spellstone-Table-(EnigmaticLegacy-Plus)), [Scroll of Thunder Embrace](Scroll-of-Thunder-Embrace-(EnigmaticLegacy-Plus))
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/generic/ichor-droplet/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/generic/ichor-droplet/)</sub>

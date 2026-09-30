@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `trnightmare:soul_beast` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Default |
 | **Aura** | 360,000 - 650,000 |
@@ -26,6 +27,7 @@
 - **Evolves from:** [Ninetail](Ninetail-(TR-Nightmares))
 - **Evolves into:** [Divine Fox](Divine-Fox-(TR-Nightmares))
 - **Default evolution:** [Divine Fox](Divine-Fox-(TR-Nightmares))
+- **During the Harvest Festival:** [Divine Fox](Divine-Fox-(TR-Nightmares))
 
 ### Requirements to evolve into Soul Beast
 

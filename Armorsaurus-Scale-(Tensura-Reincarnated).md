@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Armorsaurus Scalemail Boots](Armorsaurus-Scalemail-Boots-(Tensura-Reincarnated)), [Armorsaurus Scalemail Chestplate](Armorsaurus-Scalemail-Chestplate-(Tensura-Reincarnated)), [Armorsaurus Scalemail Helmet](Armorsaurus-Scalemail-Helmet-(Tensura-Reincarnated)), [Armorsaurus Scalemail Leggings](Armorsaurus-Scalemail-Leggings-(Tensura-Reincarnated)) and [Armorsaurus Shield](Armorsaurus-Shield-(Tensura-Reincarnated)). It is dropped by [Armorsaurus](Armorsaurus-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

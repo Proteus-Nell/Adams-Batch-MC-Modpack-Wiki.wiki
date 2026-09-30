@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)) and [Walpurgis Orb](Walpurgis-Orb-(Elite-Tensura)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

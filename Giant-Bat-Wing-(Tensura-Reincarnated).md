@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Bat Glider](Bat-Glider-(Tensura-Reincarnated)). It is dropped by [Giant Bat](Giant-Bat-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

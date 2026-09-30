@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Kunai](Kunai-(Tensura-Reincarnated)) and [Pure Magisteel Kunai](Pure-Magisteel-Kunai-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:schematics`

@@ -39,7 +39,7 @@
 ## Related
 
 - **Related skills:** [Usurper](Usurper-(Tensura-Reincarnated)), [Infinity Prison](Infinity-Prison-(Tensura-Reincarnated)), [Absolute Severance](Absolute-Severance-(Tensura-Reincarnated))
-- **Summons / entities:** [Sentient Boss Masayuuki](Sentient-Boss-Masayuuki-(TR-Nightmares))
+- **Summons / entities:** [Hinata Sakaguchi](Hinata-Sakaguchi-(Tensura-Reincarnated)), [Sentient Boss Masayuuki](Sentient-Boss-Masayuuki-(TR-Nightmares))
 - **Referenced by:** [Witch's Greed](Witch's-Greed-(TR-Nightmares)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Silver Ingot](Silver-Ingot-(Tensura-Reincarnated)) and [Block of Raw Silver](Block-of-Raw-Silver-(Tensura-Reincarnated)). It is crafted, made at the Mining Station, dropped when you break [Deepslate Silver Ore](Deepslate-Silver-Ore-(Tensura-Reincarnated)) and [Silver Ore](Silver-Ore-(Tensura-Reincarnated)) and found in 2 kinds of loot chest.
+
 ## Obtaining
 
 ### Recipes

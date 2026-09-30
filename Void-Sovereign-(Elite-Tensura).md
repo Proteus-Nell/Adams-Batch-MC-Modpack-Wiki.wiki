@@ -60,6 +60,7 @@
 
 - **Related skills:** [Void Edge](Void-Edge-(Elite-Tensura))
 - **Effects:** [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated)), [Severance Blade](Severance-Blade-(Tensura-Reincarnated))
+- **Summons / entities:** Severance Cutter, Tensura
 
 ## Stats (config defaults)
 

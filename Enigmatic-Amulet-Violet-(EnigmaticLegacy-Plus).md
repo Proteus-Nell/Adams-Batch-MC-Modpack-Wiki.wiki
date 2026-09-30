@@ -35,6 +35,10 @@ lost memories...
 
 Name is engraved upon it: ?
 
+## What it does
+
+Used to make [Amulet of Ascension](Amulet-of-Ascension-(EnigmaticLegacy-Plus)), [Amulet of Radiance](Amulet-of-Radiance-(EnigmaticLegacy-Plus)) and [Unwitnessed Amulet](Unwitnessed-Amulet-(EnigmaticLegacy-Plus)).
+
 ## Used in
 
 [Amulet of Ascension](Amulet-of-Ascension-(EnigmaticLegacy-Plus)), [Amulet of Radiance](Amulet-of-Radiance-(EnigmaticLegacy-Plus)), [Unwitnessed Amulet](Unwitnessed-Amulet-(EnigmaticLegacy-Plus))

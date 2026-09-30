@@ -34,6 +34,7 @@
 ## Related
 
 - **Effects:** [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** [Tempest Serpent](Tempest-Serpent-(Tensura-Reincarnated-mob))
 
 ## Stats (config defaults)
 

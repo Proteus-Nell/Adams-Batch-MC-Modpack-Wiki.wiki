@@ -36,6 +36,7 @@
 ## Related
 
 - **Related skills:** [Water Manipulation](Water-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Water Ball
 - **Referenced by:** [Water Manipulation](Water-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

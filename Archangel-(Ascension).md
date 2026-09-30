@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:archangel` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Holy |
 | **Aura** | 300 - 600 |
@@ -78,7 +79,7 @@ Granted automatically when you become this race.
 
 This race can learn these skills through training.
 
-- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/magic_light_transform.png) [Magic Light Transform](Magic-Light-Transform-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/light_attack_nullification.png) [Light Attack Nullification](Light-Attack-Nullification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))

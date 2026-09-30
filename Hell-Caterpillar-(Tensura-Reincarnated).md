@@ -1,24 +1,34 @@
 # Hell Caterpillar
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:hell_caterpillar` |
+| **Type** | Monster |
+| **Health** | 8 |
+| **Attack damage** | 5 |
+| **Speed** | 0.15 |
+| **Knockback resistance** | 0.2 |
 | **Magicule (EP)** | 2,000 - 2,999 |
 | **Aura** | 1,000 - 2,000 |
 | **Spiritual health** | 40 |
+| **Hitbox** | 0.9 x 0.9 blocks |
 | **Spawn egg** |  [Hell Caterpillar Spawn Egg](Hell-Caterpillar-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **8** health, **5** attack damage and **2,000-2,999** magicule. Spawns naturally in Hell Caterpillar Spawn. Drops [Hell-Moth Silk](Hell-Moth-Silk-(Tensura-Reincarnated)) and [Gehenna-Moth Silk](Gehenna-Moth-Silk-(Tensura-Reincarnated)).
 
 ## Spawning
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:hell_caterpillar_spawn` | 20 | 1-3 |
+| Cherry Grove | 20 | 1-3 |
 
 ## Drops
 

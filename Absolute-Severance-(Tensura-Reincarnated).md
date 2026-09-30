@@ -46,6 +46,7 @@
 ## Related
 
 - **Effects:** [Severance Blade](Severance-Blade-(Tensura-Reincarnated))
+- **Summons / entities:** Severance Cutter
 - **Referenced by:** [Time Traveler](Time-Traveler-(TR-Nightmares)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)

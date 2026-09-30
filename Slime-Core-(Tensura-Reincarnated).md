@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Staff of Slime](Staff-of-Slime-(Tensura-Reincarnated)), [Walpurgis Orb](Walpurgis-Orb-(Elite-Tensura)) and [Awakening Altar](Awakening-Altar-(Ascension)). It is dropped by [Metal Slime](Metal-Slime-(Tensura-Reincarnated)), [Slime](Slime-(Tensura-Reincarnated)), [Supermassive Slime](Supermassive-Slime-(Tensura-Reincarnated)) and Rimuru Tempest.
+
 ## Obtaining
 
 ### Loot

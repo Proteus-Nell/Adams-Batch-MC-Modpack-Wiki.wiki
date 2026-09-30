@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:cursed_dragon` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Extreme |
 | **Alignment** | Majin |
 | **Aura** | 6,000 - 6,000 |
@@ -75,11 +76,8 @@ Granted automatically when you become this race.
 - ![](assets/icons/tensura/skill/dragon_skin.png) [Dragon Skin](Dragon-Skin-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/dragon_ear.png) [Dragon Ear](Dragon-Ear-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/dragon_eye.png) [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/flame_breath.png) [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/magic_darkness_transform.png) [Magic Darkness Transform](Magic-Darkness-Transform-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/black_flame.png) [Black Flame](Black-Flame-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/ice_breath.png) [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie))
-- ![](assets/icons/tensura/skill/thunder_breath.png) [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/magic_resistance.png) [Magic Resistance](Magic-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/scale_armor.png) [Scale Armor](Scale-Armor-(Tensura-Reincarnated))
 

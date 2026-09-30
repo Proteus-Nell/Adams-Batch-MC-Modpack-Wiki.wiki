@@ -49,6 +49,7 @@
 ## Related
 
 - **Related skills:** [Multilayer Barrier](Multilayer-Barrier-(Tensura-Reincarnated)), [Spatial Manipulation](Spatial-Manipulation-(Tensura-Reincarnated)), [Spatial Motion](Spatial-Motion-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Lilith, Lord of Heresy ｣](Lilith-Lord-of-Heresy-(TR-Nightmares))
 
 ## Stats (config defaults)

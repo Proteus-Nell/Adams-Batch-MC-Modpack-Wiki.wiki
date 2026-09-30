@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:royal_djinn` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Intermediate |
 | **Alignment** | Holy |
 | **Aura** | 300 - 300 |
@@ -75,7 +76,7 @@ Granted automatically when you become this race.
 This race can learn these skills through training.
 
 - ![](assets/icons/tensura/skill/thought_acceleration.png) [Thought Acceleration](Thought-Acceleration-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/flame_attack_resistance.png) [Flame Attack Resistance](Flame-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/snake_eye.png) [Snake Eye](Snake-Eye-(Tensura-Reincarnated))

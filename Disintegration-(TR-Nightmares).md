@@ -34,6 +34,7 @@
 ## Related
 
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Disintegration
 
 ## Stats (config defaults)
 

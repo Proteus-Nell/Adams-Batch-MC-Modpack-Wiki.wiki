@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Pure Magisteel Nugget](Pure-Magisteel-Nugget-(Tensura-Reincarnated)), [Adamantite Bone Golem](Adamantite-Bone-Golem-(Tensura-Reincarnated)), [Bricks Magic Engine](Bricks-Magic-Engine-(Tensura-Reincarnated)), [Character Reset Scroll](Character-Reset-Scroll-(Tensura-Reincarnated)), [Deepslate Bricks Magic Engine](Deepslate-Bricks-Magic-Engine-(Tensura-Reincarnated)) and 42 more. It is crafted, made with Refining (Great Sage / Researcher), made at the Kiln (mixing), made with Create's compacting and made with Create's crushing wheels.
+
 ## Obtaining
 
 ### Recipes

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **6** hunger (3 shanks) and **4.8** saturation. Used to make [Cooked Megalodon Meat](Cooked-Megalodon-Meat-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Megalodon](Megalodon-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

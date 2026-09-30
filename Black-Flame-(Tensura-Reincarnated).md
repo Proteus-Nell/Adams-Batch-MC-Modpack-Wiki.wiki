@@ -50,8 +50,9 @@
 
 ## Related
 
-- **Related skills:** [Black Lightning](Black-Lightning-(Tensura-Reincarnated)), [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Flame Transform](Flame-Transform-(Tensura-Reincarnated)), [Ogre Flame](Ogre-Flame-(Tensura-Reincarnated)), [Ranged Barrier](Ranged-Barrier-(Tensura-Reincarnated)), [Flame Manipulation](Flame-Manipulation-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated))
+- **Related skills:** [Black Lightning](Black-Lightning-(Tensura-Reincarnated)), [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Flame Transform](Flame-Transform-(Tensura-Reincarnated)), [Ogre Flame](Ogre-Flame-(Tensura-Reincarnated)), [Flame Manipulation](Flame-Manipulation-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated))
 - **Effects:** [Black Burn](Black-Burn-(Tensura-Reincarnated))
+- **Summons / entities:** [Ranged Barrier](Ranged-Barrier-(Tensura-Reincarnated)), Black Flame Breath, Black Flame Ball, Hell Flare
 - **Referenced by:** [Coffin of Darkness](Coffin-of-Darkness-(TR-Nightmares)), [Black Flame Thunder](Black-Flame-Thunder-(TR-Nightmares)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares)), [Godly Scientist](Godly-Scientist-(TensuraMoreSkills))
 
 ## Stats (config defaults)

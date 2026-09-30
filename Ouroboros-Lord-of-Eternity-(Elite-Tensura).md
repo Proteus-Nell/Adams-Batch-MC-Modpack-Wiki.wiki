@@ -56,7 +56,7 @@
 
 - **Related skills:** [Survivor](Survivor-(Tensura-Reincarnated)), [Gourmet](Gourmet-(Tensura-Reincarnated))
 - **Effects:** [Eternal Renewal](Eternal-Renewal-(Elite-Tensura)), [Cycle's End](Cycle's-End-(Elite-Tensura)), [Cycle Debt](Cycle-Debt-(Elite-Tensura))
-- **Summons / entities:** [Severance](Severance-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, [Severance](Severance-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Used to make [Palm Boat with Chest](Palm-Boat-with-Chest-(Tensura-Reincarnated)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

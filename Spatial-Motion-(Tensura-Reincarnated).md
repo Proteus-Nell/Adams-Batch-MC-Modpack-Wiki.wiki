@@ -45,7 +45,7 @@
 ## Related
 
 - **Related skills:** [Spatial Manipulation](Spatial-Manipulation-(Tensura-Reincarnated))
-- **Referenced by:** [Gate](Gate-(Tensura-Reincarnated)), [Warp Portal](Warp-Portal-(Tensura-Reincarnated-abilitie)), [Elegy](Elegy-(TR-Nightmares))
+- **Referenced by:** [Gate](Gate-(Tensura-Reincarnated)), [Warp Portal](Warp-Portal-(Tensura-Reincarnated)), [Elegy](Elegy-(TR-Nightmares))
 
 ## Stats (config defaults)
 

@@ -13,5 +13,9 @@
 
 </div>
 
+## What it does
+
+A scroll holding a potion effect. Once enchanted with a Grave Soul, hold right-click to get its effect; the scroll is used up. Ancient scrolls affect everyone around you, the others can be used on an ally too. Their duration is set in the config and grows with the Glyphographer perk.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/corail-tombstone/items/books-scrolls/magic-scroll/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/corail-tombstone/items/books-scrolls/magic-scroll/)</sub>

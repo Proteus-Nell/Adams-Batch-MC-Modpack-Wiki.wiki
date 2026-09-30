@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+An entity with **20** health and **4** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/ascension/mobs/image-training-clone/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/ascension/mobs/image-training-clone/)</sub>

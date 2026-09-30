@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+Stardust from fallen **Starlight Meteors** (and some chests). It's the material for Starlight gear.
+
+Used to make [Amulet of Ascension](Amulet-of-Ascension-(EnigmaticLegacy-Plus)), [The Architect's Favor](The-Architect's-Favor-(EnigmaticLegacy-Plus)), [Starlight Block](Starlight-Block-(EnigmaticLegacy-Plus)), [Starlight Bucket](Starlight-Bucket-(EnigmaticLegacy-Plus)), [Astral Pearl](Astral-Pearl-(EnigmaticLegacy-Plus)) and 1 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

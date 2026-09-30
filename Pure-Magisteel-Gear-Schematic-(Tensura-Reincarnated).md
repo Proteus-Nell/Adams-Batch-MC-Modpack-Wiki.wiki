@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Character Reset Scroll](Character-Reset-Scroll-(Tensura-Reincarnated)), [Dragon Knuckle](Dragon-Knuckle-(Tensura-Reincarnated)), [High Magic Staff](High-Magic-Staff-(Tensura-Reincarnated)), [Pure Magisteel Axe](Pure-Magisteel-Axe-(Tensura-Reincarnated)), [Pure Magisteel Boots](Pure-Magisteel-Boots-(Tensura-Reincarnated)), [Pure Magisteel Chestplate](Pure-Magisteel-Chestplate-(Tensura-Reincarnated)) and 17 more.
+
 ## Obtaining
 
 ### Loot

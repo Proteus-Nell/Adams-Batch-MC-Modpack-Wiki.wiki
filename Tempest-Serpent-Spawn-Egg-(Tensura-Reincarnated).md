@@ -11,5 +11,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Tempest Serpent](Tempest-Serpent-(Tensura-Reincarnated-mob)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/tempest-serpent-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/tempest-serpent-spawn-egg/)</sub>

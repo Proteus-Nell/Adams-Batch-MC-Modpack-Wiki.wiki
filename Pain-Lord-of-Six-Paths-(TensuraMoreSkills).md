@@ -58,6 +58,7 @@
 
 - **Related skills:** [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated)), [Burden](Burden-(Tensura-Reincarnated-abilitie)), [Magic Barrier](Magic-Barrier-(Tensura-Reincarnated-abilitie)), [Curse](Curse-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated)), [Soul Drain](Soul-Drain-(Tensura-Reincarnated)), [Insanity](Insanity-(Tensura-Reincarnated)), [Magic Aura](Magic-Aura-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated)), [Silence](Silence-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, [Direwolf](Direwolf-(Tensura-Reincarnated)), [Barghest](Barghest-(Tensura-Reincarnated)), [Blade Tiger](Blade-Tiger-(Tensura-Reincarnated)), [Pegasus](Pegasus-(Tensura-Reincarnated)), [Giant Bear](Giant-Bear-(Tensura-Reincarnated)), [Feathered Serpent](Feathered-Serpent-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

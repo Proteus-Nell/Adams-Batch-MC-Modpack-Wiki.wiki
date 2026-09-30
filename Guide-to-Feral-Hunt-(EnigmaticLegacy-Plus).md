@@ -21,6 +21,10 @@ When carried in inventory:
 
 from you is redirected upon you.
 
+## What it does
+
+Used to make [Ode to Living Beings](Ode-to-Living-Beings-(EnigmaticLegacy-Plus)) and [Sanguinary Hunting Handbook](Sanguinary-Hunting-Handbook-(EnigmaticLegacy-Plus)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Blue Marble](Blue-Marble-(Corail-Tombstone)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

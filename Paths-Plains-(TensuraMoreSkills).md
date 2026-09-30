@@ -16,7 +16,9 @@
 
 </div>
 
-Found in: [Paths](Paths-(TensuraMoreSkills))
+## What it does
+
+A temperate biome in [Paths](Paths-(TensuraMoreSkills)) where it never rains or snows. It has no mob spawns and no terrain features of its own. It's the only biome of the [Paths](Paths-(TensuraMoreSkills)).
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/biomes/paths-plains/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/biomes/paths-plains/)</sub>

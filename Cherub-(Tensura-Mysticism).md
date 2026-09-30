@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `mysticism:cherub` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Holy |
 | **Aura** | 205,000 - 215,000 |
@@ -24,7 +25,7 @@
 ## Evolution
 
 - **Evolves from:** [Arch Angel](Arch-Angel-(Tensura-Mysticism)), [Lesser Angel](Lesser-Angel-(Tensura-Mysticism)), [Greater Angel](Greater-Angel-(Tensura-Mysticism))
-- **Evolves into:** [Seraph](Seraph-(Tensura-Mysticism))
+- **Evolves into:** [Seraph](Seraph-(Tensura-Mysticism)), [Divine Tengu](Divine-Tengu-(Tensura-Mysticism))
 - **Default evolution:** [Seraph](Seraph-(Tensura-Mysticism))
 - **On awakening (True Demon Lord / True Hero):** [Seraph](Seraph-(Tensura-Mysticism))
 

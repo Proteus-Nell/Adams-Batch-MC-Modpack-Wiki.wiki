@@ -47,6 +47,7 @@
 
 - **Related skills:** [Wrath](Wrath-(Tensura-Reincarnated)), [Divine Ki Release](Divine-Ki-Release-(Tensura-Reincarnated))
 - **Effects:** [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated)), [Soul Protect](Soul-Protect-(TR-Nightmares)), [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Insanity](Insanity-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Rampage](Rampage-(Tensura-Reincarnated)), [Holy Damage](Holy-Damage-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Sacred Haki
 - **Referenced by:** [Divine Wisdom Core](Divine-Wisdom-Core-(TR-Nightmares))
 
 ## Stats (config defaults)

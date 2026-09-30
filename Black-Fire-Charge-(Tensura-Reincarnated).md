@@ -14,5 +14,9 @@
 
 </div>
 
+## What it does
+
+A creative-only fire charge that sets [Black Fire](Black-Fire-(Tensura-Reincarnated)) (or lights campfires and candles).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/miscellaneous/black-fire-charge/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/miscellaneous/black-fire-charge/)</sub>

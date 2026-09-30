@@ -60,6 +60,7 @@
 
 - **Related skills:** [Tempter](Tempter-(TR-Nightmares)), [Seeker](Seeker-(Tensura-Reincarnated)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares))
 - **Effects:** [Mind Control](Mind-Control-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

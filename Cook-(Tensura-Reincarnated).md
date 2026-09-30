@@ -50,6 +50,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [｢ Sariel, Lord of Hope ｣](Sariel-Lord-of-Hope-(TR-Nightmares)), [｢ Susanoo, Lord of Tyranny ｣](Susanoo-Lord-of-Tyranny-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -29,14 +29,13 @@
 
 ## Obtaining
 
-- Intrinsic skill of: [Poison Toad](Poison-Toad-(Ascension)), [Swamp Sovereign](Swamp-Sovereign-(Ascension)), [Bog Ancient](Bog-Ancient-(Ascension)), [Venom Lord](Venom-Lord-(Ascension)), [Frog Monarch](Frog-Monarch-(Ascension))
 - Innate to mobs: [Tempest Serpent](Tempest-Serpent-(Tensura-Reincarnated-mob))
 - Listed in the `intrinsicSkills` config option (config/nightmare/race/axolotl/salamander_config.toml): List of skills obtained by this race.
 - Listed in the `intrinsicSkills` config option (config/mysticism/race/wyrm_config.toml): The list of intrinsic skills that the race gets.
 
 ## Related
 
-- **Referenced by:** [Poison Transform](Poison-Transform-(Tensura-Mysticism))
+- **Summons / entities:** [Poisonous Breath](Poisonous-Breath-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

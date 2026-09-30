@@ -24,6 +24,7 @@
 
 ## Related
 
+- **Summons / entities:** Trnightmare
 - **Referenced by:** [｢ Azathoth, God of The Void ｣](Azathoth-God-of-The-Void-(TR-Nightmares))
 
 ## Stats (config defaults)

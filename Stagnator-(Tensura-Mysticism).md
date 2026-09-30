@@ -59,6 +59,7 @@
 ## Related
 
 - **Effects:** [Stagnate](Stagnate-(Tensura-Mysticism)), [Silence](Silence-(Tensura-Reincarnated)), [Severance Blade](Severance-Blade-(Tensura-Reincarnated))
+- **Summons / entities:** Stasis Shot
 
 ## Stats (config defaults)
 

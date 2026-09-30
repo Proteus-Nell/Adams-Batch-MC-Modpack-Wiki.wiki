@@ -52,6 +52,7 @@
 ## Related
 
 - **Effects:** [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Lust Drain](Lust-Drain-(Tensura-Reincarnated)), [Lust Embracement](Lust-Embracement-(Tensura-Reincarnated)), [Asmodeus](Asmodeus-(TR-Nightmares)), [Asmodeusd](Asmodeusd-(TR-Nightmares)), [Inked](Inked-(TR-Nightmares)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Secretive Manas](Secretive-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

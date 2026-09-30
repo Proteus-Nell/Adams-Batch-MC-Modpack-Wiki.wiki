@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Silver Apple](Silver-Apple-(Tensura-Reincarnated)), [Silver Axe](Silver-Axe-(Tensura-Reincarnated)), [Silver Boots](Silver-Boots-(Tensura-Reincarnated)), [Silver Chestplate](Silver-Chestplate-(Tensura-Reincarnated)), [Silver Helmet](Silver-Helmet-(Tensura-Reincarnated)), [Silver Hoe](Silver-Hoe-(Tensura-Reincarnated)) and 14 more. It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

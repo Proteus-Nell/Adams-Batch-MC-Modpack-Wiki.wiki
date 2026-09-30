@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Adamantite Nugget](Adamantite-Nugget-(Tensura-Reincarnated)), [Block of Adamantite](Block-of-Adamantite-(Tensura-Reincarnated)), [Adamantite Axe](Adamantite-Axe-(Tensura-Reincarnated)), [Adamantite Boots](Adamantite-Boots-(Tensura-Reincarnated)), [Adamantite Chestplate](Adamantite-Chestplate-(Tensura-Reincarnated)) and 16 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

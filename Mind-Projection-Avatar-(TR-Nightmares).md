@@ -13,5 +13,9 @@
 
 </div>
 
+## What it does
+
+An entity.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/mind-projection-avatar/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/mind-projection-avatar/)</sub>

@@ -59,6 +59,7 @@
 
 - **Related skills:** [Spatial Domination](Spatial-Domination-(Tensura-Reincarnated))
 - **Effects:** [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Spatial Ray
 - **Referenced by:** [Witch's Greed](Witch's-Greed-(TR-Nightmares)), [Spacetime Domination](Spacetime-Domination-(TR-Nightmares)), [｢ Azazel, Lord of Temptation ｣](Azazel-Lord-of-Temptation-(TR-Nightmares)), [｢ Lilith, Lord of Heresy ｣](Lilith-Lord-of-Heresy-(TR-Nightmares)), [｢ Samael, Lord of Deadly Poison ｣](Samael-Lord-of-Deadly-Poison-(TR-Nightmares)), [｢ Abaddon, King of Destruction ｣](Abaddon-King-of-Destruction-(TR-Nightmares)), [｢ Cthugha, King of Divine Flame ｣](Cthugha-King-of-Divine-Flame-(TR-Nightmares)), [｢ Nyarlathotep, King of Chaos ｣](Nyarlathotep-King-of-Chaos-(TR-Nightmares)), [｢ Nodens, God of Abyss ｣](Nodens-God-of-Abyss-(TR-Nightmares)), [｢ Yog-Sotohort, God of Space-Time ｣](Yog-Sotohort-God-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)

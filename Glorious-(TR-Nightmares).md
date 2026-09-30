@@ -33,6 +33,7 @@
 ## Related
 
 - **Effects:** [Glorious Regen](Glorious-Regen-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Astraea, Lord of Gifts ｣](Astraea-Lord-of-Gifts-(TR-Nightmares)), [｢ Haniel, Lord of Glory ｣](Haniel-Lord-of-Glory-(TR-Nightmares))
 
 ## Stats (config defaults)

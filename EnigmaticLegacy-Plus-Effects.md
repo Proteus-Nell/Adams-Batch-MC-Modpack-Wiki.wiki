@@ -14,7 +14,7 @@ Status effects added by EnigmaticLegacy+.
 | ![](assets/icons/enigmaticlegacyplus/effect/ichor_curse.png) | [Curse of Penance](Curse-of-Penance-(EnigmaticLegacy-Plus)) | Neutral | The Nether will resonate with you. |
 | ![](assets/icons/enigmaticlegacyplus/effect/ichor_corrosion.png) | [Ichor Corrosion](Ichor-Corrosion-(EnigmaticLegacy-Plus)) | Harmful | Reduce your defense while increasing the damage you receive. |
 | ![](assets/icons/enigmaticlegacyplus/effect/molten_heart.png) | [Molten Heart](Molten-Heart-(EnigmaticLegacy-Plus)) | Beneficial | Makes you immune to fire and grants you clear vision in lava. |
-| ![](assets/icons/enigmaticlegacyplus/effect/poison.png) | [Poison](Poison-(EnigmaticLegacy-Plus)) | Harmful |  |
+| ![](assets/icons/enigmaticlegacyplus/effect/poison.png) | [Poison](Poison-(EnigmaticLegacy-Plus)) | Harmful | A stronger Poison (it shows up as plain "Poison" in game). |
 | ![](assets/icons/enigmaticlegacyplus/effect/pure_resistance.png) | [Pure Resistance](Pure-Resistance-(EnigmaticLegacy-Plus)) | Beneficial | Reduce the damage received while having a chance to block damage. |
 
 ---

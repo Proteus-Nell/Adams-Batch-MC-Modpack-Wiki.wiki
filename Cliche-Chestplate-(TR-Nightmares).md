@@ -11,8 +11,15 @@
 | **ID** | `trnightmare:cliche_chestplate` |
 | **Category** | Armor |
 | **Stack size** | 1 |
+| **Armor** | 17 |
+| **Armor toughness** | 10 |
+| **Knockback resistance** | 100% |
 
 </div>
+
+## What it does
+
+Hihiirokane armor for the chestplate slot: **17** armor, **10** toughness and **100%** knockback resistance.
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/armor/cliche-chestplate/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/armor/cliche-chestplate/)</sub>

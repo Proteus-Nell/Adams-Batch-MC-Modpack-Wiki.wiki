@@ -31,6 +31,7 @@
 ## Related
 
 - **Related skills:** [Burden](Burden-(Tensura-Reincarnated-abilitie))
+- **Summons / entities:** [Gravity Well](Gravity-Well-(Elite-Tensura))
 
 ## Stats (config defaults)
 

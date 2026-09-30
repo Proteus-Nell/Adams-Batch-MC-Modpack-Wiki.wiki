@@ -11,6 +11,12 @@
 
 </div>
 
+## What it does
+
+A True Dragon's body in human form, for a True Dragon living in your [Inner World](Inner-World-(TR-Nightmares)). Once your bond with the dragon is strong enough, the [Inner World](Inner-World-(TR-Nightmares-abilitie)) skill can let it inhabit a clone that fights beside you.
+
+A boss.
+
 ## Tags
 
 `tensura:no_charisma`, `tensura:no_charm`, `tensura:no_max_ep_plunder`, `tensura:no_mind_control`, `tensura:no_possession`, `tensura:no_skill_plunder`

@@ -44,6 +44,7 @@
 
 - **Related skills:** [Gravity Domination](Gravity-Domination-(Tensura-Reincarnated))
 - **Effects:** [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Oppressor](Oppressor-(Tensura-Reincarnated)), [Thrower](Thrower-(Tensura-Reincarnated)), [Gravity Domination](Gravity-Domination-(Tensura-Reincarnated)), [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Gravity Hammer](Gravity-Hammer-(TR-Nightmares)), [Pain, Lord of Six Paths](Pain-Lord-of-Six-Paths-(TensuraMoreSkills)), [Melancholy](Melancholy-(Tensura-Mysticism))
 
 ## Stats (config defaults)

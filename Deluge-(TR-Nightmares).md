@@ -37,6 +37,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Livyatan, Lord of Floods ｣](Livyatan-Lord-of-Floods-(TR-Nightmares))
 
 ---

@@ -43,6 +43,7 @@
 ## Related
 
 - **Effects:** [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, [Charybdis](Charybdis-(Tensura-Reincarnated))
 - **Referenced by:** [Mana Manipulation](Mana-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

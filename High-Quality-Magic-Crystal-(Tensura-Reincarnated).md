@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Magic Bottle](Magic-Bottle-(Tensura-Reincarnated)), [Bricks Magic Engine](Bricks-Magic-Engine-(Tensura-Reincarnated)), [Deepslate Bricks Magic Engine](Deepslate-Bricks-Magic-Engine-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [End Stone Bricks Magic Engine](End-Stone-Bricks-Magic-Engine-(Tensura-Reincarnated)) and 18 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

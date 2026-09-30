@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Knight Spider Carapace Boots](Knight-Spider-Carapace-Boots-(Tensura-Reincarnated)), [Knight Spider Carapace Chestplate](Knight-Spider-Carapace-Chestplate-(Tensura-Reincarnated)), [Knight Spider Carapace Helmet](Knight-Spider-Carapace-Helmet-(Tensura-Reincarnated)) and [Knight Spider Carapace Leggings](Knight-Spider-Carapace-Leggings-(Tensura-Reincarnated)). It is dropped by [Knight Spider](Knight-Spider-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

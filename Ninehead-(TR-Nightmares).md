@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `trnightmare:ninehead` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Intermediate |
 | **Alignment** | Default |
 | **Aura** | 70,000 - 130,000 |
@@ -26,6 +27,7 @@
 - **Evolves from:** [Greater Mystic Fox](Greater-Mystic-Fox-(TR-Nightmares))
 - **Evolves into:** [Ninetail](Ninetail-(TR-Nightmares))
 - **Default evolution:** [Ninetail](Ninetail-(TR-Nightmares))
+- **During the Harvest Festival:** [Ninetail](Ninetail-(TR-Nightmares))
 
 ### Requirements to evolve into Ninehead
 

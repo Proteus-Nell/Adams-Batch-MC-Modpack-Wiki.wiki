@@ -36,8 +36,9 @@
 
 ## Related
 
-- **Related skills:** [Heat Wave](Heat-Wave-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated)), [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Heat Wave](Heat-Wave-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated))
 - **Effects:** [Black Burn](Black-Burn-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, [Flame Breath](Flame-Breath-(Tensura-Reincarnated)), Black Flame Breath
 - **Referenced by:** [Black Flame](Black-Flame-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated)), [Fire Blessing](Fire-Blessing-(TR-Nightmares))
 
 ## Stats (config defaults)

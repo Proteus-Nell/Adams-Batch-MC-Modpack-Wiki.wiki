@@ -40,7 +40,8 @@
 
 ## Related
 
-- **Related skills:** [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie)), [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie)), [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated-abilitie)), [Dragon Skin](Dragon-Skin-(Tensura-Reincarnated)), [Dragon Ear](Dragon-Ear-(Tensura-Reincarnated)), [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
+- **Related skills:** [Dragon Skin](Dragon-Skin-(Tensura-Reincarnated)), [Dragon Ear](Dragon-Ear-(Tensura-Reincarnated)), [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
+- **Summons / entities:** [Ice Breath](Ice-Breath-(Tensura-Reincarnated)), [Flame Breath](Flame-Breath-(Tensura-Reincarnated)), [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated)), Tensura
 
 ## Stats (config defaults)
 

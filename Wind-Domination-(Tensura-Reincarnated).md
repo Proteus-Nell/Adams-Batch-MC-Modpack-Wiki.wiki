@@ -35,6 +35,7 @@
 ## Related
 
 - **Related skills:** [Wind Manipulation](Wind-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Wind Sphere, Wind Blow
 - **Referenced by:** [Black Lightning](Black-Lightning-(Tensura-Reincarnated)), [Wind Manipulation](Wind-Manipulation-(Tensura-Reincarnated)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares))
 
 ## Stats (config defaults)

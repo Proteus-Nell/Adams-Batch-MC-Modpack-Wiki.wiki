@@ -46,6 +46,7 @@
 ## Related
 
 - **Effects:** [Instant Regeneration](Instant-Regeneration-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

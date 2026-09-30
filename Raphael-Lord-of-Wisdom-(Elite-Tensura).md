@@ -61,6 +61,7 @@
 ## Related
 
 - **Related skills:** [Great Sage](Great-Sage-(Tensura-Reincarnated)), [Godly Craftsman](Godly-Craftsman-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

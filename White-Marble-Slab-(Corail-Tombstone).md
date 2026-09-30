@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [White Marble](White-Marble-(Corail-Tombstone)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

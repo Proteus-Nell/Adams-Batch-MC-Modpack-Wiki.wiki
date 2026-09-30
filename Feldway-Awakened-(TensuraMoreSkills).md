@@ -20,5 +20,11 @@
 
 </div>
 
+## What it does
+
+Feldway's second form. When [Feldway](Feldway-(TensuraMoreSkills)) is defeated after Michael has fallen, he rises again: first the awakening (a transition) and then the **Awakened Feldway**, a new boss that continues the fight against the same target.
+
+A boss with **32,000** health and **420** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/feldway-awakened/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/feldway-awakened/)</sub>

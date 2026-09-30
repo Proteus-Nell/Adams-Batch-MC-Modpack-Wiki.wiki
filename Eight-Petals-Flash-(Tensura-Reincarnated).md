@@ -41,6 +41,7 @@
 
 ## Related
 
+- **Summons / entities:** Hazy Blossom
 - **Referenced by:** [Five Petals Thrust](Five-Petals-Thrust-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

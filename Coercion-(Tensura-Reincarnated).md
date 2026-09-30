@@ -38,7 +38,7 @@
 ## Related
 
 - **Effects:** [Fear](Fear-(Tensura-Reincarnated))
-- **Referenced by:** [Voice Cannon](Voice-Cannon-(Tensura-Reincarnated)), [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- **Referenced by:** [Voice Cannon](Voice-Cannon-(Tensura-Reincarnated)), [Haki](Haki-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

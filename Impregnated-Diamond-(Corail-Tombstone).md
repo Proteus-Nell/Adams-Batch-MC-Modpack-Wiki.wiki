@@ -11,6 +11,12 @@
 
 </div>
 
+## What it does
+
+A crafting ingredient for the [Receptacle of Familiar](Receptacle-of-Familiar-(Corail-Tombstone)).
+
+Used to make [Receptacle of Familiar](Receptacle-of-Familiar-(Corail-Tombstone)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

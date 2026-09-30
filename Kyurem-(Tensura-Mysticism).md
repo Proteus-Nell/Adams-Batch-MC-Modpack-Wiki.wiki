@@ -51,9 +51,10 @@
 
 ## Related
 
-- **Related skills:** [Zekrom](Zekrom-(Tensura-Mysticism)), [Reshiram](Reshiram-(Tensura-Mysticism)), [Blizzard](Blizzard-(Tensura-Reincarnated-abilitie)), [Cold Resistance](Cold-Resistance-(Tensura-Reincarnated)), [Thermal Fluctuation Resistance](Thermal-Fluctuation-Resistance-(Tensura-Reincarnated)), [Cold Nullification](Cold-Nullification-(Tensura-Reincarnated)), [Thermal Fluctuation Nullification](Thermal-Fluctuation-Nullification-(Tensura-Reincarnated))
+- **Related skills:** [Zekrom](Zekrom-(Tensura-Mysticism)), [Reshiram](Reshiram-(Tensura-Mysticism)), [Blizzard](Blizzard-(Tensura-Reincarnated)), [Cold Resistance](Cold-Resistance-(Tensura-Reincarnated)), [Thermal Fluctuation Resistance](Thermal-Fluctuation-Resistance-(Tensura-Reincarnated)), [Cold Nullification](Cold-Nullification-(Tensura-Reincarnated)), [Thermal Fluctuation Nullification](Thermal-Fluctuation-Nullification-(Tensura-Reincarnated))
 - **Effects:** [Pressure](Pressure-(Tensura-Mysticism)), [Chill](Chill-(Tensura-Reincarnated))
 - **Items:** [Ice Essence](Ice-Essence-(Tensura-Mysticism)), [Dragon Essence](Dragon-Essence-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Draconic Pulse
 - **Referenced by:** [Reshiram](Reshiram-(Tensura-Mysticism)), [Zekrom](Zekrom-(Tensura-Mysticism))
 
 ## Stats (config defaults)

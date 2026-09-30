@@ -1,18 +1,28 @@
 # Goblin
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:goblin` |
+| **Type** | Monster |
+| **Health** | 12 |
+| **Attack damage** | 1 |
+| **Speed** | 0.2 |
+| **Knockback resistance** | 0 |
 | **Magicule (EP)** | 100 - 300 |
 | **Aura** | 400 - 700 |
 | **Spiritual health** | 44 |
+| **Hitbox** | 0.45 x 1.35 blocks |
 | **Spawn egg** |  [Goblin Spawn Egg](Goblin-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **12** health, **1** attack damage and **100-300** magicule. Drops [Leather](https://minecraft.wiki/w/Leather) and [Bone](https://minecraft.wiki/w/Bone).
 
 ## Drops
 

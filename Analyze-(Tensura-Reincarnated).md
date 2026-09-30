@@ -36,6 +36,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Analytical Appraisal](Analytical-Appraisal-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

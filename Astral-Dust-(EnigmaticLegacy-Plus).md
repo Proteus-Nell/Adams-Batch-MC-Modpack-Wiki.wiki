@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Amulet of Ascension](Amulet-of-Ascension-(EnigmaticLegacy-Plus)), [Sack of Astral Dust](Sack-of-Astral-Dust-(EnigmaticLegacy-Plus)), [Celestial Fruit](Celestial-Fruit-(EnigmaticLegacy-Plus)), [The Eternal Cake](The-Eternal-Cake-(EnigmaticLegacy-Plus)), [Heart of the Cosmos](Heart-of-the-Cosmos-(EnigmaticLegacy-Plus)) and 8 more. It is crafted, dropped by Shulker Addon and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

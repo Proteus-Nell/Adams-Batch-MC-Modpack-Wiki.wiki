@@ -1,18 +1,29 @@
 # Arch Daemon
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:arch_daemon` |
+| **Type** | Monster |
+| **Health** | 150 |
+| **Attack damage** | 50 |
+| **Armor** | 25 |
+| **Speed** | 0.3 |
+| **Knockback resistance** | 0.6 |
 | **Magicule (EP)** | 80,000 - 140,000 |
 | **Aura** | 500 - 1,000 |
 | **Spiritual health** | 2,000 |
+| **Hitbox** | 0.6 x 1.8 blocks |
 | **Spawn egg** |  [Arch Daemon Spawn Egg](Arch-Daemon-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **150** health, **50** attack damage and **80,000-140,000** magicule. Spawns naturally in Arch Daemon Spawn. It has 12 skills you can take from it with Predator-type skills. Drops [Daemon Essence](Daemon-Essence-(Tensura-Reincarnated)).
 
 ## Abilities
 
@@ -22,12 +33,12 @@ This mob has these skills (and they can be obtained from it, for example with Pr
 - ![](assets/icons/tensura/skill/possession.png) [Possession](Possession-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/magic_resistance.png) [Magic Resistance](Magic-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/mud_spears.png) [Mud Spears](Mud-Spears-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/stone_shot.png) [Stone Shot](Stone-Shot-(Tensura-Reincarnated-abilitie))
-- ![](assets/icons/tensura/skill/fire_ball.png) [Fire Ball](Fire-Ball-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/stone_shot.png) [Stone Shot](Stone-Shot-(Tensura-Reincarnated))
+- ![](assets/icons/tensura/skill/fire_ball.png) [Fire Ball](Fire-Ball-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/ice_breaker.png) [Ice Breaker](Ice-Breaker-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/thunder_orb.png) [Thunder Orb](Thunder-Orb-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/acid_shell.png) [Acid Shell](Acid-Shell-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/water_jail.png) [Water Jail](Water-Jail-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/water_jail.png) [Water Jail](Water-Jail-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/tornado_blade.png) [Tornado Blade](Tornado-Blade-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/reinforced_barrier.png) [Reinforced Barrier](Reinforced-Barrier-(Tensura-Reincarnated))
 
@@ -35,7 +46,7 @@ This mob has these skills (and they can be obtained from it, for example with Pr
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:arch_daemon_spawn` | 1 | 1-1 |
+| Underworld Barrens, Underworld Red Sands, Underworld Sands, Underworld Spikes | 1 | 1-1 |
 
 ## Drops
 

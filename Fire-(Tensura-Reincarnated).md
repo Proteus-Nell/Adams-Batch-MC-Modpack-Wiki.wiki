@@ -38,7 +38,8 @@
 
 ## Related
 
-- **Referenced by:** [Fire Ball](Fire-Ball-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Fire Bolt](Fire-Bolt-(Tensura-Reincarnated))
+- **Referenced by:** [Fire Ball](Fire-Ball-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

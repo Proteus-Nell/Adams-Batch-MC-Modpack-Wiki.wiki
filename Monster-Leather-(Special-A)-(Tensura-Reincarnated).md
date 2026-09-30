@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Coin Pouch (Special A)](Coin-Pouch-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Boots (Special A)](Monster-Leather-Boots-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Chestplate (Special A)](Monster-Leather-Chestplate-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Helmet (Special A)](Monster-Leather-Helmet-(Special-A)-(Tensura-Reincarnated)) and [Monster Leather Leggings (Special A)](Monster-Leather-Leggings-(Special-A)-(Tensura-Reincarnated)).
+
 ## Used in
 
 [Coin Pouch (Special A)](Coin-Pouch-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Boots (Special A)](Monster-Leather-Boots-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Chestplate (Special A)](Monster-Leather-Chestplate-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Helmet (Special A)](Monster-Leather-Helmet-(Special-A)-(Tensura-Reincarnated)), [Monster Leather Leggings (Special A)](Monster-Leather-Leggings-(Special-A)-(Tensura-Reincarnated))

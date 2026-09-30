@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Orichalcum Ingot](Orichalcum-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Orichalcum Ingot](Orichalcum-Ingot-(Tensura-Reincarnated)) and [Divine Axe Rhitta](Divine-Axe-Rhitta-(TR-Nightmares)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

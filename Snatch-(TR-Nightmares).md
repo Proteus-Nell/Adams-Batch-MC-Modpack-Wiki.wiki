@@ -38,6 +38,7 @@
 ## Related
 
 - **Effects:** [Costless](Costless-(TR-Nightmares)), [Chill](Chill-(Tensura-Reincarnated)), [Rest](Rest-(Tensura-Reincarnated)), [Sleep](Sleep-(Tensura-Reincarnated)), [Fragility](Fragility-(Tensura-Reincarnated)), [Strengthen](Strengthen-(Tensura-Reincarnated)), [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated))
+- **Summons / entities:** No Max Ep Plunder
 
 ## Stats (config defaults)
 

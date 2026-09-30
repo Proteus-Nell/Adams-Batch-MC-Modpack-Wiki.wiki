@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `mysticism:revenant` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Intermediate |
 | **Alignment** | Majin |
 | **Aura** | 500,000 - 500,000 |
@@ -34,14 +35,14 @@ Each requirement adds its weight to the evolution progress bar; you can evolve a
 | Requirement | Weight |
 |---|---|
 | Reach Existence Points of 800,000 | 60% |
-| Slay 1 of f o l g e n. | 5% |
-| Slay 1 of k i r a r a  m i z u t a n i. | 5% |
-| Slay 1 of k y o y a  t a c h i b a n a. | 5% |
-| Slay 1 of m a i  f u r u k i. | 5% |
-| Slay 1 of m a r k  l a u r e n. | 5% |
-| Slay 1 of s h i n j i  t a n i m u r a. | 5% |
-| Slay 1 of s h i n  r y u s e i. | 5% |
-| Slay 1 of s h o g o  t a g u c h i. | 5% |
+| Slay 1 of [Folgen](Folgen-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Kirara Mizutani](Kirara-Mizutani-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Kyoya Tachibana](Kyoya-Tachibana-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Mai Furuki](Mai-Furuki-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Mark Lauren](Mark-Lauren-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Shinji Tanimura](Shinji-Tanimura-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Shin Ryusei](Shin-Ryusei-(Tensura-Reincarnated)). | 5% |
+| Slay 1 of [Shogo Taguchi](Shogo-Taguchi-(Tensura-Reincarnated)). | 5% |
 
 ### Evolution tree
 

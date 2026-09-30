@@ -11,5 +11,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Evil Centipede](Evil-Centipede-(Tensura-Reincarnated-mob)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/evil-centipede-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/evil-centipede-spawn-egg/)</sub>

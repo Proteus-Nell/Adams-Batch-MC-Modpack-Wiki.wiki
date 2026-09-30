@@ -11,5 +11,9 @@
 
 </div>
 
+## What it does
+
+Nothing in the mod applies or reads this effect in this version.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/effects/spatial-lock/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/effects/spatial-lock/)</sub>

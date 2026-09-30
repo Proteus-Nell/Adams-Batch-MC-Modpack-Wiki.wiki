@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Pact of Infinite Avarice](Pact-of-Infinite-Avarice-(EnigmaticLegacy-Plus)), [The Architect's Favor](The-Architect's-Favor-(EnigmaticLegacy-Plus)), [Scroll of a Thousand Curses](Scroll-of-a-Thousand-Curses-(EnigmaticLegacy-Plus)), [Scroll of Ignorance Curse](Scroll-of-Ignorance-Curse-(EnigmaticLegacy-Plus)), [Pact of Dark Night](Pact-of-Dark-Night-(EnigmaticLegacy-Plus)) and 1 more. It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

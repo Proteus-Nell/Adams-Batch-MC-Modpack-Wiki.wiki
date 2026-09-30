@@ -38,6 +38,7 @@
 ## Related
 
 - **Items:** [Spatial Blade](Spatial-Blade-(Tensura-Reincarnated)), [Blade of The End](Blade-of-The-End-(TR-Nightmares)), [Blade of The End](Blade-of-The-End-(TR-Nightmares-item))
+- **Summons / entities:** Gluttony Mist
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/unique-skills/scavenger/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/abilities/unique-skills/scavenger/)</sub>

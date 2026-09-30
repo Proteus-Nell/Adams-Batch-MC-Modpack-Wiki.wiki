@@ -38,6 +38,7 @@
 
 - **Related skills:** [Demon Dominate](Demon-Dominate-(Tensura-Reincarnated)), [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Marionette Lines
 
 ## Stats (config defaults)
 

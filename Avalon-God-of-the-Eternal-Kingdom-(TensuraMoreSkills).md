@@ -53,6 +53,7 @@
 - **Related skills:** [Arthur, The Once and Future King](Arthur-The-Once-and-Future-King-(TensuraMoreSkills))
 - **Effects:** [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Inspiration](Inspiration-(Tensura-Reincarnated)), [Aura Sword](Aura-Sword-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Hypnosis](Hypnosis-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Lust Embracement](Lust-Embracement-(Tensura-Reincarnated))
 - **Items:** [True Excalibur](True-Excalibur-(TensuraMoreSkills))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Arthur, The Once and Future King](Arthur-The-Once-and-Future-King-(TensuraMoreSkills))
 
 ---

@@ -53,6 +53,7 @@
 
 - **Related skills:** [Tuner](Tuner-(Tensura-Reincarnated))
 - **Effects:** [Fate Change](Fate-Change-(Tensura-Reincarnated)), [Strengthen](Strengthen-(Tensura-Reincarnated)), [Mood](Mood-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

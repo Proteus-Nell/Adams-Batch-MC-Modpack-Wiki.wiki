@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Knight Spider Carapace Boots](Knight-Spider-Carapace-Boots-(Tensura-Reincarnated)), [Knight Spider Carapace Chestplate](Knight-Spider-Carapace-Chestplate-(Tensura-Reincarnated)), [Knight Spider Carapace Helmet](Knight-Spider-Carapace-Helmet-(Tensura-Reincarnated)) and [Knight Spider Carapace Leggings](Knight-Spider-Carapace-Leggings-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -45,6 +45,7 @@
 
 - **Related skills:** [Black Flame](Black-Flame-(Tensura-Reincarnated))
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/abilities/unique-skills/godly-scientist/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/abilities/unique-skills/godly-scientist/)</sub>

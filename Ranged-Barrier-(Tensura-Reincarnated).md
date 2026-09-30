@@ -44,7 +44,7 @@
 ## Related
 
 - **Related skills:** [Multilayer Barrier](Multilayer-Barrier-(Tensura-Reincarnated))
-- **Referenced by:** [Black Flame](Black-Flame-(Tensura-Reincarnated))
+- **Summons / entities:** Boss Killed, [Ifrit](Ifrit-(Tensura-Reincarnated-mob)), [Ranged Barrier](Ranged-Barrier-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

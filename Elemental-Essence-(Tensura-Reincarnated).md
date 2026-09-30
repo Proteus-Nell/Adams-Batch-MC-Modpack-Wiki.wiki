@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Insanity](Insanity-(Tensura-Reincarnated)) for 5 s. Used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Terra Dagger](Terra-Dagger-(TR-Nightmares)). It is dropped by [Akash](Akash-(Tensura-Reincarnated)), [Aqua Frog](Aqua-Frog-(Tensura-Reincarnated)), [Beast Gnome](Beast-Gnome-(Tensura-Reincarnated)), [Elemental Colossus](Elemental-Colossus-(Tensura-Reincarnated)) and 7 more.
+
 ## Obtaining
 
 ### Loot

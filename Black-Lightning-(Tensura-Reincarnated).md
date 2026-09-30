@@ -54,7 +54,7 @@
 ## Related
 
 - **Related skills:** [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Wind Domination](Wind-Domination-(Tensura-Reincarnated)), [Wind Manipulation](Wind-Manipulation-(Tensura-Reincarnated))
-- **Summons / entities:** Death Tornado
+- **Summons / entities:** Black Lightning Blast, Black Lightning Bolt, Death Tornado
 - **Referenced by:** [Black Flame](Black-Flame-(Tensura-Reincarnated)), [Black Flame Thunder](Black-Flame-Thunder-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -16,7 +16,9 @@
 
 </div>
 
-Found in: [Kamui Dimension](Kamui-Dimension-(Tensura-Mysticism))
+## What it does
+
+A temperate biome in [Kamui Dimension](Kamui-Dimension-(Tensura-Mysticism)) where it never rains or snows. It's the only biome of the [Kamui Dimension](Kamui-Dimension-(Tensura-Mysticism)).
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-mysticism/biomes/kamui-biome/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-mysticism/biomes/kamui-biome/)</sub>

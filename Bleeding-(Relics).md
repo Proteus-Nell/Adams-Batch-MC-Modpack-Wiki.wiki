@@ -14,5 +14,9 @@
 
 </div>
 
+## What it does
+
+Every second it deals magic damage equal to **5% of your current health** (at most 10). The [Rage Glove](Rage-Glove-(Relics)) inflicts it for 5 seconds.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/relics/effects/bleeding/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/relics/effects/bleeding/)</sub>

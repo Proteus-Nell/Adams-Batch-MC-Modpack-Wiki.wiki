@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+A blinding flash. Your view **whites out**: the fog turns white and closes in, so you can only see a short distance. Solar Flare, Mental Crush and magic explosions inflict it.
+
 ## Applied by
 
 [Solar Flare](Solar-Flare-(Tensura-Reincarnated)), [Mental Crush](Mental-Crush-(Tensura-Reincarnated)), [Witch of Vainglory](Witch-of-Vainglory-(TensuraMoreSkills))

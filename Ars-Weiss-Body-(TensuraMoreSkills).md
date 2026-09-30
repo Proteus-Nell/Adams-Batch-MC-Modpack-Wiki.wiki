@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+An entity with **40** health and **6** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/ars-weiss-clone/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/ars-weiss-clone/)</sub>

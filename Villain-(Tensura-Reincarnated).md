@@ -61,6 +61,7 @@
 
 - **Related skills:** [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Haki Coat](Haki-Coat-(Tensura-Reincarnated)), [Ally Boost](Ally-Boost-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Tantalous, King of Evil ｣](Tantalous-King-of-Evil-(TR-Nightmares))
 
 ## Stats (config defaults)

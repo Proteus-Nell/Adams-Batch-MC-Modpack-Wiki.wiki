@@ -69,6 +69,7 @@
 
 - **Related skills:** [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares))
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Fate Change](Fate-Change-(Tensura-Reincarnated)), [Haki Coat](Haki-Coat-(Tensura-Reincarnated)), [Strengthen](Strengthen-(Tensura-Reincarnated)), [Severance Blade](Severance-Blade-(Tensura-Reincarnated)), [Hopes Gift](Hopes-Gift-(TR-Nightmares))
+- **Summons / entities:** Severance Cutter, Tensura
 - **Referenced by:** [Witch's Greed](Witch's-Greed-(TR-Nightmares))
 
 ## Stats (config defaults)

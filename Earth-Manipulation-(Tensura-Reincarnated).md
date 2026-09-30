@@ -51,6 +51,7 @@
 ## Related
 
 - **Related skills:** [Earth Domination](Earth-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Earth Pillar
 - **Referenced by:** [Earth Domination](Earth-Domination-(Tensura-Reincarnated)), [Earth Blessing](Earth-Blessing-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `tensura:divine_vampire` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Majin |
 | **Aura** | 1,000,000 - 1,000,000 |
@@ -109,7 +110,6 @@ Granted automatically when you become this race.
 - ![](assets/icons/tensura/skill/divine_ki_release.png) [Divine Ki Release](Divine-Ki-Release-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/infinite_regeneration.png) [Infinite Regeneration](Infinite-Regeneration-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/ultraspeed_regeneration.png) [Ultraspeed Regeneration](Ultraspeed-Regeneration-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/blood_mist.png) [Blood Mist](Blood-Mist-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/steel_strength.png) [Steel Strength](Steel-Strength-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/shadow_motion.png) [Shadow Motion](Shadow-Motion-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/coercion.png) [Coercion](Coercion-(Tensura-Reincarnated))

@@ -12,6 +12,12 @@
 
 </div>
 
+## What it does
+
+Web left by a [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)). It traps like a [Sticky Cobweb](Sticky-Cobweb-(Tensura-Reincarnated)), and anything that moves while caught takes **2** steel thread damage. Web-walking mobs aren't hurt.
+
+
+
 ## Obtaining
 
 ### Loot

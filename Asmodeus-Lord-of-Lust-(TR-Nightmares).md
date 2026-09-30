@@ -56,6 +56,7 @@
 
 - **Related skills:** [Lust](Lust-(Tensura-Reincarnated))
 - **Effects:** [Asmodeus](Asmodeus-(TR-Nightmares)), [Lust Embracement](Lust-Embracement-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

@@ -50,6 +50,7 @@
 ## Related
 
 - **Effects:** [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Time Traveler](Time-Traveler-(TR-Nightmares)), [｢ Lucifer, Lord of Pride ｣](Lucifer-Lord-of-Pride-(TR-Nightmares)), [｢ Uriel, Lord of Vows ｣](Uriel-Lord-of-Vows-(TR-Nightmares)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)

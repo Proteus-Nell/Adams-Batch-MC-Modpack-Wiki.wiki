@@ -37,6 +37,7 @@
 ## Related
 
 - **Related skills:** [Curse Bind](Curse-Bind-(Tensura-Reincarnated))
+- **Summons / entities:** Miasmic Mist
 - **Referenced by:** [Curse Bind](Curse-Bind-(Tensura-Reincarnated)), [Survivor](Survivor-(Tensura-Reincarnated)), [Abnormal Condition Resistance](Abnormal-Condition-Resistance-(Tensura-Reincarnated)), [Abnormal Condition Nullification](Abnormal-Condition-Nullification-(Tensura-Reincarnated)), [Soul Shrine](Soul-Shrine-(TR-Nightmares)), [｢ Mammon, Lord of Greed ｣](Mammon-Lord-of-Greed-(TR-Nightmares)), [Caedros, God of Conquest](Caedros-God-of-Conquest-(TensuraMoreSkills)), [Pain, Lord of Six Paths](Pain-Lord-of-Six-Paths-(TensuraMoreSkills)), [Schwi, Lord of True Computation](Schwi-Lord-of-True-Computation-(TensuraMoreSkills))
 
 ## Stats (config defaults)

@@ -55,6 +55,7 @@
 ## Related
 
 - **Effects:** [Falsifier](Falsifier-(Tensura-Reincarnated))
+- **Summons / entities:** [Clone](Clone-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

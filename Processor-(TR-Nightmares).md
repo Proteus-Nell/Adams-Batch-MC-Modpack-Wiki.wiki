@@ -49,6 +49,7 @@
 
 - **Related skills:** [Heat Nullification](Heat-Nullification-(Tensura-Reincarnated)), [Heat Resistance](Heat-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Overclock](Overclock-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:sovereign_djinn` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Extreme |
 | **Alignment** | Holy |
 
@@ -61,7 +62,6 @@ flowchart LR
 Granted automatically when you become this race.
 
 - ![](assets/icons/tensura/skill/drain.png) [Drain](Drain-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/blood_mist.png) [Blood Mist](Blood-Mist-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/titanification.png) [Titanification](Titanification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/light_transform.png) [Light Transform](Light-Transform-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/divine_ki_release.png) [Divine Ki Release](Divine-Ki-Release-(Tensura-Reincarnated))
@@ -84,7 +84,7 @@ This race can learn these skills through training.
 - ![](assets/icons/tensura/skill/multilayer_barrier.png) [Multilayer Barrier](Multilayer-Barrier-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/magic_nullification.png) [Magic Nullification](Magic-Nullification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/thought_acceleration.png) [Thought Acceleration](Thought-Acceleration-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/flame_attack_resistance.png) [Flame Attack Resistance](Flame-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/snake_eye.png) [Snake Eye](Snake-Eye-(Tensura-Reincarnated))

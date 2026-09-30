@@ -48,6 +48,7 @@
 ## Related
 
 - **Effects:** [Black Burn](Black-Burn-(Tensura-Reincarnated))
+- **Summons / entities:** Plasma Ball, Black Flame Breath, Black Flame Ball, Hell Flare
 
 ## Stats (config defaults)
 

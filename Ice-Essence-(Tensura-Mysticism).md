@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Frost](Frost-(Tensura-Reincarnated)) for 5 s. It is dropped when you break [Ice Ore](Ice-Ore-(Tensura-Mysticism)).
+
 ## Obtaining
 
 ### Loot

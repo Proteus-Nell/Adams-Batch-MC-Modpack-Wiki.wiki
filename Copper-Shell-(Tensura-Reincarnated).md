@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)), [Sticky Web Cartridge](Sticky-Web-Cartridge-(Tensura-Reincarnated)) and [Web Cartridge](Web-Cartridge-(Tensura-Reincarnated)). It is made at the Smithing Bench.
+
 ## Obtaining
 
 ### Recipes

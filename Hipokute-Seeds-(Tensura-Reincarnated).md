@@ -13,6 +13,12 @@
 
 </div>
 
+## What it does
+
+Seeds for [Hipokute Grass](Hipokute-Grass-(Tensura-Reincarnated)), the herb Tensura's potions are brewed from.
+
+Used to make [Revival Leaves](Revival-Leaves-(EnigmaticLegacy-Plus)). It is dropped when you break [Hipokute Grass](Hipokute-Grass-(Tensura-Reincarnated)) and [Potted Hipokute Grass](Potted-Hipokute-Grass-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

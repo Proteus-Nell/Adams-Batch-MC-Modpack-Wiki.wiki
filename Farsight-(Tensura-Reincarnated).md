@@ -31,6 +31,7 @@
 ## Related
 
 - **Related skills:** [Clairvoyance](Clairvoyance-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

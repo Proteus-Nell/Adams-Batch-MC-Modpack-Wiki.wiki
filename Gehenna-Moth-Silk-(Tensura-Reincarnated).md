@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+It is dropped by [Hell Caterpillar](Hell-Caterpillar-(Tensura-Reincarnated)) and [Hell Moth](Hell-Moth-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -37,6 +37,7 @@
 
 ## Related
 
+- **Related skills:** [Wind Blade](Wind-Blade-(Tensura-Reincarnated))
 - **Referenced by:** [Tornado Blade](Tornado-Blade-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Element Core (Space)](Element-Core-(Space)-(Tensura-Reincarnated)). It is dropped by [Akash](Akash-(Tensura-Reincarnated)) and [Winged Cat](Winged-Cat-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

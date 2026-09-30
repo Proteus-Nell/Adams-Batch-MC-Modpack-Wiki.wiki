@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Hihi'Irokane Nugget](Hihi'Irokane-Nugget-(Tensura-Reincarnated)), [Block of Hihi'Irokane](Block-of-Hihi'Irokane-(Tensura-Reincarnated)), [Hihi'Irokane Axe](Hihi'Irokane-Axe-(Tensura-Reincarnated)), [Hihi'Irokane Boots](Hihi'Irokane-Boots-(Tensura-Reincarnated)), [Hihi'Irokane Chestplate](Hihi'Irokane-Chestplate-(Tensura-Reincarnated)) and 20 more. It is crafted, made with Create's compacting and dropped by [Vaelthorn, the Hollow Sovereign](Vaelthorn-the-Hollow-Sovereign-(Elite-Tensura)).
+
 ## Obtaining
 
 ### Recipes

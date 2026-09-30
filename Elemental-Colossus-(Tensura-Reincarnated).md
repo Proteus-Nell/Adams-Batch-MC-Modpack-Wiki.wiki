@@ -1,17 +1,31 @@
 # Elemental Colossus
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Bosses</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:elemental_colossus` |
+| **Type** | Boss |
+| **Health** | 600 |
+| **Attack damage** | 50 |
+| **Armor** | 40 |
+| **Speed** | 0.2 |
+| **Follow range** | 64 |
+| **Knockback resistance** | 1 |
 | **Magicule (EP)** | 330,000 - 350,000 |
 | **Spiritual health** | 4,500 |
+| **Hitbox** | 2 x 4 blocks |
 | **Spawn egg** |  [Elemental Colossus Spawn Egg](Elemental-Colossus-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+The guardian of the [Labyrinth](Labyrinth-(Tensura-Reincarnated)), a giant construct of the elements. Beating it in the Labyrinth marks you as having passed its trial, which some evolutions (like the Ogre line) ask for.
+
+A boss with **600** health, **50** attack damage and **330,000-350,000** magicule. It has 1 skill you can take from it with Predator-type skills. Drops [Block of Pure Magisteel](Block-of-Pure-Magisteel-(Tensura-Reincarnated)) and [Elemental Essence](Elemental-Essence-(Tensura-Reincarnated)).
 
 ## Abilities
 

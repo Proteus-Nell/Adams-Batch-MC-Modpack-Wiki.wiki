@@ -36,7 +36,7 @@
 
 ## Related
 
-- **Related skills:** [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie))
+- **Summons / entities:** [Flame Breath](Flame-Breath-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

@@ -43,6 +43,7 @@
 
 - **Related skills:** [Physical Attack Resistance](Physical-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

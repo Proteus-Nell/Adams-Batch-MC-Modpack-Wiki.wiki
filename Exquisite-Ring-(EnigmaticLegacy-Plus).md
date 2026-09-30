@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+**Exquisite Ring**, a ring (Curios slot) that gives **+1 Luck**, keeps piglins neutral and counts as gold to them. One per player.
+
+Used to make [Pact of Infinite Avarice](Pact-of-Infinite-Avarice-(EnigmaticLegacy-Plus)), [The Burden of Desolation](The-Burden-of-Desolation-(EnigmaticLegacy-Plus)), [Promise of the Earth](Promise-of-the-Earth-(EnigmaticLegacy-Plus)), [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot) and [Magic Quartz Ring](Magic-Quartz-Ring-(EnigmaticLegacy-Plus)). It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Thatch Block](Thatch-Block-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -36,6 +36,7 @@
 ## Related
 
 - **Related skills:** [Maximum Magic Bullet](Maximum-Magic-Bullet-(Tensura-Reincarnated))
+- **Summons / entities:** Aura Bullet
 - **Referenced by:** [Maximum Magic Bullet](Maximum-Magic-Bullet-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -41,6 +41,7 @@
 ## Related
 
 - **Related skills:** [Water Domination](Water-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Water Blow, Water Ball
 - **Referenced by:** [Water Domination](Water-Domination-(Tensura-Reincarnated)), [Weather Manipulation](Weather-Manipulation-(Tensura-Reincarnated)), [Water Blessing](Water-Blessing-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -65,6 +65,7 @@
 ## Related
 
 - **Related skills:** [Phoenix](Phoenix-(TR-Nightmares)), [Sword Saint](Sword-Saint-(TR-Nightmares)), [Death God](Death-God-(TR-Nightmares)), [Phoenix Next](Phoenix-Next-(TR-Nightmares)), [Hero Banner Blessing](Hero-Banner-Blessing-(TR-Nightmares)), [Glorious](Glorious-(TR-Nightmares)), [Gift](Gift-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Blessing of Faith](Blessing-of-Faith-(TR-Nightmares)), [｢ Zehirete, God of Faith ｣](Zehirete-God-of-Faith-(TR-Nightmares))
 
 ## Stats (config defaults)

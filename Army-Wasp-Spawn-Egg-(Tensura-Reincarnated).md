@@ -11,5 +11,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Army Wasp](Army-Wasp-(Tensura-Reincarnated)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/army-wasp-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/spawn-eggs/army-wasp-spawn-egg/)</sub>

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Block of Magic Ore](Block-of-Magic-Ore-(Tensura-Reincarnated)) and [Pure Magisteel Nugget](Pure-Magisteel-Nugget-(Tensura-Reincarnated)). It is crafted, made at the Mining Station, dropped by [Metal Slime](Metal-Slime-(Tensura-Reincarnated)), dropped when you break [Deepslate Magic Ore](Deepslate-Magic-Ore-(Tensura-Reincarnated)), [Magic Ore](Magic-Ore-(Tensura-Reincarnated)), [Magic Cluster](Magic-Cluster-(Elite-Tensura)) and [Large Magic Bud](Large-Magic-Bud-(Elite-Tensura)) and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

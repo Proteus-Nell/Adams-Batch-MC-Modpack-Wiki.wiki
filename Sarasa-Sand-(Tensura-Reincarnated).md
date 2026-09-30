@@ -13,6 +13,12 @@
 
 </div>
 
+## What it does
+
+Pale sand that falls like normal sand. Liquidize magic turns it into [Sarasa Quicksand](Sarasa-Quicksand-(Tensura-Reincarnated)).
+
+
+
 ## Drops
 
 | Item | Count | Chance | Notes |

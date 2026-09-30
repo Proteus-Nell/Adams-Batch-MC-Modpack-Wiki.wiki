@@ -34,7 +34,8 @@
 
 ## Related
 
-- **Related skills:** [Ice Domination](Ice-Domination-(Tensura-Mysticism)), [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Ice Domination](Ice-Domination-(Tensura-Mysticism))
+- **Summons / entities:** Mysticism, [Ice Breath](Ice-Breath-(Tensura-Reincarnated))
 - **Referenced by:** [Ice Domination](Ice-Domination-(Tensura-Mysticism))
 
 ## Stats (config defaults)

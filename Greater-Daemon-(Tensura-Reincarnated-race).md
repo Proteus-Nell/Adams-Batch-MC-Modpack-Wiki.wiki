@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `tensura:greater_daemon` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Majin |
 | **Aura** | 10,000 - 20,000 |
@@ -24,7 +25,7 @@
 ## Evolution
 
 - **Evolves from:** [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated-race))
-- **Evolves into:** [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race))
+- **Evolves into:** [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)), [Greater Doll](Greater-Doll-(Tensura-Mysticism))
 - **Default evolution:** [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race))
 - **On awakening (True Demon Lord / True Hero):** [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race))
 - **During the Harvest Festival:** [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race))

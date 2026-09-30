@@ -43,6 +43,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Pride Manas](Pride-Manas-(TR-Nightmares)), [Phainon, The Deliverer](Phainon-The-Deliverer-(TensuraMoreSkills))
 
 ## Stats (config defaults)

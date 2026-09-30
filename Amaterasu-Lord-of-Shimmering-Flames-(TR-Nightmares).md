@@ -54,6 +54,7 @@
 
 - **Related skills:** [Commander](Commander-(Tensura-Reincarnated)), [Haze](Haze-(Tensura-Reincarnated)), [Heat Wave](Heat-Wave-(Tensura-Reincarnated))
 - **Effects:** [Inspiration](Inspiration-(Tensura-Reincarnated)), [Black Burn](Black-Burn-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Trnightmare
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

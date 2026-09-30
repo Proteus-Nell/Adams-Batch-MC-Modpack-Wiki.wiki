@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Silver Ingot](Silver-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Silver Ingot](Silver-Ingot-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `mysticism:insect` |
+| **Stage** | <span class="stage stage-starting">Starting</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Majin |
 | **Aura** | 1,000 - 2,000 |
@@ -22,7 +23,7 @@
 
 ## Evolution
 
-This race has no evolutions.
+- **Evolves into:** [Ant](Ant-(Tensura-Mysticism)), [Beetle](Beetle-(Tensura-Mysticism)), [Centipede](Centipede-(Tensura-Mysticism)), [Mantis](Mantis-(Tensura-Mysticism)), [Scorpion](Scorpion-(Tensura-Mysticism)), [Wasp](Wasp-(Tensura-Mysticism)), [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism))
 
 ## Attribute modifiers
 

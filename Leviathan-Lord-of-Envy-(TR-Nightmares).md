@@ -58,6 +58,7 @@
 
 - **Related skills:** [Stasis](Stasis-(TR-Nightmares)), [Envy](Envy-(Tensura-Reincarnated))
 - **Effects:** [Envious Mirror](Envious-Mirror-(TR-Nightmares)), [Jealous](Jealous-(TR-Nightmares)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Fragility](Fragility-(Tensura-Reincarnated)), [Paralysis](Paralysis-(Tensura-Reincarnated)), [Chill](Chill-(Tensura-Reincarnated)), [Slowheal](Slowheal-(TR-Nightmares)), [Fear](Fear-(Tensura-Reincarnated)), [Envied](Envied-(TR-Nightmares)), [Stolen Luck](Stolen-Luck-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Cthulhu, King of Divine Ice ｣](Cthulhu-King-of-Divine-Ice-(TR-Nightmares)), [Envy Manas](Envy-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

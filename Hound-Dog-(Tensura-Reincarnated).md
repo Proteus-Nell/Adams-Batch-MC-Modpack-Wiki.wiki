@@ -1,23 +1,33 @@
 # Hound Dog
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:hound_dog` |
+| **Type** | Monster |
+| **Health** | 30 |
+| **Attack damage** | 6 |
+| **Speed** | 0.2 |
+| **Knockback resistance** | 0.1 |
 | **Magicule (EP)** | 1,000 - 1,499 |
 | **Spiritual health** | 120 |
+| **Hitbox** | 1 x 1.3 blocks |
 | **Spawn egg** |  [Hound Dog Spawn Egg](Hound-Dog-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **30** health, **6** attack damage and **1,000-1,499** magicule. Spawns naturally in Hound Dog Spawn. Drops [Monster Leather (D)](Monster-Leather-(D)-(Tensura-Reincarnated)).
 
 ## Spawning
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:hound_dog_spawn` | 80 | 1-3 |
+| Is Forest, Is Plains, Ancient Forest | 80 | 1-3 |
 
 ## Drops
 

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Dark Boots](Dark-Boots-(Tensura-Reincarnated)), [Dark Jacket](Dark-Jacket-(Tensura-Reincarnated)) and [Dark Leggings](Dark-Leggings-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

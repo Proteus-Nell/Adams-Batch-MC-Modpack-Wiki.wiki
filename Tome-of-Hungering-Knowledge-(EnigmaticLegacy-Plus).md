@@ -21,6 +21,10 @@ to transfer all enchantments from item to the tome.
 
 The tome will be transformed into Enchanted Book.
 
+## What it does
+
+Used to make [Tome of Divination](Tome-of-Divination-(EnigmaticLegacy-Plus)) and [Tome of Devoured Malignancy](Tome-of-Devoured-Malignancy-(EnigmaticLegacy-Plus)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

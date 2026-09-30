@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Iron Sickle](Iron-Sickle-(Tensura-Reincarnated)), [Iron Great Sword](Iron-Great-Sword-(Tensura-Reincarnated)), [Iron Katana](Iron-Katana-(Tensura-Reincarnated)), [Iron Kodachi](Iron-Kodachi-(Tensura-Reincarnated)), [Iron Long Sword](Iron-Long-Sword-(Tensura-Reincarnated)), [Iron Odachi](Iron-Odachi-(Tensura-Reincarnated)) and 5 more. It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

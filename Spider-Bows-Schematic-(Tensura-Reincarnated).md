@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)), [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)), [Spider Bow](Spider-Bow-(Tensura-Reincarnated)) and [War Spider Bow](War-Spider-Bow-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

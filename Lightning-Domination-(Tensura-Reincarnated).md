@@ -35,6 +35,7 @@
 ## Related
 
 - **Related skills:** [Lightning Manipulation](Lightning-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Lightning Bolt
 - **Referenced by:** [Lightning Manipulation](Lightning-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

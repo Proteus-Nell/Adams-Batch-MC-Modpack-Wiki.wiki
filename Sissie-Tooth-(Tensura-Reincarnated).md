@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Sissie Tooth Pickaxe](Sissie-Tooth-Pickaxe-(Tensura-Reincarnated)). It is dropped by [Sissie](Sissie-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

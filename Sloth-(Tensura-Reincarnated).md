@@ -55,6 +55,7 @@
 
 - **Related skills:** [Spiritual Attack Nullification](Spiritual-Attack-Nullification-(Tensura-Reincarnated)), [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Shadow Step](Shadow-Step-(Tensura-Reincarnated)), [Rest](Rest-(Tensura-Reincarnated)), [Drowsiness](Drowsiness-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Belphegor, Lord of Sloth ｣](Belphegor-Lord-of-Sloth-(TR-Nightmares)), [｢ Michael, Lord of Justice ｣](Michael-Lord-of-Justice-(TR-Nightmares))
 
 ## Stats (config defaults)

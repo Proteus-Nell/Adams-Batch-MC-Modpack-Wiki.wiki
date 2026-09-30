@@ -36,6 +36,7 @@
 
 - **Related skills:** [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated))
 - **Effects:** [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Thrower](Thrower-(Tensura-Reincarnated)), [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated)), [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Melancholy](Melancholy-(Tensura-Mysticism))
 
 ## Stats (config defaults)

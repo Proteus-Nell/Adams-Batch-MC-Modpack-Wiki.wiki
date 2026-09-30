@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Charybdis Scalemail Boots](Charybdis-Scalemail-Boots-(Tensura-Reincarnated)), [Charybdis Scalemail Chestplate](Charybdis-Scalemail-Chestplate-(Tensura-Reincarnated)), [Charybdis Scalemail Helmet](Charybdis-Scalemail-Helmet-(Tensura-Reincarnated)), [Charybdis Scalemail Leggings](Charybdis-Scalemail-Leggings-(Tensura-Reincarnated)), [Tempest Scale Knife](Tempest-Scale-Knife-(Tensura-Reincarnated)) and 3 more. It is dropped by [Charybdis](Charybdis-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

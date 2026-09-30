@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Armorsaurus Shield](Armorsaurus-Shield-(Tensura-Reincarnated)) and [Tempest Scale Shield](Tempest-Scale-Shield-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:schematics`

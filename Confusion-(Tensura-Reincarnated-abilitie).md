@@ -36,6 +36,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Lunatic](Lunatic-(TR-Nightmares)), [Dragon Factor Haki](Dragon-Factor-Haki-(TR-Nightmares)), [Witch of Vainglory](Witch-of-Vainglory-(TensuraMoreSkills))
 
 ## Stats (config defaults)

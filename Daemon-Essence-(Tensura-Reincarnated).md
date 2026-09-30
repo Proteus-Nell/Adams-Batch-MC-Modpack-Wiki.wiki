@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Fear](Fear-(Tensura-Reincarnated)) for 5 s. Used to make [Daemon Core](Daemon-Core-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [High Arcane Potion](High-Arcane-Potion-(Tensura-Reincarnated)), [Medium Arcane Potion](Medium-Arcane-Potion-(Tensura-Reincarnated)) and [Low Arcane Potion](Low-Arcane-Potion-(Tensura-Reincarnated)). It is dropped by [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated)), [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated)) and [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated)) and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

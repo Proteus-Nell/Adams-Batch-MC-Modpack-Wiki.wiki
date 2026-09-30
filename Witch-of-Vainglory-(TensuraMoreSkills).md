@@ -51,6 +51,7 @@
 
 - **Related skills:** [Confusion](Confusion-(Tensura-Reincarnated-abilitie)), [Abnormal Condition Nullification](Abnormal-Condition-Nullification-(Tensura-Reincarnated))
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated)), [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated)), [Flashed Blindness](Flashed-Blindness-(Tensura-Reincarnated)), [Haki Coat](Haki-Coat-(Tensura-Reincarnated)), [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Black Burn](Black-Burn-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated)), [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

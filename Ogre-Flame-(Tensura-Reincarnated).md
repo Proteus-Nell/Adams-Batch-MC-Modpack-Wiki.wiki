@@ -33,7 +33,7 @@
 
 ## Related
 
-- **Related skills:** [Flare Circle](Flare-Circle-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Flare Circle](Flare-Circle-(Tensura-Reincarnated))
 - **Referenced by:** [Black Flame](Black-Flame-(Tensura-Reincarnated)), [Oni Pyre](Oni-Pyre-(TR-Nightmares))
 
 ## Stats (config defaults)

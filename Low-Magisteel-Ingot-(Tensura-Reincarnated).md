@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Low Magisteel Nugget](Low-Magisteel-Nugget-(Tensura-Reincarnated)), [Block of Low Magisteel](Block-of-Low-Magisteel-(Tensura-Reincarnated)), [Low Magisteel Bone Golem](Low-Magisteel-Bone-Golem-(Tensura-Reincarnated)), [Warp Core](Warp-Core-(Tensura-Reincarnated)), [Armorsaurus Shield](Armorsaurus-Shield-(Tensura-Reincarnated)) and 24 more. It is crafted, made at the Kiln (mixing) and made with Create's compacting.
+
 ## Obtaining
 
 ### Recipes

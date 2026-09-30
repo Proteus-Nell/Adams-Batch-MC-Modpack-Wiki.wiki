@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A temperate biome where it never rains or snows. It has no mob spawns and no terrain features of its own. It's the only biome of the [Walpurgis Hall](Walpurgis-Hall-(Elite-Tensura)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/biomes/walpurgis-void/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/biomes/walpurgis-void/)</sub>

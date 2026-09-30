@@ -61,6 +61,7 @@
 
 - **Related skills:** [Burden](Burden-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Fear](Fear-(Tensura-Reincarnated)), [Countering](Countering-(Tensura-Mysticism))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

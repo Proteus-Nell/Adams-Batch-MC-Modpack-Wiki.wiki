@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Hihi'Irokane Ingot](Hihi'Irokane-Ingot-(Tensura-Reincarnated)). It is crafted, smelted in a blast furnace and smelted in a furnace.
+
 ## Obtaining
 
 ### Recipes

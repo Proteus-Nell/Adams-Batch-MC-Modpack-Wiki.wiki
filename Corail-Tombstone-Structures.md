@@ -4,7 +4,7 @@
 
 | Structure | Biomes | Spacing |
 |---|---|---|
-| [Abandoned Grave Land](Abandoned-Grave-Land-(Corail-Tombstone)) | `#tombstone:has_structure/abandoned_grave_land` | 32 chunks |
+| [Abandoned Grave Land](Abandoned-Grave-Land-(Corail-Tombstone)) | Ancient Forest, Barren Land, Desert of Death, Miasmic Plains | 32 chunks |
 | [Abandoned Grave Ocean](Abandoned-Grave-Ocean-(Corail-Tombstone)) | `#tombstone:has_structure/abandoned_grave_ocean` | 32 chunks |
 
 ---

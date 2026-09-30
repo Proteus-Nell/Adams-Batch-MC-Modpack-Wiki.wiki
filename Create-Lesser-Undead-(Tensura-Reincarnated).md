@@ -49,6 +49,7 @@
 ## Related
 
 - **Related skills:** [Create Greater Undead](Create-Greater-Undead-(Tensura-Reincarnated))
+- **Summons / entities:** [Zombie](Zombie-(Tensura-Reincarnated)), [Skeleton](Skeleton-(Tensura-Reincarnated))
 - **Referenced by:** [Create Greater Undead](Create-Greater-Undead-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

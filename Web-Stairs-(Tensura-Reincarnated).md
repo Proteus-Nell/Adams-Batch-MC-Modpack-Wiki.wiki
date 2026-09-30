@@ -12,6 +12,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Web Block](Web-Block-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)), [Sticky Web Cartridge](Sticky-Web-Cartridge-(Tensura-Reincarnated)) and [Voodoo Poppet](Voodoo-Poppet-(Corail-Tombstone)). It is dropped by [Black Spider](Black-Spider-(Tensura-Reincarnated)) and dropped when you break [Spider Egg](Spider-Egg-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

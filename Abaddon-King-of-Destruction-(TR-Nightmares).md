@@ -46,6 +46,7 @@
 
 - **Related skills:** [Breaker](Breaker-(TR-Nightmares)), [｢ Sandalphon, Lord of Judgement ｣](Sandalphon-Lord-of-Judgement-(TR-Nightmares)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares))
 - **Effects:** [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated)), [Mystic Aura](Mystic-Aura-(TR-Nightmares))
+- **Summons / entities:** Bouncing Aura Bullet
 
 ## Stats (config defaults)
 

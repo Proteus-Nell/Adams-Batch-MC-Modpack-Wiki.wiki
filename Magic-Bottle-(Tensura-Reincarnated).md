@@ -13,6 +13,12 @@
 
 </div>
 
+## What it does
+
+Tensura's glass bottle. Use it on water to fill it into a [Magic Bottle of Water](Magic-Bottle-of-Water-(Tensura-Reincarnated)) (the base for Tensura potions), or on dragon's breath to collect it. Drinking a Tensura potion gives the bottle back.
+
+Used to make [Full Potion](Full-Potion-(Tensura-Reincarnated)), [High Potion](High-Potion-(Tensura-Reincarnated)), [High Arcane Potion](High-Arcane-Potion-(Tensura-Reincarnated)) and [Medium Arcane Potion](Medium-Arcane-Potion-(Tensura-Reincarnated)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

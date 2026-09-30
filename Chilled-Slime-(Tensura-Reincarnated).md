@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **1** hunger (0.5 shanks) and **4** saturation, and can be eaten even when you're full. Used to make [Slime Chunk](Slime-Chunk-(Tensura-Reincarnated)), [Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion), [Chilled Slime Block](Chilled-Slime-Block-(Tensura-Reincarnated)) and 1 more. It is crafted and dropped by [Slime](Slime-(Tensura-Reincarnated)) and [Supermassive Slime](Supermassive-Slime-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Recipes

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative fence made from [Palm Planks](Palm-Planks-(Tensura-Reincarnated)). Used to make [Palm Tool Rack](Palm-Tool-Rack-(Tensura-Reincarnated)) and [Training Dummy](Training-Dummy-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

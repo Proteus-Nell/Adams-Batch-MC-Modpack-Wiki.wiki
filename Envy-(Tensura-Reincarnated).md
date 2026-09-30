@@ -58,6 +58,7 @@
 ## Related
 
 - **Effects:** [Insanity](Insanity-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Gabriel, Lord of Patience ｣](Gabriel-Lord-of-Patience-(TR-Nightmares)), [｢ Leviathan, Lord of Envy ｣](Leviathan-Lord-of-Envy-(TR-Nightmares)), [｢ Michael, Lord of Justice ｣](Michael-Lord-of-Justice-(TR-Nightmares))
 
 ## Stats (config defaults)

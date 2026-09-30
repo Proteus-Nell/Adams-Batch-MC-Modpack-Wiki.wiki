@@ -19,5 +19,9 @@
 
 Small Health Potion
 
+## What it does
+
+Food.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/potions/small-health-potion/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/potions/small-health-potion/)</sub>

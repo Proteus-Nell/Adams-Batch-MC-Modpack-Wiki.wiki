@@ -37,7 +37,8 @@
 
 ## Related
 
-- **Related skills:** [Darkness Domination](Darkness-Domination-(Tensura-Mysticism))
+- **Related skills:** [Darkness Domination](Darkness-Domination-(Tensura-Mysticism)), [Dark Cube](Dark-Cube-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Darkness Domination](Darkness-Domination-(Tensura-Mysticism))
 
 ## Stats (config defaults)

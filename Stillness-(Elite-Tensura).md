@@ -48,6 +48,7 @@
 ## Related
 
 - **Related skills:** [Mediation](Mediation-(Elite-Tensura))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

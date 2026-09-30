@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **8** hunger (4 shanks) and **8.5** saturation. Used to make [Cooked Charybdis Meat](Cooked-Charybdis-Meat-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Charybdis](Charybdis-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

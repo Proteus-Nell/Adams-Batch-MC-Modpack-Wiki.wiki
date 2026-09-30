@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Golden Sickle](Golden-Sickle-(Tensura-Reincarnated)), [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)), [Golden Great Sword](Golden-Great-Sword-(Tensura-Reincarnated)), [Golden Katana](Golden-Katana-(Tensura-Reincarnated)), [Golden Kodachi](Golden-Kodachi-(Tensura-Reincarnated)), [Golden Long Sword](Golden-Long-Sword-(Tensura-Reincarnated)) and 5 more. It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

@@ -14,5 +14,9 @@
 
 </div>
 
+## What it does
+
+Reverses your movement controls: forward walks you backward and left moves you right.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/relics/effects/confusion/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/relics/effects/confusion/)</sub>

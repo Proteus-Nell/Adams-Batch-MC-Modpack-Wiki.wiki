@@ -24,6 +24,10 @@ something so alien, so unholy, so unknowable
 
 and madness-inducing.
 
+## What it does
+
+Used to make [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus)), [The Burden of Desolation](The-Burden-of-Desolation-(EnigmaticLegacy-Plus)), [The Testament of Contempt](The-Testament-of-Contempt-(EnigmaticLegacy-Plus)), [The Infinitum](The-Infinitum-(EnigmaticLegacy-Plus)) and [The Curse of Violence](The-Curse-of-Violence-(EnigmaticLegacy-Plus)).
+
 ## Used in
 
 [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus)), [The Burden of Desolation](The-Burden-of-Desolation-(EnigmaticLegacy-Plus)), [The Testament of Contempt](The-Testament-of-Contempt-(EnigmaticLegacy-Plus)), [The Infinitum](The-Infinitum-(EnigmaticLegacy-Plus)), [The Curse of Violence](The-Curse-of-Violence-(EnigmaticLegacy-Plus))

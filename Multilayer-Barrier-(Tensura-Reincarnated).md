@@ -34,6 +34,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Ranged Barrier](Ranged-Barrier-(Tensura-Reincarnated)), [Elegy](Elegy-(TR-Nightmares)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares))
 
 ## Stats (config defaults)

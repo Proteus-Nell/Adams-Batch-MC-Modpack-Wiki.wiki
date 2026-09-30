@@ -16,9 +16,9 @@
 | ![](assets/icons/tombstone/item/book_of_scribe.png) | [Book of Scribe](Book-of-Scribe-(Corail-Tombstone)) | Can magically create multiple copies of a magic scroll |
 | ![](assets/icons/tombstone/item/book_of_soulbound.png) | [Book of Soulbound](Book-of-Soulbound-(Corail-Tombstone)) | Enchants an item with Soulbound |
 | ![](assets/icons/tombstone/item/christmas_gift.png) | [Christmas Gift](Christmas-Gift-(Corail-Tombstone)) | This gift has appeared mysteriously and doesn't seem to want to open. A message is written there: "Cannot be opened... |
-| ![](assets/icons/tombstone/item/dust_of_frost.png) | [Dust of Frost](Dust-of-Frost-(Corail-Tombstone)) |  |
+| ![](assets/icons/tombstone/item/dust_of_frost.png) | [Dust of Frost](Dust-of-Frost-(Corail-Tombstone)) | An easy retreat. |
 | ![](assets/icons/tombstone/item/dust_of_vanishing.png) | [Dust of Vanishing](Dust-of-Vanishing-(Corail-Tombstone)) | Allows for an easy retreat |
-| ![](assets/icons/tombstone/item/essence_of_undeath.png) | [Essence of Undeath](Essence-of-Undeath-(Corail-Tombstone)) |  |
+| ![](assets/icons/tombstone/item/essence_of_undeath.png) | [Essence of Undeath](Essence-of-Undeath-(Corail-Tombstone)) | A crafting ingredient for decorative graves. |
 |  | [Fishing Rod of Misadventure](Fishing-Rod-of-Misadventure-(Corail-Tombstone)) | Presages unlucky fishing |
 |  | [Flying Carpet](Flying-Carpet-(Corail-Tombstone-item)) | The carpet can carry you through the air or underwater in the direction of your gaze |
 | ![](assets/icons/tombstone/item/gemstone_of_familiar.png) | [Gemstone of Familiar](Gemstone-of-Familiar-(Corail-Tombstone)) | Theses rare magic gemstones allow to bring back to life your last dead familiar |
@@ -26,10 +26,10 @@
 | ![](assets/icons/tombstone/item/gemstone_of_merchant.png) | [Gemstone of Merchant](Gemstone-of-Merchant-(Corail-Tombstone)) | Theses rare magic gemstones allow to obtain better exchanges with a merchant |
 | ![](assets/icons/tombstone/item/gemstone_of_prayer.png) | [Gemstone of Prayer](Gemstone-of-Prayer-(Corail-Tombstone)) | Theses rare magic gemstones allow to reset your Ankh ability |
 | ![](assets/icons/tombstone/item/grave_key.png) | [Grave Key](Grave-Key-(Corail-Tombstone)) | Allows you to see your grave at a distance |
-|  | [Impregnated Diamond](Impregnated-Diamond-(Corail-Tombstone)) |  |
+|  | [Impregnated Diamond](Impregnated-Diamond-(Corail-Tombstone)) | A crafting ingredient for the receptacle of familiar. |
 | ![](assets/icons/tombstone/item/lost_tablet.png) | [Lost Tablet](Lost-Tablet-(Corail-Tombstone)) | This tablet must have possessed a great power long ago |
 | ![](assets/icons/tombstone/item/lollipop.png) | [Magic Lollipop](Magic-Lollipop-(Corail-Tombstone)) | The effects are unpredictable |
-| ![](assets/icons/tombstone/item/grave_plate.png) | [Memorial Plaque](Memorial-Plaque-(Corail-Tombstone)) |  |
+| ![](assets/icons/tombstone/item/grave_plate.png) | [Memorial Plaque](Memorial-Plaque-(Corail-Tombstone)) | Memorial Plaque. |
 | ![](assets/icons/tombstone/item/receptacle_of_familiar.png) | [Receptacle of Familiar](Receptacle-of-Familiar-(Corail-Tombstone)) | This receptacle allows to capture the soul of one of your dead familiars |
 | ![](assets/icons/tombstone/item/receptacle_of_soul.png) | [Receptacle of Soul](Receptacle-of-Soul-(Corail-Tombstone)) | A soul is trapped in this magical container |
 | ![](assets/icons/tombstone/item/gift.png) | [Reward](Reward-(Corail-Tombstone)) | Reward received by completing advancements in Corail Tombstone |
@@ -49,7 +49,7 @@
 |  | [Seeker Rod](Seeker-Rod-(Corail-Tombstone)) | A slightly special rod guiding you to places holding secret knowledges |
 |  | [Smoke Ball](Smoke-Ball-(Corail-Tombstone)) | Has no use except producing smoke |
 | ![](assets/icons/tombstone/item/christmas_hat.png) | [Strange Christmas Hat](Strange-Christmas-Hat-(Corail-Tombstone)) | A strange hat that brings good luck and slightly increase your running speed |
-| ![](assets/icons/tombstone/item/strange_tablet.png) | [Strange Tablet](Strange-Tablet-(Corail-Tombstone)) |  |
+| ![](assets/icons/tombstone/item/strange_tablet.png) | [Strange Tablet](Strange-Tablet-(Corail-Tombstone)) | A blank tablet for making Magic Tablets by combining it in your inventory: Gunpowder makes a Tablet of Assistance, a... |
 | ![](assets/icons/tombstone/item/tablet_of_assistance.png) | [Tablet of Assistance](Tablet-of-Assistance-(Corail-Tombstone)) | Allows you to teleport to another player |
 | ![](assets/icons/tombstone/item/tablet_of_cupidity.png) | [Tablet of Cupidity](Tablet-of-Cupidity-(Corail-Tombstone)) | Can bring you fortune, even if few have returned |
 | ![](assets/icons/tombstone/item/tablet_of_guard.png) | [Tablet of Guard](Tablet-of-Guard-(Corail-Tombstone)) | Invoke a spectral wolf to protect the place for a short time |

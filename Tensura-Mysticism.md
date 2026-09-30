@@ -25,7 +25,7 @@ Tensura addon focused on races (wyrms, direwolves, insects, elementals, angels a
 | [Races](Tensura-Mysticism-Races) | 186 |
 | [Items](Tensura-Mysticism-Items) | 11 |
 | [Blocks](Tensura-Mysticism-Blocks) | 1 |
-| [Mobs](Tensura-Mysticism-Mobs) | 9 |
+| [Mobs](Tensura-Mysticism-Mobs) | 8 |
 | [Effects](Tensura-Mysticism-Effects) | 34 |
 | [Enchantments](Tensura-Mysticism-Enchantments) | 2 |
 | [Biomes](Tensura-Mysticism-Biomes) | 8 |

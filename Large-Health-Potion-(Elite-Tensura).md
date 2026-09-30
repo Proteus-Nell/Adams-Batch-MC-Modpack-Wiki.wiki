@@ -19,5 +19,9 @@
 
 Large Health Potion
 
+## What it does
+
+Food.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/potions/large-health-potion/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/items/potions/large-health-potion/)</sub>

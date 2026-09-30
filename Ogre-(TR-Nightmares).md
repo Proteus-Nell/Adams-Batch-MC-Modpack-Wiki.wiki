@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A mob with **300-600** magicule.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/ogre/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/ogre/)</sub>

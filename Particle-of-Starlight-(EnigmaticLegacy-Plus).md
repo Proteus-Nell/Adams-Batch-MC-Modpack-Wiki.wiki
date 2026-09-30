@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+Stardust from fallen **Starlight Meteors** (and some chests). It's the material for Starlight gear.
+
+Used to make [Starlight Bucket](Starlight-Bucket-(EnigmaticLegacy-Plus)), [Starlight Ingot](Starlight-Ingot-(EnigmaticLegacy-Plus)), [Astral Pearl](Astral-Pearl-(EnigmaticLegacy-Plus)), [Ring of Starlight](Ring-of-Starlight-(EnigmaticLegacy-Plus)) and [Angel's Blessing](Angel's-Blessing-(EnigmaticLegacy-Plus)). It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

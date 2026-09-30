@@ -2,7 +2,7 @@
 
 <small>[TR: Nightmares](TR-Nightmares)</small>
 
-TR: Nightmares adds **60** mobs, including 27 bosses.
+TR: Nightmares adds **60** mobs, including 28 bosses.
 
 ## Bosses
 
@@ -14,6 +14,7 @@ TR: Nightmares adds **60** mobs, including 27 bosses.
 | [Primordial Blanc](Primordial-Blanc-(TR-Nightmares)) |  |  |  |
 | [Primordial Bleu](Primordial-Bleu-(TR-Nightmares)) |  |  |  |
 | [Primordial Jaune](Primordial-Jaune-(TR-Nightmares)) |  |  |  |
+| [Primordial Nior](Primordial-Nior-(TR-Nightmares)) |  |  |  |
 | [Primordial Vert](Primordial-Vert-(TR-Nightmares)) |  |  |  |
 | [Primordial Violet](Primordial-Violet-(TR-Nightmares)) |  |  |  |
 | [Sentient Boss Agera](Sentient-Boss-Agera-(TR-Nightmares)) |  |  | 1,050,000 - 1,050,000 |
@@ -73,7 +74,6 @@ TR: Nightmares adds **60** mobs, including 27 bosses.
 | [Lesser Phantom](Lesser-Phantom-(TR-Nightmares)) |  |  | 18,000 - 20,000 |
 | [Mystic Oni](Mystic-Oni-(TR-Nightmares)) | maxHp | attack | 40,000 - 100,000 |
 | [Ogre](Ogre-(TR-Nightmares)) | maxHp | attack | 300 - 600 |
-| [Primordial Nior](Primordial-Nior-(TR-Nightmares)) |  |  |  |
 | [Seraph](Seraph-(TR-Nightmares)) |  |  |  |
 | [Spirit Bird](Spirit-Bird-(TR-Nightmares)) | maxHp | attack | 400,000 - 400,000 |
 | [Spirit Oni](Spirit-Oni-(TR-Nightmares)) | maxHp | attack | 400,000 - 400,000 |

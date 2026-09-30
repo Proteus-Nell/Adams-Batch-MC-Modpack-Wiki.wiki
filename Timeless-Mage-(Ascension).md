@@ -38,7 +38,7 @@
 
 - **Related skills:** [Infinite Regeneration](Infinite-Regeneration-(Tensura-Reincarnated)), [Ultraspeed Regeneration](Ultraspeed-Regeneration-(Tensura-Reincarnated)), [Healer](Healer-(Tensura-Reincarnated))
 - **Effects:** [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated))
-- **Summons / entities:** Zoltraak
+- **Summons / entities:** Zoltraak, Tensura
 
 ## Stats (config defaults)
 

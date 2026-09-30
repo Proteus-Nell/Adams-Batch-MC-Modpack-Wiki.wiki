@@ -20,5 +20,11 @@
 
 </div>
 
+## What it does
+
+**Michael**, the angel manas. [Feldway](Feldway-(TensuraMoreSkills)) releases him during his fight, and the Ultimate mode of the [Angel Summoner](Angel-Summoner-(TensuraMoreSkills)) summons him on your side. Feldway can't awaken into his second form while Michael is alive.
+
+A boss with **8,500** health and **175** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/michael-manas/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/michael-manas/)</sub>

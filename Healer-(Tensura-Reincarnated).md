@@ -49,6 +49,7 @@
 ## Related
 
 - **Effects:** [Infection](Infection-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Pride Manas](Pride-Manas-(TR-Nightmares)), [Timeless Mage](Timeless-Mage-(Ascension))
 
 ## Stats (config defaults)

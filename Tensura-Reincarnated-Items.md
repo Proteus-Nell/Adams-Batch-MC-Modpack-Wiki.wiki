@@ -185,7 +185,7 @@ Tensura: Reincarnated adds **566** items.
 | ![](assets/icons/tensura/item/silver_nugget.png) | [Silver Nugget](Silver-Nugget-(Tensura-Reincarnated)) | `tensura:silver_nugget` |
 | ![](assets/icons/tensura/item/slime_core.png) | [Slime Core](Slime-Core-(Tensura-Reincarnated)) | `tensura:slime_core` |
 | ![](assets/icons/tensura/item/spider_fang.png) | [Spider Fang](Spider-Fang-(Tensura-Reincarnated)) | `tensura:spider_fang` |
-| ![](assets/icons/tensura/item/unicorn_horn.png) | [Unicorn Horn](Unicorn-Horn-(Tensura-Reincarnated-item)) | `tensura:unicorn_horn` |
+| ![](assets/icons/tensura/item/unicorn_horn.png) | [Unicorn Horn](Unicorn-Horn-(Tensura-Reincarnated)) | `tensura:unicorn_horn` |
 | ![](assets/icons/tensura/item/warp_core.png) | [Warp Core](Warp-Core-(Tensura-Reincarnated)) | `tensura:warp_core` |
 
 ## Music Discs
@@ -446,7 +446,7 @@ Tensura: Reincarnated adds **566** items.
 | ![](assets/icons/tensura/item/iron_spear.png) | [Iron Spear](Iron-Spear-(Tensura-Reincarnated)) | `tensura:iron_spear` |
 | ![](assets/icons/tensura/item/iron_tachi.png) | [Iron Tachi](Iron-Tachi-(Tensura-Reincarnated)) | `tensura:iron_tachi` |
 | ![](assets/icons/tensura/item/kanabo.png) | [Kanabo](Kanabo-(Tensura-Reincarnated)) | `tensura:kanabo` |
-| ![](assets/icons/tensura/item/kunai.png) | [Kunai](Kunai-(Tensura-Reincarnated-item)) | `tensura:kunai` |
+| ![](assets/icons/tensura/item/kunai.png) | [Kunai](Kunai-(Tensura-Reincarnated)) | `tensura:kunai` |
 | ![](assets/icons/tensura/item/long_bow.png) | [Long Bow](Long-Bow-(Tensura-Reincarnated)) | `tensura:long_bow` |
 | ![](assets/icons/tensura/item/long_spider_bow.png) | [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)) | `tensura:long_spider_bow` |
 | ![](assets/icons/tensura/item/low_magic_staff.png) | [Low Magic Staff](Low-Magic-Staff-(Tensura-Reincarnated)) | `tensura:low_magic_staff` |
@@ -504,7 +504,7 @@ Tensura: Reincarnated adds **566** items.
 | ![](assets/icons/tensura/item/pure_magisteel_sword.png) | [Pure Magisteel Sword](Pure-Magisteel-Sword-(Tensura-Reincarnated)) | `tensura:pure_magisteel_sword` |
 | ![](assets/icons/tensura/item/pure_magisteel_tachi.png) | [Pure Magisteel Tachi](Pure-Magisteel-Tachi-(Tensura-Reincarnated)) | `tensura:pure_magisteel_tachi` |
 | ![](assets/icons/tensura/item/ruhk.png) | [Ruhk](Ruhk-(Tensura-Reincarnated)) | `tensura:ruhk` |
-| ![](assets/icons/tensura/item/severer_blade.png) | [Severer Blade](Severer-Blade-(Tensura-Reincarnated-item)) | `tensura:severer_blade` |
+| ![](assets/icons/tensura/item/severer_blade.png) | [Severer Blade](Severer-Blade-(Tensura-Reincarnated)) | `tensura:severer_blade` |
 | ![](assets/icons/tensura/item/short_bow.png) | [Short Bow](Short-Bow-(Tensura-Reincarnated)) | `tensura:short_bow` |
 | ![](assets/icons/tensura/item/short_spider_bow.png) | [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)) | `tensura:short_spider_bow` |
 | ![](assets/icons/tensura/item/silver_great_sword.png) | [Silver Great Sword](Silver-Great-Sword-(Tensura-Reincarnated)) | `tensura:silver_great_sword` |
@@ -606,7 +606,7 @@ Tensura: Reincarnated adds **566** items.
 | ![](assets/icons/tensura/item/hipokute_flower.png) | [Hipokute Flower](Hipokute-Flower-(Tensura-Reincarnated)) | `tensura:hipokute_flower` |
 | ![](assets/icons/tensura/item/hipokute_seeds.png) | [Hipokute Seeds](Hipokute-Seeds-(Tensura-Reincarnated)) | `tensura:hipokute_seeds` |
 | ![](assets/icons/tensura/item/insectar_carapace.png) | [Insectar Carapace](Insectar-Carapace-(Tensura-Reincarnated)) | `tensura:insectar_carapace` |
-| ![](assets/icons/tensura/item/invisible_arrow.png) | [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated-item)) | `tensura:invisible_arrow` |
+| ![](assets/icons/tensura/item/invisible_arrow.png) | [Invisible Arrow](Invisible-Arrow-(Tensura-Reincarnated)) | `tensura:invisible_arrow` |
 | ![](assets/icons/tensura/item/knight_spider_carapace.png) | [Knight Spider Carapace](Knight-Spider-Carapace-(Tensura-Reincarnated)) | `tensura:knight_spider_carapace` |
 | ![](assets/icons/tensura/item/knight_spider_leg.png) | [Knight Spider Leg](Knight-Spider-Leg-(Tensura-Reincarnated)) | `tensura:knight_spider_leg` |
 | ![](assets/icons/tensura/item/low_magisteel_bone_golem.png) | [Low Magisteel Bone Golem](Low-Magisteel-Bone-Golem-(Tensura-Reincarnated)) | `tensura:low_magisteel_bone_golem` |
@@ -640,7 +640,7 @@ Tensura: Reincarnated adds **566** items.
 | ![](assets/icons/tensura/item/slime_chunk.png) | [Slime Chunk](Slime-Chunk-(Tensura-Reincarnated)) | `tensura:slime_chunk` |
 | ![](assets/icons/tensura/item/spatial_bag.png) | [Spatial Bag](Spatial-Bag-(Tensura-Reincarnated)) | `tensura:spatial_bag` |
 | ![](assets/icons/tensura/item/spear_toro_fin.png) | [Spear Toro Fin](Spear-Toro-Fin-(Tensura-Reincarnated)) | `tensura:spear_toro_fin` |
-| ![](assets/icons/tensura/item/speared_fin_arrow.png) | [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated-item)) | `tensura:speared_fin_arrow` |
+| ![](assets/icons/tensura/item/speared_fin_arrow.png) | [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated)) | `tensura:speared_fin_arrow` |
 | ![](assets/icons/tensura/item/steel_thread.png) | [Steel Thread](Steel-Thread-(Tensura-Reincarnated)) | `tensura:steel_thread` |
 | ![](assets/icons/tensura/item/stellar_gold_coin.png) | [Stellar Gold Coin](Stellar-Gold-Coin-(Tensura-Reincarnated)) | `tensura:stellar_gold_coin` |
 | ![](assets/icons/tensura/item/sticky_steel_web_cartridge.png) | [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)) | `tensura:sticky_steel_web_cartridge` |

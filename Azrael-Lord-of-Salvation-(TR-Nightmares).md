@@ -50,6 +50,7 @@
 ## Related
 
 - **Effects:** [Salvation](Salvation-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

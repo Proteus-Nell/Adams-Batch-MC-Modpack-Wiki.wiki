@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Corrosion](Corrosion-(Tensura-Reincarnated)) for 5 s. Used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Orc](Orc-(Tensura-Reincarnated)), [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated)) and [Orc Lord](Orc-Lord-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

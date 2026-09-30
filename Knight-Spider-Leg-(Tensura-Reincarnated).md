@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **5** hunger (2.5 shanks) and **3.6** saturation. Used to make [Cooked Knight Spider Leg](Cooked-Knight-Spider-Leg-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)), [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)), [Spider Bow](Spider-Bow-(Tensura-Reincarnated)) and 1 more. It is dropped by [Knight Spider](Knight-Spider-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

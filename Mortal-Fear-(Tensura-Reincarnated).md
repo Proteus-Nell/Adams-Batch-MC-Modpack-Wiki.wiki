@@ -42,7 +42,8 @@
 
 ## Related
 
-- **Referenced by:** [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- **Summons / entities:** Haki
+- **Referenced by:** [Haki](Haki-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

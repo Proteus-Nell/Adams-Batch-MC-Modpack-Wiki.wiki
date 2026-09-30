@@ -54,6 +54,7 @@
 - **Related skills:** [Burden](Burden-(Tensura-Reincarnated-abilitie)), [Weather Manipulation](Weather-Manipulation-(Tensura-Reincarnated)), [Curse](Curse-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Insanity](Insanity-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Infection](Infection-(Tensura-Reincarnated)), [Guarded](Guarded-(Tensura-Reincarnated)), [Inspiration](Inspiration-(Tensura-Reincarnated)), [Haki Coat](Haki-Coat-(Tensura-Reincarnated)), [Strengthen](Strengthen-(Tensura-Reincarnated)), [Magic Aura](Magic-Aura-(Tensura-Reincarnated)), [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated)), [Fragility](Fragility-(Tensura-Reincarnated)), [Corrosion](Corrosion-(Tensura-Reincarnated)), [Chill](Chill-(Tensura-Reincarnated)), [Paralysis](Paralysis-(Tensura-Reincarnated)), [Webbed](Webbed-(Tensura-Reincarnated)), [Black Burn](Black-Burn-(Tensura-Reincarnated)), [Drowsiness](Drowsiness-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated)), [Oppression](Oppression-(Tensura-Reincarnated)), [Soul Drain](Soul-Drain-(Tensura-Reincarnated)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated))
 - **Items:** [Caedros Ashen Halberd](Caedros-Ashen-Halberd-(TensuraMoreSkills))
+- **Summons / entities:** Disintegration, Tensura
 
 ## Stats (config defaults)
 

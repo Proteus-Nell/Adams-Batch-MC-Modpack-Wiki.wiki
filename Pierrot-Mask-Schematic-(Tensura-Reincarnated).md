@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Angry Pierrot Mask](Angry-Pierrot-Mask-(Tensura-Reincarnated)), [Crazy Pierrot Mask](Crazy-Pierrot-Mask-(Tensura-Reincarnated)), [Teardrop Mask](Teardrop-Mask-(Tensura-Reincarnated)) and [Wonder Pierrot Mask](Wonder-Pierrot-Mask-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:schematics`

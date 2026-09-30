@@ -29,6 +29,7 @@
 ## Related
 
 - **Effects:** [Presence Sense](Presence-Sense-(Tensura-Reincarnated)), [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated)), [Complete Concealment](Complete-Concealment-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

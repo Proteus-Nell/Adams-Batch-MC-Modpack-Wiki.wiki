@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Ethereal Lantern](Ethereal-Lantern-(EnigmaticLegacy-Plus)), [Etherium Ingot](Etherium-Ingot-(EnigmaticLegacy-Plus)), [Starlight Ingot](Starlight-Ingot-(EnigmaticLegacy-Plus)) and [Pearl of the Void](Pearl-of-the-Void-(EnigmaticLegacy-Plus)). It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

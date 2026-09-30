@@ -29,6 +29,7 @@
 ## Related
 
 - **Related skills:** [Sound Domination](Sound-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Sound Domination](Sound-Domination-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

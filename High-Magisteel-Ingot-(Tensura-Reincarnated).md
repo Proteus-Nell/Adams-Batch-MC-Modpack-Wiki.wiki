@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [High Magisteel Nugget](High-Magisteel-Nugget-(Tensura-Reincarnated)), [Block of High Magisteel](Block-of-High-Magisteel-(Tensura-Reincarnated)), [High Magisteel Bone Golem](High-Magisteel-Bone-Golem-(Tensura-Reincarnated)), [Angry Pierrot Mask](Angry-Pierrot-Mask-(Tensura-Reincarnated)), [Crazy Pierrot Mask](Crazy-Pierrot-Mask-(Tensura-Reincarnated)) and 30 more. It is crafted, made at the Kiln (mixing) and made with Create's compacting.
+
 ## Obtaining
 
 ### Recipes

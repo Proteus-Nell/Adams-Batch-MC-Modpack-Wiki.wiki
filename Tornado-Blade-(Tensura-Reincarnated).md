@@ -39,6 +39,7 @@
 ## Related
 
 - **Related skills:** [Wind Cutter](Wind-Cutter-(Tensura-Reincarnated))
+- **Summons / entities:** Wind Tornado
 
 ## Stats (config defaults)
 

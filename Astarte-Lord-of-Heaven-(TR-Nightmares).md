@@ -52,8 +52,8 @@
 
 ## Related
 
-- **Related skills:** [Designer](Designer-(TR-Nightmares)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie))
-- **Summons / entities:** Holy Cannon Projectile
+- **Related skills:** [Designer](Designer-(TR-Nightmares)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Holy Cannon Projectile
 - **Referenced by:** [｢ Astaroth, King of Fallen ｣](Astaroth-King-of-Fallen-(TR-Nightmares))
 
 ## Stats (config defaults)

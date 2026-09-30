@@ -50,6 +50,7 @@
 ## Related
 
 - **Effects:** [Inspiration](Inspiration-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [｢ Amaterasu, Lord of Shimmering Flames ｣](Amaterasu-Lord-of-Shimmering-Flames-(TR-Nightmares))
 
 ## Stats (config defaults)

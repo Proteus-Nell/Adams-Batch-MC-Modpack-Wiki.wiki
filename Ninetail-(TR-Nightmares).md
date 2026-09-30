@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `trnightmare:ninetail` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Default |
 | **Aura** | 170,000 - 300,000 |
@@ -26,6 +27,7 @@
 - **Evolves from:** [Ninehead](Ninehead-(TR-Nightmares))
 - **Evolves into:** [Soul Beast](Soul-Beast-(TR-Nightmares))
 - **Default evolution:** [Soul Beast](Soul-Beast-(TR-Nightmares))
+- **During the Harvest Festival:** [Soul Beast](Soul-Beast-(TR-Nightmares))
 
 ### Requirements to evolve into Ninetail
 

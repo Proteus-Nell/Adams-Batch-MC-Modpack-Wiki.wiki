@@ -29,7 +29,8 @@
 
 ## Related
 
-- **Related skills:** [Thunder Lance](Thunder-Lance-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Thunder Lance](Thunder-Lance-(Tensura-Reincarnated))
+- **Summons / entities:** Lightning Bolt
 
 ## Stats (config defaults)
 

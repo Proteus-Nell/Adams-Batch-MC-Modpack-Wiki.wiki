@@ -55,7 +55,7 @@
 
 - **Related skills:** [Stasis](Stasis-(TR-Nightmares))
 - **Effects:** [Fixed State](Fixed-State-(TR-Nightmares)), [White Lock](White-Lock-(TR-Nightmares))
-- **Summons / entities:** Stasis Air Wall
+- **Summons / entities:** Tensura, Stasis Air Wall
 - **Referenced by:** [Witch's Greed](Witch's-Greed-(TR-Nightmares)), [｢ Gabriel, Lord of Patience ｣](Gabriel-Lord-of-Patience-(TR-Nightmares))
 
 ## Stats (config defaults)

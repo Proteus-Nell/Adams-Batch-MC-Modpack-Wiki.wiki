@@ -41,6 +41,7 @@
 ## Related
 
 - **Effects:** [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** Acid Ball
 
 ## Stats (config defaults)
 

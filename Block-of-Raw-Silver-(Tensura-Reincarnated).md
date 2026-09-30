@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Raw Silver](Raw-Silver-(Tensura-Reincarnated)) packed into one block. Used to make [Raw Silver](Raw-Silver-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

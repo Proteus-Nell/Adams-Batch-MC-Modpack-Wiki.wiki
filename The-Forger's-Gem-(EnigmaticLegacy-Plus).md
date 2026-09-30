@@ -26,6 +26,10 @@ and make your anvil more durable.
 
 Also can make the result more durable.
 
+## What it does
+
+Used to make [Ethereal Forging Charm](Ethereal-Forging-Charm-(EnigmaticLegacy-Plus)) and [Flawless Forging Gem](Flawless-Forging-Gem-(EnigmaticLegacy-Plus)). It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

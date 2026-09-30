@@ -70,6 +70,7 @@
 
 - **Related skills:** [Starved](Starved-(Tensura-Reincarnated)), [Predator](Predator-(Tensura-Reincarnated))
 - **Effects:** [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** Gluttony Mist, Tensura
 - **Referenced by:** [Predator](Predator-(Tensura-Reincarnated)), [Starved](Starved-(Tensura-Reincarnated)), [Carnation](Carnation-(TR-Nightmares)), [Food Chain](Food-Chain-(TR-Nightmares)), [Mimicry](Mimicry-(TR-Nightmares)), [Universal Shapeshift](Universal-Shapeshift-(TR-Nightmares)), [Alteration](Alteration-(TR-Nightmares)), [｢ Beelzebuth, Lord of Gluttony ｣](Beelzebuth-Lord-of-Gluttony-(TR-Nightmares)), [｢ Michael, Lord of Justice ｣](Michael-Lord-of-Justice-(TR-Nightmares)), [Beelzebuth, Lord of Gluttony](Beelzebuth-Lord-of-Gluttony-(Elite-Tensura))
 
 ## Stats (config defaults)

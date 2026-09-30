@@ -15,5 +15,9 @@
 
 </div>
 
+## What it does
+
+A skill sealed in crystal. [｢ Pazuzu, Lord of Mischief ｣](Pazuzu-Lord-of-Mischief-(TR-Nightmares)) can crystallize one of its user's skills (the user forgets it). Whoever eats the crystal learns that skill without paying its learning cost. An empty crystal does nothing.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/materials/skill-crystal/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/materials/skill-crystal/)</sub>

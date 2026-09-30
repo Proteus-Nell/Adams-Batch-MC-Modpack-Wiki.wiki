@@ -29,6 +29,7 @@
 ## Related
 
 - **Effects:** [Fatal Poison](Fatal-Poison-(Tensura-Reincarnated))
+- **Summons / entities:** [Black Spider](Black-Spider-(Tensura-Reincarnated))
 - **Referenced by:** [Lethal Poison](Lethal-Poison-(Tensura-Mysticism))
 
 ## Stats (config defaults)

@@ -15,6 +15,12 @@
 
 </div>
 
+## What it does
+
+The core that spellstones are built on. Put it in the [Spellstone Table](Spellstone-Table-(EnigmaticLegacy-Plus)) to craft spellstones. Holding one in your off hand while using a Spellstone Sword lets you pull out the spell resonance stored in the sword.
+
+Used to make [Resonator of Spell](Resonator-of-Spell-(EnigmaticLegacy-Plus)), [Spellstone Table](Spellstone-Table-(EnigmaticLegacy-Plus)) and [Spelltuner](Spelltuner-(EnigmaticLegacy-Plus)). It is found in 10 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

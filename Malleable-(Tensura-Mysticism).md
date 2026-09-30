@@ -45,6 +45,7 @@
 ## Related
 
 - **Related skills:** [Flame Attack Resistance](Flame-Attack-Resistance-(Tensura-Reincarnated))
+- **Summons / entities:** [Clay Golem](Clay-Golem-(Tensura-Mysticism))
 
 ## Stats (config defaults)
 

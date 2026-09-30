@@ -52,6 +52,7 @@
 
 - **Related skills:** [Spiritual Attack Nullification](Spiritual-Attack-Nullification-(Tensura-Reincarnated)), [Sloth](Sloth-(Tensura-Reincarnated))
 - **Effects:** [Shadow Step](Shadow-Step-(Tensura-Reincarnated)), [Drowsiness](Drowsiness-(Tensura-Reincarnated)), [Rest](Rest-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Astaroth, King of Fallen ｣](Astaroth-King-of-Fallen-(TR-Nightmares)), [Sloth Manas](Sloth-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

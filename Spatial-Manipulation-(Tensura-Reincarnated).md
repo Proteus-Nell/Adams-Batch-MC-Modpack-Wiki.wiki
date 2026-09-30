@@ -40,6 +40,7 @@
 ## Related
 
 - **Related skills:** [Spatial Domination](Spatial-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Spatial Domination](Spatial-Domination-(Tensura-Reincarnated)), [Spatial Motion](Spatial-Motion-(Tensura-Reincarnated)), [Elegy](Elegy-(TR-Nightmares)), [｢ Uriel, Lord of Oaths ｣](Uriel-Lord-of-Oaths-(TR-Nightmares))
 
 ## Stats (config defaults)

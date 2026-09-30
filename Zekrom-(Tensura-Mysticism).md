@@ -53,6 +53,7 @@
 
 - **Related skills:** [Kyurem](Kyurem-(Tensura-Mysticism)), [Reshiram](Reshiram-(Tensura-Mysticism))
 - **Items:** [Dragon Essence](Dragon-Essence-(Tensura-Reincarnated)), [Lightning Essence](Lightning-Essence-(Tensura-Mysticism))
+- **Summons / entities:** Tensura, Lightning Bolt, Draconic Breath
 - **Referenced by:** [Kyurem](Kyurem-(Tensura-Mysticism)), [Reshiram](Reshiram-(Tensura-Mysticism))
 
 ## Stats (config defaults)

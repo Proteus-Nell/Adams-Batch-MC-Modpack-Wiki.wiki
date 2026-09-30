@@ -14,5 +14,9 @@
 
 </div>
 
+## What it does
+
+Works like a bucket of milk: drinking it clears your effects. It also cures [Demon Burned](Demon-Burned-(TR-Nightmares)) (from TR: Nightmares).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/miscellaneous/bucket-of-cattledeer-milk/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/items/miscellaneous/bucket-of-cattledeer-milk/)</sub>

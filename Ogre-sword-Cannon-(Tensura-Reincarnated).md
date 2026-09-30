@@ -36,6 +36,7 @@
 ## Related
 
 - **Related skills:** [Ogre-sword Guillotine](Ogre-sword-Guillotine-(Tensura-Reincarnated))
+- **Summons / entities:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated))
 - **Referenced by:** [Ogre-sword Guillotine](Ogre-sword-Guillotine-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -52,6 +52,7 @@
 ## Related
 
 - **Related skills:** [Sentient Being](Sentient-Being-(TR-Nightmares)), [Gluttony](Gluttony-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Gluttony Mist
 
 ## Stats (config defaults)
 

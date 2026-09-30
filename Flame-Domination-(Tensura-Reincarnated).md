@@ -29,6 +29,7 @@
 ## Related
 
 - **Related skills:** [Flame Manipulation](Flame-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Black Flame](Black-Flame-(Tensura-Reincarnated)), [Flame Manipulation](Flame-Manipulation-(Tensura-Reincarnated)), [Oni Pyre](Oni-Pyre-(TR-Nightmares)), [Phainon, The Deliverer](Phainon-The-Deliverer-(TensuraMoreSkills))
 
 ## Stats (config defaults)

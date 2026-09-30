@@ -63,7 +63,9 @@
 
 ## Related
 
+- **Related skills:** [Fire Storm](Fire-Storm-(Tensura-Reincarnated)), [Flare Circle](Flare-Circle-(Tensura-Reincarnated))
 - **Items:** [Divine Axe Rhitta](Divine-Axe-Rhitta-(TR-Nightmares))
+- **Summons / entities:** Solar Grenade, Flame Orb
 - **Referenced by:** [｢ Galatine, Sword of the Sun ｣](Galatine-Sword-of-the-Sun-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A mob with **5,000** magicule.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/kijin/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/kijin/)</sub>

@@ -12,5 +12,9 @@
 
 </div>
 
+## What it does
+
+**-10%** movement speed per level. Nothing in TR: Nightmares applies it in this version, so you'll only see it from commands.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/effects/kinetic/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/effects/kinetic/)</sub>

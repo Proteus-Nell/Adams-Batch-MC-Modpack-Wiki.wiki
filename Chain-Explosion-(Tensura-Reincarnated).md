@@ -37,6 +37,7 @@
 ## Related
 
 - **Related skills:** [Explosion](Explosion-(Tensura-Reincarnated))
+- **Summons / entities:** Magic Explosion, Landmine
 
 ## Stats (config defaults)
 

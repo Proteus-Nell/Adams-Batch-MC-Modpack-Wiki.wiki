@@ -20,5 +20,9 @@
 
 </div>
 
+## What it does
+
+A passive mob with **600** health and **32** attack damage.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/avalon-knight/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/avalon-knight/)</sub>

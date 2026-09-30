@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:progenitor_bloodfiend` |
+| **Stage** | <span class="stage stage-final">Final</span> |
 | **Difficulty** | Extreme |
 | **Alignment** | Default |
 | **Aura** | 300 - 300 |
@@ -55,7 +56,6 @@ Granted automatically when you become this race.
 - ![](assets/icons/tensura/skill/titanification.png) [Titanification](Titanification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/charm.png) [Charm](Charm-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/body_armor.png) [Body Armor](Body-Armor-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/blood_mist.png) [Blood Mist](Blood-Mist-(Tensura-Reincarnated-abilitie))
 - ![](assets/icons/tensura/skill/drain.png) [Drain](Drain-(Tensura-Reincarnated))
 
 ## Learnable skills

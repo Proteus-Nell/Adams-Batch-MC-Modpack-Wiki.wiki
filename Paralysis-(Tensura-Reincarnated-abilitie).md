@@ -29,6 +29,7 @@
 ## Related
 
 - **Effects:** [Paralysis](Paralysis-(Tensura-Reincarnated))
+- **Summons / entities:** [Evil Centipede](Evil-Centipede-(Tensura-Reincarnated-mob))
 
 ## Stats (config defaults)
 

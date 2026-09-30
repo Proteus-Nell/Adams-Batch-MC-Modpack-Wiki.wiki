@@ -51,6 +51,7 @@
 ## Related
 
 - **Related skills:** [Starved](Starved-(Tensura-Reincarnated)), [Gluttony](Gluttony-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Predator Mist
 - **Referenced by:** [Gluttony](Gluttony-(Tensura-Reincarnated)), [Starved](Starved-(Tensura-Reincarnated)), [Mimicry](Mimicry-(TR-Nightmares))
 
 ## Stats (config defaults)

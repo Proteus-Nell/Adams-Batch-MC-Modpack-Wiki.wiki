@@ -14,11 +14,11 @@
 | ![](assets/icons/tensura/item/adamantite_spear.png) | [Adamantite Spear](Adamantite-Spear-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/adamantite_sword.png) | [Adamantite Sword](Adamantite-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/adamantite_tachi.png) | [Adamantite Tachi](Adamantite-Tachi-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/ant_crossbow.png) | [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/armorsaurus_gauntlet.png) | [Armorsaurus Gauntlet](Armorsaurus-Gauntlet-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/ant_crossbow.png) | [Ant Crossbow](Ant-Crossbow-(Tensura-Reincarnated)) | A crossbow made from giant ant parts. |
+| ![](assets/icons/tensura/item/armorsaurus_gauntlet.png) | [Armorsaurus Gauntlet](Armorsaurus-Gauntlet-(Tensura-Reincarnated)) | A multitool gauntlet: it mines the blocks in Tensura's multitool tag, digs monster-diggable blocks very fast and cuts... |
 | ![](assets/icons/tensura/item/beast_horn_spear.png) | [Beast Horn Spear](Beast-Horn-Spear-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/blade_tiger_scythe.png) | [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/centipede_dagger.png) | [Centipede Dagger](Centipede-Dagger-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/blade_tiger_scythe.png) | [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)) | A two-handed scythe made from a Blade Tiger's tail, with long reach and a high critical chance (see the stats box). |
+| ![](assets/icons/tensura/item/centipede_dagger.png) | [Centipede Dagger](Centipede-Dagger-(Tensura-Reincarnated)) | A short dagger with a high critical chance. |
 | ![](assets/icons/tensura/item/dead_end_rainbow.png) | [Dead End Rainbow](Dead-End-Rainbow-(Tensura-Reincarnated-item)) |  |
 | ![](assets/icons/tensura/item/diamond_great_sword.png) | [Diamond Great Sword](Diamond-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/diamond_katana.png) | [Diamond Katana](Diamond-Katana-(Tensura-Reincarnated)) |  |
@@ -39,7 +39,7 @@
 | ![](assets/icons/tensura/item/golden_short_sword.png) | [Golden Short Sword](Golden-Short-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/golden_spear.png) | [Golden Spear](Golden-Spear-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/golden_tachi.png) | [Golden Tachi](Golden-Tachi-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/high_magic_staff.png) | [High Magic Staff](High-Magic-Staff-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/high_magic_staff.png) | [High Magic Staff](High-Magic-Staff-(Tensura-Reincarnated)) | A grimoire, a spellbook you cast magic from. |
 | ![](assets/icons/tensura/item/high_magisteel_great_sword.png) | [High Magisteel Great Sword](High-Magisteel-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/high_magisteel_katana.png) | [High Magisteel Katana](High-Magisteel-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/high_magisteel_kodachi.png) | [High Magisteel Kodachi](High-Magisteel-Kodachi-(Tensura-Reincarnated)) |  |
@@ -60,7 +60,7 @@
 | ![](assets/icons/tensura/item/hihiirokane_spear.png) | [Hihi'Irokane Spear](Hihi'Irokane-Spear-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/hihiirokane_sword.png) | [Hihi'Irokane Sword](Hihi'Irokane-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/hihiirokane_tachi.png) | [Hihi'Irokane Tachi](Hihi'Irokane-Tachi-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/ice_blade.png) | [Ice Blade](Ice-Blade-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/ice_blade.png) | [Ice Blade](Ice-Blade-(Tensura-Reincarnated)) | A two-handed ice sword. |
 | ![](assets/icons/tensura/item/iron_great_sword.png) | [Iron Great Sword](Iron-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/iron_katana.png) | [Iron Katana](Iron-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/iron_kodachi.png) | [Iron Kodachi](Iron-Kodachi-(Tensura-Reincarnated)) |  |
@@ -71,10 +71,10 @@
 | ![](assets/icons/tensura/item/iron_spear.png) | [Iron Spear](Iron-Spear-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/iron_tachi.png) | [Iron Tachi](Iron-Tachi-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/kanabo.png) | [Kanabo](Kanabo-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/kunai.png) | [Kunai](Kunai-(Tensura-Reincarnated-item)) |  |
-| ![](assets/icons/tensura/item/long_bow.png) | [Long Bow](Long-Bow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/long_spider_bow.png) | [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/low_magic_staff.png) | [Low Magic Staff](Low-Magic-Staff-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/kunai.png) | [Kunai](Kunai-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/long_bow.png) | [Long Bow](Long-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
+| ![](assets/icons/tensura/item/long_spider_bow.png) | [Long Spider Bow](Long-Spider-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
+| ![](assets/icons/tensura/item/low_magic_staff.png) | [Low Magic Staff](Low-Magic-Staff-(Tensura-Reincarnated)) | A grimoire, a spellbook you cast magic from. |
 | ![](assets/icons/tensura/item/low_magisteel_great_sword.png) | [Low Magisteel Great Sword](Low-Magisteel-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/low_magisteel_katana.png) | [Low Magisteel Katana](Low-Magisteel-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/low_magisteel_kodachi.png) | [Low Magisteel Kodachi](Low-Magisteel-Kodachi-(Tensura-Reincarnated)) |  |
@@ -85,8 +85,8 @@
 | ![](assets/icons/tensura/item/low_magisteel_spear.png) | [Low Magisteel Spear](Low-Magisteel-Spear-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/low_magisteel_sword.png) | [Low Magisteel Sword](Low-Magisteel-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/low_magisteel_tachi.png) | [Low Magisteel Tachi](Low-Magisteel-Tachi-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/meat_crusher.png) | [Meat Crusher](Meat-Crusher-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/medium_magic_staff.png) | [Medium Magic Staff](Medium-Magic-Staff-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/meat_crusher.png) | [Meat Crusher](Meat-Crusher-(Tensura-Reincarnated)) | A heavy two-handed club (the Orc Lord's weapon). |
+| ![](assets/icons/tensura/item/medium_magic_staff.png) | [Medium Magic Staff](Medium-Magic-Staff-(Tensura-Reincarnated)) | A grimoire, a spellbook you cast magic from. |
 | ![](assets/icons/tensura/item/mithril_great_sword.png) | [Mithril Great Sword](Mithril-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/mithril_katana.png) | [Mithril Katana](Mithril-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/mithril_kodachi.png) | [Mithril Kodachi](Mithril-Kodachi-(Tensura-Reincarnated)) |  |
@@ -129,9 +129,9 @@
 | ![](assets/icons/tensura/item/pure_magisteel_sword.png) | [Pure Magisteel Sword](Pure-Magisteel-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/pure_magisteel_tachi.png) | [Pure Magisteel Tachi](Pure-Magisteel-Tachi-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/ruhk.png) | [Ruhk](Ruhk-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/severer_blade.png) | [Severer Blade](Severer-Blade-(Tensura-Reincarnated-item)) |  |
-| ![](assets/icons/tensura/item/short_bow.png) | [Short Bow](Short-Bow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/short_spider_bow.png) | [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/severer_blade.png) | [Severer Blade](Severer-Blade-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/short_bow.png) | [Short Bow](Short-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
+| ![](assets/icons/tensura/item/short_spider_bow.png) | [Short Spider Bow](Short-Spider-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
 | ![](assets/icons/tensura/item/silver_great_sword.png) | [Silver Great Sword](Silver-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/silver_katana.png) | [Silver Katana](Silver-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/silver_kodachi.png) | [Silver Kodachi](Silver-Kodachi-(Tensura-Reincarnated)) |  |
@@ -143,9 +143,9 @@
 | ![](assets/icons/tensura/item/silver_sword.png) | [Silver Sword](Silver-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/silver_tachi.png) | [Silver Tachi](Silver-Tachi-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/spatial_blade.png) | [Spatial Blade](Spatial-Blade-(Tensura-Reincarnated)) | Blade Mode: Right-click to shoot out blades. |
-| ![](assets/icons/tensura/item/spider_bow.png) | [Spider Bow](Spider-Bow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/spider_dagger.png) | [Spider Dagger](Spider-Dagger-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/slime_staff.png) | [Staff of Slime](Staff-of-Slime-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/spider_bow.png) | [Spider Bow](Spider-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
+| ![](assets/icons/tensura/item/spider_dagger.png) | [Spider Dagger](Spider-Dagger-(Tensura-Reincarnated)) | A short dagger with a high critical chance. |
+| ![](assets/icons/tensura/item/slime_staff.png) | [Staff of Slime](Staff-of-Slime-(Tensura-Reincarnated)) | A staff for commanding your slimes. |
 | ![](assets/icons/tensura/item/stone_great_sword.png) | [Stone Great Sword](Stone-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/stone_katana.png) | [Stone Katana](Stone-Katana-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/stone_kodachi.png) | [Stone Kodachi](Stone-Kodachi-(Tensura-Reincarnated)) |  |
@@ -158,10 +158,10 @@
 | ![](assets/icons/tensura/item/tempest_scale_knife.png) | [Tempest Scale Knife](Tempest-Scale-Knife-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/tempest_scale_sword.png) | [Tempest Scale Sword](Tempest-Scale-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/unicorn_horn_spear.png) | [Unicorn Horn Spear](Unicorn-Horn-Spear-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/vortex_spear.png) | [Vortex Spear](Vortex-Spear-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/vortex_spear.png) | [Vortex Spear](Vortex-Spear-(Tensura-Reincarnated)) | A two-handed spear with the power of Riptide, usable anywhere. |
 | ![](assets/icons/tensura/item/walther_p99.png) | [Walther P99](Walther-P99-(Tensura-Reincarnated)) | Mode: Magic Bullet. |
-| ![](assets/icons/tensura/item/war_bow.png) | [War Bow](War-Bow-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/war_spider_bow.png) | [War Spider Bow](War-Spider-Bow-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/war_bow.png) | [War Bow](War-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
+| ![](assets/icons/tensura/item/war_spider_bow.png) | [War Spider Bow](War-Spider-Bow-(Tensura-Reincarnated)) | A Tensura bow. |
 | ![](assets/icons/tensura/item/web_gun.png) | [Web Gun](Web-Gun-(Tensura-Reincarnated)) | Projectile: |
 | ![](assets/icons/tensura/item/wooden_great_sword.png) | [Wooden Great Sword](Wooden-Great-Sword-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/wooden_katana.png) | [Wooden Katana](Wooden-Katana-(Tensura-Reincarnated)) |  |

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Daemon Core](Daemon-Core-(Tensura-Reincarnated)), [Empty Element Core](Empty-Element-Core-(Tensura-Reincarnated)), [Low Quality Magic Crystal](Low-Quality-Magic-Crystal-(Tensura-Reincarnated)), [Medium Quality Magic Crystal](Medium-Quality-Magic-Crystal-(Tensura-Reincarnated)), [Warp Core](Warp-Core-(Tensura-Reincarnated)), [Kanabo](Kanabo-(Tensura-Reincarnated)) and 22 more.
+
 ## Obtaining
 
 ### Loot

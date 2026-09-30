@@ -58,6 +58,7 @@
 
 - **Related skills:** [Spatial Domination](Spatial-Domination-(Tensura-Reincarnated)), [Spatial Manipulation](Spatial-Manipulation-(Tensura-Reincarnated)), [｢ Uriel, Lord of Vows ｣](Uriel-Lord-of-Vows-(TR-Nightmares))
 - **Effects:** [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

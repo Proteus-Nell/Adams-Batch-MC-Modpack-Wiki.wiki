@@ -49,6 +49,10 @@
 - Can be learned by: [Lich King](Lich-King-(Ascension))
 - Innate to mobs: [Kyoya Tachibana](Kyoya-Tachibana-(Tensura-Reincarnated))
 
+## Related
+
+- **Summons / entities:** Tensura
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/skill/extra_config.toml`](Tensura-Reincarnated-config-extra_config).

@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Centipede Dagger](Centipede-Dagger-(Tensura-Reincarnated)) and [Spider Dagger](Spider-Dagger-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:schematics`

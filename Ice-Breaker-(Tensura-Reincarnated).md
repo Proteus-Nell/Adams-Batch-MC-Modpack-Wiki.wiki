@@ -42,6 +42,7 @@
 ## Related
 
 - **Related skills:** [Icicle Lance](Icicle-Lance-(Tensura-Reincarnated))
+- **Summons / entities:** Ice Lance
 
 ## Stats (config defaults)
 

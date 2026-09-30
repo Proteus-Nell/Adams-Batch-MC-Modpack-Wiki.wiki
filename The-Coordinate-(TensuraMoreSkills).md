@@ -16,5 +16,9 @@
 
 </div>
 
+## What it does
+
+An entity with **1,024** health.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/the-coordinate/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/mobs/the-coordinate/)</sub>

@@ -60,6 +60,7 @@
 
 - **Related skills:** [Saint](Saint-(TR-Nightmares))
 - **Effects:** [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Anti-Magic](Anti-Magic-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Disintegration
 - **Referenced by:** [｢ Surya, King of Brillance ｣](Surya-King-of-Brillance-(TR-Nightmares)), [Nun Manas](Nun-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

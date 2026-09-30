@@ -41,12 +41,12 @@
 
 - Can be learned by: [Cosmic Deity](Cosmic-Deity-(Ascension)), [Primordial Djinn](Primordial-Djinn-(Ascension)), [Ascended Djinn](Ascended-Djinn-(Ascension)), [Sovereign Djinn](Sovereign-Djinn-(Ascension)), [Infinite Djinn](Infinite-Djinn-(Ascension)), [Omniversal Djinn](Omniversal-Djinn-(Ascension)), [Divine King](Divine-King-(Ascension)), [Sun Wukong](Sun-Wukong-(Ascension))
 - Listed in the `allowedSkills` config option (config/nightmare/ability/skill/nightmare_unique.toml): List of skills Handler is allowed to upgrade. (is every skill it can by default)
-- Acquisition checks: [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- Acquisition checks: [Haki](Haki-(Tensura-Reincarnated))
 
 ## Related
 
-- **Related skills:** [Haki](Haki-(Tensura-Reincarnated-abilitie)), [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
-- **Referenced by:** [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
+- **Related skills:** [Haki](Haki-(Tensura-Reincarnated)), [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
+- **Referenced by:** [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated)), [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)
 

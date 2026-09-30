@@ -32,7 +32,7 @@
 
 ## Related
 
-- **Related skills:** [Ogre Flame](Ogre-Flame-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated))
+- **Related skills:** [Ogre Flame](Ogre-Flame-(Tensura-Reincarnated)), [Flame Domination](Flame-Domination-(Tensura-Reincarnated)), [Flare Circle](Flare-Circle-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

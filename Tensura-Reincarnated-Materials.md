@@ -42,7 +42,7 @@
 | ![](assets/icons/tensura/item/silver_nugget.png) | [Silver Nugget](Silver-Nugget-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/slime_core.png) | [Slime Core](Slime-Core-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/spider_fang.png) | [Spider Fang](Spider-Fang-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/unicorn_horn.png) | [Unicorn Horn](Unicorn-Horn-(Tensura-Reincarnated-item)) |  |
+| ![](assets/icons/tensura/item/unicorn_horn.png) | [Unicorn Horn](Unicorn-Horn-(Tensura-Reincarnated)) | A unicorn's horn, dropped by Unicorns. |
 | ![](assets/icons/tensura/item/warp_core.png) | [Warp Core](Warp-Core-(Tensura-Reincarnated)) |  |
 
 ---

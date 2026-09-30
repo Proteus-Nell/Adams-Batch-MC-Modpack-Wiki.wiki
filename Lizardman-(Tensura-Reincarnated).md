@@ -1,18 +1,28 @@
 # Lizardman
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:lizardman` |
+| **Type** | Monster |
+| **Health** | 24 |
+| **Attack damage** | 2 |
+| **Speed** | 0.22 |
+| **Knockback resistance** | 0.2 |
 | **Magicule (EP)** | 2,000 - 3,000 |
 | **Aura** | 3,000 - 5,000 |
 | **Spiritual health** | 68 |
+| **Hitbox** | 0.6 x 1.95 blocks |
 | **Spawn egg** |  [Lizardman Spawn Egg](Lizardman-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **24** health, **2** attack damage and **2,000-3,000** magicule. It has 1 skill you can take from it with Predator-type skills. Drops [Cod](https://minecraft.wiki/w/Cod), [Salmon](https://minecraft.wiki/w/Salmon), [Bone Meal](https://minecraft.wiki/w/Bone_Meal) and [Dragon Essence](Dragon-Essence-(Tensura-Reincarnated)).
 
 ## Abilities
 

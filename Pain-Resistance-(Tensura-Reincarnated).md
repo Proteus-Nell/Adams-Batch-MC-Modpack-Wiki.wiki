@@ -39,6 +39,7 @@
 ## Related
 
 - **Related skills:** [Pain Nullification](Pain-Nullification-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Projection Sorcery](Projection-Sorcery-(TR-Nightmares))
 
 ## Stats (config defaults)

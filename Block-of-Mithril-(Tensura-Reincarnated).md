@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Mithril Ingot](Mithril-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Mithril Ingot](Mithril-Ingot-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -2,78 +2,99 @@
 
 <small>[Tensura: Reincarnated](Tensura-Reincarnated)</small>
 
-Tensura: Reincarnated adds **68** races. Starting races can be chosen or rolled when you reincarnate; the rest are reached by evolving.
+Tensura: Reincarnated adds **68** races: **13** starting, **42** in-between and **13** final.
 
-| Race | Difficulty | Alignment | Evolves into |
-|---|---|---|---|
-| [Ancient Giant](Ancient-Giant-(Tensura-Reincarnated)) | Easy | Majin | [Divine Giant](Divine-Giant-(Tensura-Reincarnated)) |
-| [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)) | Easy | Majin | [Daemon Lord](Daemon-Lord-(Tensura-Reincarnated)) |
-| [Beast Lord](Beast-Lord-(Tensura-Reincarnated)) | Easy | Default | [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) |
-| [Beastfolk](Beastfolk-(Tensura-Reincarnated)) | Easy | Default | [Beast Lord](Beast-Lord-(Tensura-Reincarnated)) |
-| [Daemon Lord](Daemon-Lord-(Tensura-Reincarnated)) | Easy | Majin | [Devil Lord](Devil-Lord-(Tensura-Reincarnated)) |
-| [Death Oni](Death-Oni-(Tensura-Reincarnated)) | Easy | Majin | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)), [Divine Fighter](Divine-Fighter-(Tensura-Reincarnated)) |
-| [Demon Slime](Demon-Slime-(Tensura-Reincarnated)) | Easy | Majin | [God Slime](God-Slime-(Tensura-Reincarnated)) |
-| [Devil Lord](Devil-Lord-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Divine Beast](Divine-Beast-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Bird](Divine-Bird-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Divine Boar](Divine-Boar-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Dragon](Divine-Dragon-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Dwarf](Divine-Dwarf-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Elf](Divine-Elf-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Fighter](Divine-Fighter-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Divine Fish](Divine-Fish-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Giant](Divine-Giant-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Divine Human](Divine-Human-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) | Easy | Holy |  |
-| [Divine Skeleton](Divine-Skeleton-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Divine Vampire](Divine-Vampire-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Dragonewt](Dragonewt-(Tensura-Reincarnated)) | Easy | Default | [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)) |
-| [Dwarf](Dwarf-(Tensura-Reincarnated-race)) | Hard | Default | [Enlightened Dwarf](Enlightened-Dwarf-(Tensura-Reincarnated)) |
-| [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) | Easy | Holy | [Divine Dwarf](Divine-Dwarf-(Tensura-Reincarnated)) |
-| [Elf](Elf-(Tensura-Reincarnated)) | Hard | Default | [Enlightened Elf](Enlightened-Elf-(Tensura-Reincarnated)) |
-| [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) | Easy | Holy | [Divine Elf](Divine-Elf-(Tensura-Reincarnated)) |
-| [Enlightened Dwarf](Enlightened-Dwarf-(Tensura-Reincarnated)) | Easy | Default | [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) |
-| [Enlightened Elf](Enlightened-Elf-(Tensura-Reincarnated)) | Easy | Default | [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) |
-| [Enlightened Hobgoblin](Enlightened-Hobgoblin-(Tensura-Reincarnated)) | Easy | Default | [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) |
-| [Enlightened Human](Enlightened-Human-(Tensura-Reincarnated)) | Easy | Default | [Human Saint](Human-Saint-(Tensura-Reincarnated)) |
-| [Enlightened Merfolk](Enlightened-Merfolk-(Tensura-Reincarnated)) | Easy | Default | [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) |
-| [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)) | Easy | Default | [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)), [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) |
-| [Ghoul](Ghoul-(Tensura-Reincarnated)) | Hard | Majin | [Vampire](Vampire-(Tensura-Reincarnated)) |
-| [Giant](Giant-(Tensura-Reincarnated)) | Easy | Majin | [Ancient Giant](Ancient-Giant-(Tensura-Reincarnated)) |
-| [Goblin](Goblin-(Tensura-Reincarnated-race)) | Hard | Default | [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)) |
-| [God Slime](God-Slime-(Tensura-Reincarnated)) | Easy | Majin |  |
-| [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)) | Easy | Majin | [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)) |
-| [Harpy](Harpy-(Tensura-Reincarnated)) | Easy | Majin | [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)) |
-| [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)) | Easy | Majin | [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) |
-| [High Orc](High-Orc-(Tensura-Reincarnated)) | Easy | Default | [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)), [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) |
-| [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)) | Easy | Default | [Enlightened Hobgoblin](Enlightened-Hobgoblin-(Tensura-Reincarnated)), [Ogre](Ogre-(Tensura-Reincarnated)) |
-| [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) | Easy | Holy | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) |
-| [Human](Human-(Tensura-Reincarnated)) | Hard | Default | [Enlightened Human](Enlightened-Human-(Tensura-Reincarnated)), [Vampire](Vampire-(Tensura-Reincarnated)) |
-| [Human Saint](Human-Saint-(Tensura-Reincarnated)) | Easy | Holy | [Divine Human](Divine-Human-(Tensura-Reincarnated)) |
-| [Kijin](Kijin-(Tensura-Reincarnated)) | Easy | Default | [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)), [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) |
-| [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated-race)) | Intermediate | Majin | [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)) |
-| [Lizardman](Lizardman-(Tensura-Reincarnated-race)) | Hard | Default | [Dragonewt](Dragonewt-(Tensura-Reincarnated)) |
-| [Merfolk](Merfolk-(Tensura-Reincarnated)) | Hard | Default | [Enlightened Merfolk](Enlightened-Merfolk-(Tensura-Reincarnated)) |
-| [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) | Easy | Holy | [Divine Fish](Divine-Fish-(Tensura-Reincarnated)) |
-| [Metal Slime](Metal-Slime-(Tensura-Reincarnated-race)) | Easy | Majin | [Demon Slime](Demon-Slime-(Tensura-Reincarnated)) |
-| [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)) | Easy | Default | [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
-| [Ogre](Ogre-(Tensura-Reincarnated)) | Easy | Default | [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)), [Kijin](Kijin-(Tensura-Reincarnated)) |
-| [Orc](Orc-(Tensura-Reincarnated-race)) | Intermediate | Default | [High Orc](High-Orc-(Tensura-Reincarnated)) |
-| [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated-race)) | Easy | Majin | [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) |
-| [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) | Easy | Majin | [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated-race)) |
-| [Slime](Slime-(Tensura-Reincarnated-race)) | Extreme | Majin | [Demon Slime](Demon-Slime-(Tensura-Reincarnated)), [Metal Slime](Metal-Slime-(Tensura-Reincarnated-race)) |
-| [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) | Easy | Holy | [Divine Beast](Divine-Beast-(Tensura-Reincarnated)) |
-| [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) | Easy | Majin | [Divine Bird](Divine-Bird-(Tensura-Reincarnated)) |
-| [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) | Easy | Holy | [Divine Boar](Divine-Boar-(Tensura-Reincarnated)) |
-| [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) | Easy | Holy | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) |
-| [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)) | Easy | Majin | [Divine Skeleton](Divine-Skeleton-(Tensura-Reincarnated)) |
-| [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)) | Easy | Holy | [Divine Dragon](Divine-Dragon-(Tensura-Reincarnated)) |
-| [Vampire](Vampire-(Tensura-Reincarnated)) | Easy | Majin | [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)) |
-| [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) | Easy | Majin | [Divine Vampire](Divine-Vampire-(Tensura-Reincarnated)) |
-| [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)) | Easy | Majin | [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) |
-| [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) | Easy | Majin | [Death Oni](Death-Oni-(Tensura-Reincarnated)) |
-| [Wight](Wight-(Tensura-Reincarnated)) | Hard | Majin | [Human](Human-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated)) |
-| [Wight King](Wight-King-(Tensura-Reincarnated)) | Easy | Majin | [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)) |
+- **Starting:** the first race of its evolution line. Nothing evolves into it, so you get it by reincarnating into it or through a special item, skill or event.
+- **In-between:** reached by evolving, and can evolve further.
+- **Final:** the last step of its line. It does not evolve any further.
+
+Races that link to other mods' races (for example an addon race that evolves from a Tensura race) are placed using the whole pack's evolution trees.
+
+Jump to: [Starting races (13)](#starting-races) &middot; [In-between races (42)](#in-between-races) &middot; [Final evolutions (13)](#final-evolutions)
+
+## Starting races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Beastfolk](Beastfolk-(Tensura-Reincarnated)) | Starting | Easy | Default |  | [Beast Lord](Beast-Lord-(Tensura-Reincarnated)), [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) |
+| [Dwarf](Dwarf-(Tensura-Reincarnated-race)) | Starting | Hard | Default |  | [Enlightened Dwarf](Enlightened-Dwarf-(Tensura-Reincarnated)), [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) |
+| [Elf](Elf-(Tensura-Reincarnated)) | Starting | Hard | Default |  | [Enlightened Elf](Enlightened-Elf-(Tensura-Reincarnated)), [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) |
+| [Ghoul](Ghoul-(Tensura-Reincarnated)) | Starting | Hard | Majin |  | [Vampire](Vampire-(Tensura-Reincarnated)), [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) |
+| [Giant](Giant-(Tensura-Reincarnated)) | Starting | Easy | Majin |  | [Ancient Giant](Ancient-Giant-(Tensura-Reincarnated)) |
+| [Goblin](Goblin-(Tensura-Reincarnated-race)) | Starting | Hard | Default |  | [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)), [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) |
+| [Harpy](Harpy-(Tensura-Reincarnated)) | Starting | Easy | Majin |  | [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)), [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) |
+| [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated-race)) | Starting | Intermediate | Majin |  | [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)), [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)) |
+| [Lizardman](Lizardman-(Tensura-Reincarnated-race)) | Starting | Hard | Default |  | [Dragonewt](Dragonewt-(Tensura-Reincarnated)), [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)) |
+| [Merfolk](Merfolk-(Tensura-Reincarnated)) | Starting | Hard | Default |  | [Enlightened Merfolk](Enlightened-Merfolk-(Tensura-Reincarnated)), [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) |
+| [Orc](Orc-(Tensura-Reincarnated-race)) | Starting | Intermediate | Default |  | [High Orc](High-Orc-(Tensura-Reincarnated)), [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) |
+| [Slime](Slime-(Tensura-Reincarnated-race)) | Starting | Extreme | Majin |  | [Demon Slime](Demon-Slime-(Tensura-Reincarnated)), [Metal Slime](Metal-Slime-(Tensura-Reincarnated-race)) |
+| [Wight](Wight-(Tensura-Reincarnated)) | Starting | Hard | Majin |  | [Human](Human-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated)), [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)), [Cursed Mariner](Cursed-Mariner-(Ascension)), [Zombie](Zombie-(Ascension)) |
+
+## In-between races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Ancient Giant](Ancient-Giant-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Giant](Giant-(Tensura-Reincarnated)) | [Divine Giant](Divine-Giant-(Tensura-Reincarnated)) |
+| [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)) | In-between | Easy | Majin | [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated-race)), [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)) | [Daemon Lord](Daemon-Lord-(Tensura-Reincarnated)) |
+| [Beast Lord](Beast-Lord-(Tensura-Reincarnated)) | In-between | Easy | Default | [Beastfolk](Beastfolk-(Tensura-Reincarnated)) | [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) |
+| [Daemon Lord](Daemon-Lord-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)) | [Devil Lord](Devil-Lord-(Tensura-Reincarnated)) |
+| [Death Oni](Death-Oni-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)), [Divine Fighter](Divine-Fighter-(Tensura-Reincarnated)) |
+| [Demon Slime](Demon-Slime-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Slime](Slime-(Tensura-Reincarnated-race)), [Metal Slime](Metal-Slime-(Tensura-Reincarnated-race)) | [God Slime](God-Slime-(Tensura-Reincarnated)) |
+| [Divine Skeleton](Divine-Skeleton-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)) | [Wight King](Wight-King-(Tensura-Reincarnated)) |
+| [Divine Vampire](Divine-Vampire-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) | [Vampire](Vampire-(Tensura-Reincarnated)) |
+| [Dragonewt](Dragonewt-(Tensura-Reincarnated)) | In-between | Easy | Default | [Lizardman](Lizardman-(Tensura-Reincarnated-race)) | [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)), [Corrupted Dragonkin](Corrupted-Dragonkin-(Ascension)), [Ender Dragonewt](Ender-Dragonewt-(Ascension)) |
+| [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Dwarf](Dwarf-(Tensura-Reincarnated-race)), [Enlightened Dwarf](Enlightened-Dwarf-(Tensura-Reincarnated)) | [Divine Dwarf](Divine-Dwarf-(Tensura-Reincarnated)) |
+| [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Elf](Elf-(Tensura-Reincarnated)), [Enlightened Elf](Enlightened-Elf-(Tensura-Reincarnated)) | [Divine Elf](Divine-Elf-(Tensura-Reincarnated)) |
+| [Enlightened Dwarf](Enlightened-Dwarf-(Tensura-Reincarnated)) | In-between | Easy | Default | [Dwarf](Dwarf-(Tensura-Reincarnated-race)) | [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) |
+| [Enlightened Elf](Enlightened-Elf-(Tensura-Reincarnated)) | In-between | Easy | Default | [Elf](Elf-(Tensura-Reincarnated)) | [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) |
+| [Enlightened Hobgoblin](Enlightened-Hobgoblin-(Tensura-Reincarnated)) | In-between | Easy | Default | [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)) | [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) |
+| [Enlightened Human](Enlightened-Human-(Tensura-Reincarnated)) | In-between | Easy | Default | [Human](Human-(Tensura-Reincarnated)) | [Human Saint](Human-Saint-(Tensura-Reincarnated)) |
+| [Enlightened Merfolk](Enlightened-Merfolk-(Tensura-Reincarnated)) | In-between | Easy | Default | [Merfolk](Merfolk-(Tensura-Reincarnated)) | [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) |
+| [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)) | In-between | Easy | Default | [Ogre](Ogre-(Tensura-Reincarnated)) | [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)), [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)), [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
+| [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)) | In-between | Easy | Majin | [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated-race)) | [Arch Daemon](Arch-Daemon-(Tensura-Reincarnated-race)), [Greater Doll](Greater-Doll-(Tensura-Mysticism)) |
+| [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Harpy](Harpy-(Tensura-Reincarnated)), [Angel](Angel-(Ascension)), [Archangel](Archangel-(Ascension)) | [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) |
+| [High Orc](High-Orc-(Tensura-Reincarnated)) | In-between | Easy | Default | [Orc](Orc-(Tensura-Reincarnated-race)) | [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)), [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) |
+| [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)) | In-between | Easy | Default | [Goblin](Goblin-(Tensura-Reincarnated-race)) | [Enlightened Hobgoblin](Enlightened-Hobgoblin-(Tensura-Reincarnated)), [Ogre](Ogre-(Tensura-Reincarnated)), [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) |
+| [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Goblin](Goblin-(Tensura-Reincarnated-race)), [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)), [Enlightened Hobgoblin](Enlightened-Hobgoblin-(Tensura-Reincarnated)) | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) |
+| [Human](Human-(Tensura-Reincarnated)) | In-between | Hard | Default | [Wight](Wight-(Tensura-Reincarnated)) | [Enlightened Human](Enlightened-Human-(Tensura-Reincarnated)), [Vampire](Vampire-(Tensura-Reincarnated)), [Human Saint](Human-Saint-(Tensura-Reincarnated)) |
+| [Human Saint](Human-Saint-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Human](Human-(Tensura-Reincarnated)), [Enlightened Human](Enlightened-Human-(Tensura-Reincarnated)) | [Divine Human](Divine-Human-(Tensura-Reincarnated)) |
+| [Kijin](Kijin-(Tensura-Reincarnated)) | In-between | Easy | Default | [Ogre](Ogre-(Tensura-Reincarnated)) | [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)), [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)), [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
+| [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Merfolk](Merfolk-(Tensura-Reincarnated)), [Enlightened Merfolk](Enlightened-Merfolk-(Tensura-Reincarnated)) | [Divine Fish](Divine-Fish-(Tensura-Reincarnated)) |
+| [Metal Slime](Metal-Slime-(Tensura-Reincarnated-race)) | In-between | Easy | Majin | [Slime](Slime-(Tensura-Reincarnated-race)) | [Demon Slime](Demon-Slime-(Tensura-Reincarnated)) |
+| [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)) | In-between | Easy | Default | [Kijin](Kijin-(Tensura-Reincarnated)), [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)) | [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
+| [Ogre](Ogre-(Tensura-Reincarnated)) | In-between | Easy | Default | [Hobgoblin](Hobgoblin-(Tensura-Reincarnated)) | [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)), [Kijin](Kijin-(Tensura-Reincarnated)), [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
+| [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated-race)) | In-between | Easy | Majin | [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) | [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) |
+| [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) | In-between | Easy | Majin | [High Orc](High-Orc-(Tensura-Reincarnated)) | [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated-race)), [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) |
+| [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Beastfolk](Beastfolk-(Tensura-Reincarnated)), [Beast Lord](Beast-Lord-(Tensura-Reincarnated)) | [Divine Beast](Divine-Beast-(Tensura-Reincarnated)) |
+| [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Harpy](Harpy-(Tensura-Reincarnated)), [Harpy Queen](Harpy-Queen-(Tensura-Reincarnated)), [Angel](Angel-(Ascension)), [Archangel](Archangel-(Ascension)) | [Divine Bird](Divine-Bird-(Tensura-Reincarnated)) |
+| [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Orc](Orc-(Tensura-Reincarnated-race)), [High Orc](High-Orc-(Tensura-Reincarnated)), [Orc Disaster](Orc-Disaster-(Tensura-Reincarnated-race)), [Orc Lord](Orc-Lord-(Tensura-Reincarnated-race)) | [Divine Boar](Divine-Boar-(Tensura-Reincarnated)) |
+| [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Ogre](Ogre-(Tensura-Reincarnated)), [Kijin](Kijin-(Tensura-Reincarnated)), [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)), [Mystic Oni](Mystic-Oni-(Tensura-Reincarnated)), [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) | [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) |
+| [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Wight](Wight-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated)) | [Divine Skeleton](Divine-Skeleton-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated)) |
+| [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)) | In-between | Easy | Holy | [Lizardman](Lizardman-(Tensura-Reincarnated-race)), [Dragonewt](Dragonewt-(Tensura-Reincarnated)) | [Divine Dragon](Divine-Dragon-(Tensura-Reincarnated)) |
+| [Vampire](Vampire-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Human](Human-(Tensura-Reincarnated)), [Ghoul](Ghoul-(Tensura-Reincarnated)), [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)), [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)), [Divine Vampire](Divine-Vampire-(Tensura-Reincarnated)) | [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)), [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) |
+| [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Ghoul](Ghoul-(Tensura-Reincarnated)), [Vampire](Vampire-(Tensura-Reincarnated)), [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)) | [Divine Vampire](Divine-Vampire-(Tensura-Reincarnated)), [Vampire](Vampire-(Tensura-Reincarnated)) |
+| [Vampire Overcomer](Vampire-Overcomer-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Vampire](Vampire-(Tensura-Reincarnated)) | [Vampire Lord](Vampire-Lord-(Tensura-Reincarnated)), [Vampire](Vampire-(Tensura-Reincarnated)) |
+| [Wicked Oni](Wicked-Oni-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Kijin](Kijin-(Tensura-Reincarnated)), [Enlightened Ogre](Enlightened-Ogre-(Tensura-Reincarnated)) | [Death Oni](Death-Oni-(Tensura-Reincarnated)), [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)) |
+| [Wight King](Wight-King-(Tensura-Reincarnated)) | In-between | Easy | Majin | [Wight](Wight-(Tensura-Reincarnated)), [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)), [Divine Skeleton](Divine-Skeleton-(Tensura-Reincarnated)) | [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated)) |
+
+## Final evolutions
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Devil Lord](Devil-Lord-(Tensura-Reincarnated)) | Final | Easy | Majin | [Daemon Lord](Daemon-Lord-(Tensura-Reincarnated)) |  |
+| [Divine Beast](Divine-Beast-(Tensura-Reincarnated)) | Final | Easy | Holy | [Spirit Beast](Spirit-Beast-(Tensura-Reincarnated)) |  |
+| [Divine Bird](Divine-Bird-(Tensura-Reincarnated)) | Final | Easy | Majin | [Spirit Bird](Spirit-Bird-(Tensura-Reincarnated)) |  |
+| [Divine Boar](Divine-Boar-(Tensura-Reincarnated)) | Final | Easy | Holy | [Spirit Boar](Spirit-Boar-(Tensura-Reincarnated)) |  |
+| [Divine Dragon](Divine-Dragon-(Tensura-Reincarnated)) | Final | Easy | Holy | [True Dragonewt](True-Dragonewt-(Tensura-Reincarnated)) |  |
+| [Divine Dwarf](Divine-Dwarf-(Tensura-Reincarnated)) | Final | Easy | Holy | [Dwarf Saint](Dwarf-Saint-(Tensura-Reincarnated)) |  |
+| [Divine Elf](Divine-Elf-(Tensura-Reincarnated)) | Final | Easy | Holy | [Elf Saint](Elf-Saint-(Tensura-Reincarnated)) |  |
+| [Divine Fighter](Divine-Fighter-(Tensura-Reincarnated)) | Final | Easy | Majin | [Death Oni](Death-Oni-(Tensura-Reincarnated)) |  |
+| [Divine Fish](Divine-Fish-(Tensura-Reincarnated)) | Final | Easy | Holy | [Merfolk Saint](Merfolk-Saint-(Tensura-Reincarnated)) |  |
+| [Divine Giant](Divine-Giant-(Tensura-Reincarnated)) | Final | Easy | Majin | [Ancient Giant](Ancient-Giant-(Tensura-Reincarnated)) |  |
+| [Divine Human](Divine-Human-(Tensura-Reincarnated)) | Final | Easy | Holy | [Human Saint](Human-Saint-(Tensura-Reincarnated)) |  |
+| [Divine Oni](Divine-Oni-(Tensura-Reincarnated)) | Final | Easy | Holy | [Spirit Oni](Spirit-Oni-(Tensura-Reincarnated)), [Death Oni](Death-Oni-(Tensura-Reincarnated)), [Hobgoblin Saint](Hobgoblin-Saint-(Tensura-Reincarnated)) |  |
+| [God Slime](God-Slime-(Tensura-Reincarnated)) | Final | Easy | Majin | [Demon Slime](Demon-Slime-(Tensura-Reincarnated)) |  |
+
 
 ## Evolution trees
 

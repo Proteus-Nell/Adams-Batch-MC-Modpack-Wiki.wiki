@@ -47,8 +47,8 @@
 
 ## Related
 
-- **Related skills:** [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Chill](Chill-(Tensura-Reincarnated))
+- **Summons / entities:** Mysticism, [Ice Breath](Ice-Breath-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

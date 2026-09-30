@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Axe](Adamantite-Axe-(Tensura-Reincarnated)), [Adamantite Boots](Adamantite-Boots-(Tensura-Reincarnated)), [Adamantite Chestplate](Adamantite-Chestplate-(Tensura-Reincarnated)), [Adamantite Great Sword](Adamantite-Great-Sword-(Tensura-Reincarnated)), [Adamantite Helmet](Adamantite-Helmet-(Tensura-Reincarnated)), [Adamantite Hoe](Adamantite-Hoe-(Tensura-Reincarnated)) and 14 more.
+
 ## Obtaining
 
 ### Loot

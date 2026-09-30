@@ -43,6 +43,7 @@
 
 ## Related
 
+- **Summons / entities:** [Clone](Clone-(Tensura-Reincarnated)), Tensura
 - **Referenced by:** [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares))
 
 ## Stats (config defaults)

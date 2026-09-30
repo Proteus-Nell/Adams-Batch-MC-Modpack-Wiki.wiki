@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Element Core (Fire)](Element-Core-(Fire)-(Tensura-Reincarnated)). It is dropped by [Ifrit](Ifrit-(Tensura-Reincarnated-mob)) and [Salamander](Salamander-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

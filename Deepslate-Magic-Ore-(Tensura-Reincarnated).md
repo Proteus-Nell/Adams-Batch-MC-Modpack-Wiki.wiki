@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+The source of magisteel. It needs a netherite pickaxe. Melt it in a [Kiln](Kiln-(Tensura-Reincarnated)) for magisteel, or process it in a [Mining Station](Mining-Station-(Tensura-Reincarnated)) for [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item))s. Black fire burns forever on top of it.
+
+Ore block. Mining it drops [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item)). You need a diamond pickaxe or better. Used to make [Pure Magisteel Nugget](Pure-Magisteel-Nugget-(Tensura-Reincarnated)) and [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

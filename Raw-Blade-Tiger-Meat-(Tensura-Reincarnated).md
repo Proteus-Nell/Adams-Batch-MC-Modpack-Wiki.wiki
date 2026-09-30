@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **7** hunger (3.5 shanks) and **5** saturation. Used to make [Blade Tiger Steak](Blade-Tiger-Steak-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Blade Tiger](Blade-Tiger-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

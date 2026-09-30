@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Element Core (Wind)](Element-Core-(Wind)-(Tensura-Reincarnated)). It is dropped by [Feathered Serpent](Feathered-Serpent-(Tensura-Reincarnated)) and [Sylphide](Sylphide-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -37,6 +37,7 @@
 ## Related
 
 - **Related skills:** [Magic Bullet](Magic-Bullet-(Tensura-Reincarnated)), [Death March Dance](Death-March-Dance-(Tensura-Reincarnated))
+- **Summons / entities:** Aura Bullet
 - **Referenced by:** [Death March Dance](Death-March-Dance-(Tensura-Reincarnated)), [Magic Bullet](Magic-Bullet-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

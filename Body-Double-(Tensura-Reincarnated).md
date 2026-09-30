@@ -49,6 +49,7 @@
 
 - **Related skills:** [Doppelganger](Doppelganger-(Tensura-Reincarnated))
 - **Effects:** [Fragility](Fragility-(Tensura-Reincarnated)), [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Boss Killed, [Ifrit](Ifrit-(Tensura-Reincarnated-mob)), Tensura, [Clone](Clone-(Tensura-Reincarnated))
 - **Referenced by:** [Hive King](Hive-King-(TR-Nightmares))
 
 ## Stats (config defaults)

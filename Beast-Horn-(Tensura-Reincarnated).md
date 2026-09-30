@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Beast Horn Spear](Beast-Horn-Spear-(Tensura-Reincarnated)). It is dropped by [Horned Bear](Horned-Bear-(Tensura-Reincarnated)) and [Horned Rabbit](Horned-Rabbit-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

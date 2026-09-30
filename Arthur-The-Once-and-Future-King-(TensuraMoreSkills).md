@@ -46,8 +46,9 @@
 
 ## Related
 
-- **Related skills:** [Avalon, God of the Eternal Kingdom](Avalon-God-of-the-Eternal-Kingdom-(TensuraMoreSkills)), [Aura Slash](Aura-Slash-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Avalon, God of the Eternal Kingdom](Avalon-God-of-the-Eternal-Kingdom-(TensuraMoreSkills))
 - **Effects:** [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Hypnosis](Hypnosis-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Lust Embracement](Lust-Embracement-(Tensura-Reincarnated))
+- **Summons / entities:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated))
 - **Referenced by:** [Avalon, God of the Eternal Kingdom](Avalon-God-of-the-Eternal-Kingdom-(TensuraMoreSkills))
 
 ---

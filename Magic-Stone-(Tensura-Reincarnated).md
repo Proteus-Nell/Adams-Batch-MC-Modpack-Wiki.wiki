@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Character Reset Scroll](Character-Reset-Scroll-(Tensura-Reincarnated)), [Daemon Core](Daemon-Core-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Empty Element Core](Empty-Element-Core-(Tensura-Reincarnated)), [Race Reset Scroll](Race-Reset-Scroll-(Tensura-Reincarnated)) and 11 more. It is made at the Smithing Bench, dropped by [Kirara Mizutani](Kirara-Mizutani-(Tensura-Reincarnated)) and found in 6 kinds of loot chest.
+
 ## Obtaining
 
 ### Recipes

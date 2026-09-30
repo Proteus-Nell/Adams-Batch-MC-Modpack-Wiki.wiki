@@ -59,6 +59,7 @@
 
 - **Related skills:** [Infinite Regeneration](Infinite-Regeneration-(Tensura-Reincarnated)), [Confusion](Confusion-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Rotting](Rotting-(TR-Nightmares)), [Paralysis](Paralysis-(Tensura-Reincarnated)), [Fragility](Fragility-(Tensura-Reincarnated)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated)), [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Corrosion](Corrosion-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Trnightmare, Blood Ray
 
 ## Stats (config defaults)
 

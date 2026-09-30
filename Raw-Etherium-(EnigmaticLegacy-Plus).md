@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Etherium Ingot](Etherium-Ingot-(EnigmaticLegacy-Plus)). It is smelted in a blast furnace and dropped when you break [Etherium Ore](Etherium-Ore-(EnigmaticLegacy-Plus)).
+
 ## Obtaining
 
 ### Recipes

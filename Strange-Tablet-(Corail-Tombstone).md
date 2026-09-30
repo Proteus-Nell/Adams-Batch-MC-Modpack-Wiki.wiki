@@ -13,6 +13,12 @@
 
 </div>
 
+## What it does
+
+A blank tablet for making **Magic Tablets** by combining it in your inventory: Gunpowder makes a Tablet of Assistance, a Golden Carrot a Tablet of Cupidity, a Red Mushroom a Tablet of Home, Bone Meal a [Tablet of Recall](Tablet-of-Recall-(Corail-Tombstone)) and Bones a Tablet of Guard.
+
+Used to make [Tablet of Assistance](Tablet-of-Assistance-(Corail-Tombstone)), [Tablet of Cupidity](Tablet-of-Cupidity-(Corail-Tombstone)), [Tablet of Guard](Tablet-of-Guard-(Corail-Tombstone)), [Tablet of Home](Tablet-of-Home-(Corail-Tombstone)) and [Tablet of Recall](Tablet-of-Recall-(Corail-Tombstone)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

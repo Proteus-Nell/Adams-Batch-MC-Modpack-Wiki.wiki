@@ -17,6 +17,10 @@
 
 A symbol of peace brought by death.
 
+## What it does
+
+Food that restores **4** hunger (2 shanks) and **2.4** saturation, and can be eaten even when you're full. Used to make [Ark](Ark-(TR-Nightmares)) and [Divine Axe Rhitta](Divine-Axe-Rhitta-(TR-Nightmares)). It is dropped by [Shulker](https://minecraft.wiki/w/Shulker) and [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager).
+
 ## Obtaining
 
 ### Loot

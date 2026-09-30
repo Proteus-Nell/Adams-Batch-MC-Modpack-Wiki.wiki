@@ -13,5 +13,9 @@
 
 </div>
 
+## What it does
+
+A spellbook summoned by the Gilgamesh skills. Held in either hand it gives **+5** chant speed.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/books-scrolls/mystic-code-book/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/books-scrolls/mystic-code-book/)</sub>

@@ -36,7 +36,8 @@
 
 ## Related
 
-- **Related skills:** [Light Domination](Light-Domination-(Tensura-Mysticism)), [Solar Beam](Solar-Beam-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Light Domination](Light-Domination-(Tensura-Mysticism)), [Solar Beam](Solar-Beam-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Light Domination](Light-Domination-(Tensura-Mysticism))
 
 ## Stats (config defaults)

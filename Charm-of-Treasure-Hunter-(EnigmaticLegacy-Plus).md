@@ -29,6 +29,10 @@ Enabled
 
 Night Vision: ?
 
+## What it does
+
+Used to make [Promise of the Earth](Promise-of-the-Earth-(EnigmaticLegacy-Plus)). It is crafted.
+
 ## Obtaining
 
 ### Recipes

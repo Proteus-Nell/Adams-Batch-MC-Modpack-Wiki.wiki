@@ -48,6 +48,7 @@
 ## Related
 
 - **Related skills:** [｢ Faust, Lord of Investigation ｣](Faust-Lord-of-Investigation-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Faust, Lord of Investigation ｣](Faust-Lord-of-Investigation-(TR-Nightmares)), [｢ Nyarlathotep, King of Chaos ｣](Nyarlathotep-King-of-Chaos-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -39,6 +39,7 @@
 ## Related
 
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Mud Hands
 - **Referenced by:** [Mud Spears](Mud-Spears-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -52,6 +52,7 @@
 ## Related
 
 - **Related skills:** [Law Manipulation](Law-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

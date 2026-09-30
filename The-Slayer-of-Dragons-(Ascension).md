@@ -41,8 +41,8 @@
 
 ## Related
 
-- **Related skills:** [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie)), [Ice Breath](Ice-Breath-(Tensura-Reincarnated-abilitie)), [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Strengthen](Strengthen-(Tensura-Reincarnated))
+- **Summons / entities:** [Flame Breath](Flame-Breath-(Tensura-Reincarnated)), [Ice Breath](Ice-Breath-(Tensura-Reincarnated)), [Thunder Breath](Thunder-Breath-(Tensura-Reincarnated)), Tensura
 
 ## Stats (config defaults)
 

@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Magic Bottle](Magic-Bottle-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Empty Element Core](Empty-Element-Core-(Tensura-Reincarnated)), [Medium Quality Magic Crystal Block](Medium-Quality-Magic-Crystal-Block-(Tensura-Reincarnated)) and [Low Quality Magic Crystal](Low-Quality-Magic-Crystal-(Tensura-Reincarnated)). It is crafted and made at the Smithing Bench.
+
 ## Obtaining
 
 ### Recipes

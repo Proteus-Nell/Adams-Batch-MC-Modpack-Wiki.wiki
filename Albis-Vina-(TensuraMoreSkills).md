@@ -49,7 +49,7 @@
 ## Related
 
 - **Effects:** [Diamond Dust](Diamond-Dust-(TensuraMoreSkills))
-- **Summons / entities:** [Ars Weiss Body](Ars-Weiss-Body-(TensuraMoreSkills))
+- **Summons / entities:** [Ars Weiss Body](Ars-Weiss-Body-(TensuraMoreSkills)), Tensura
 
 ## In-game messages
 

@@ -59,7 +59,8 @@
 
 ## Related
 
-- **Related skills:** [Sunshine](Sunshine-(TR-Nightmares))
+- **Related skills:** [Sunshine](Sunshine-(TR-Nightmares)), [Fire Ball](Fire-Ball-(Tensura-Reincarnated))
+- **Summons / entities:** Flame Orb
 
 ## Stats (config defaults)
 

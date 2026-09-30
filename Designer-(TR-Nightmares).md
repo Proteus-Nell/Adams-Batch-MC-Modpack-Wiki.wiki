@@ -51,8 +51,8 @@
 
 ## Related
 
-- **Related skills:** [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie))
-- **Summons / entities:** Holy Cannon Projectile
+- **Related skills:** [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Holy Cannon Projectile
 - **Referenced by:** [｢ Astarte, Lord of Heaven ｣](Astarte-Lord-of-Heaven-(TR-Nightmares))
 
 ## Stats (config defaults)

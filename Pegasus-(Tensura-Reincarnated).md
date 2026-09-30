@@ -1,24 +1,34 @@
 # Pegasus
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:pegasus` |
+| **Type** | Monster |
+| **Health** | 40 |
+| **Attack damage** | 20 |
+| **Speed** | 0.18 |
+| **Knockback resistance** | 0.01 |
 | **Magicule (EP)** | 2,000 - 4,000 |
 | **Aura** | 1,000 - 2,000 |
 | **Spiritual health** | 80 |
+| **Hitbox** | 1.3965 x 1.6 blocks |
 | **Spawn egg** |  [Pegasus Spawn Egg](Pegasus-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **40** health, **20** attack damage and **2,000-4,000** magicule. Spawns naturally in Pegasus Spawn. Drops [Feather](https://minecraft.wiki/w/Feather) and [Monster Leather (C)](Monster-Leather-(C)-(Tensura-Reincarnated)).
 
 ## Spawning
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:pegasus_spawn` | 7 | 1-3 |
+| Is Mountain | 7 | 1-3 |
 
 ## Drops
 

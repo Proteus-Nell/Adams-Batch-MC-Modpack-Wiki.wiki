@@ -59,7 +59,7 @@
 
 - **Related skills:** [Infinity Prison](Infinity-Prison-(Tensura-Reincarnated))
 - **Effects:** [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
-- **Summons / entities:** [Severance](Severance-(Tensura-Reincarnated))
+- **Summons / entities:** Severance Cutter, [Severance](Severance-(Tensura-Reincarnated)), Tensura
 - **Referenced by:** [｢ Uriel, Lord of Oaths ｣](Uriel-Lord-of-Oaths-(TR-Nightmares)), [Paladin Manas](Paladin-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

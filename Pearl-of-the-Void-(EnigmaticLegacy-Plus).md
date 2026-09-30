@@ -40,6 +40,10 @@ Skyflaps are affected regardless of light level.
 
 Hold Shift to see details.
 
+## What it does
+
+Used to make [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus)), [The Burden of Desolation](The-Burden-of-Desolation-(EnigmaticLegacy-Plus)) and [Non-Euclidean Cube](Non-Euclidean-Cube-(EnigmaticLegacy-Plus)). It is made at the Spellstone Table and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

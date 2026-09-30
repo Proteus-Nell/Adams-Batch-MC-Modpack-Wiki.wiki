@@ -59,7 +59,8 @@
 
 ## Related
 
-- **Related skills:** [Authority of Greed](Authority-of-Greed-(TensuraMoreSkills)), [True Authority of Greed](True-Authority-of-Greed-(TensuraMoreSkills)), [Satella](Satella-(TensuraMoreSkills)), [Darkness](Darkness-(Tensura-Reincarnated)), [Shadow Bind](Shadow-Bind-(Tensura-Reincarnated)), [Dark Cube](Dark-Cube-(Tensura-Reincarnated-abilitie)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie)), [True Darkness](True-Darkness-(Tensura-Reincarnated))
+- **Related skills:** [Authority of Greed](Authority-of-Greed-(TensuraMoreSkills)), [True Authority of Greed](True-Authority-of-Greed-(TensuraMoreSkills)), [Satella](Satella-(TensuraMoreSkills)), [Darkness](Darkness-(Tensura-Reincarnated)), [Shadow Bind](Shadow-Bind-(Tensura-Reincarnated)), [Dark Cube](Dark-Cube-(Tensura-Reincarnated)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated)), [True Darkness](True-Darkness-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Satella](Satella-(TensuraMoreSkills))
 
 ---

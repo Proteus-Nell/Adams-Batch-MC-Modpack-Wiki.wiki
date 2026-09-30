@@ -29,6 +29,7 @@
 ## Related
 
 - **Related skills:** [｢ Raphael, Lord of Knowledge ｣](Raphael-Lord-of-Knowledge-(TR-Nightmares)), [｢ Raphael, Lord of Wisdom ｣](Raphael-Lord-of-Wisdom-(TR-Nightmares))
+- **Summons / entities:** [Hinata Sakaguchi](Hinata-Sakaguchi-(Tensura-Reincarnated))
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## In-game messages

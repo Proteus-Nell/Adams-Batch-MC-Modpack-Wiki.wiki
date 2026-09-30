@@ -9,7 +9,7 @@ Basic skills anyone can pick up, often from mobs.
 | ![](assets/icons/tensura/skill/coercion.png) | [Coercion](Coercion-(Tensura-Reincarnated)) | Shoot a blast of roar in front of you scaring any afflicted entities. |
 | ![](assets/icons/tensura/skill/corrosion.png) | [Corrosion](Corrosion-(Tensura-Reincarnated-abilitie)) | Empower your attacks with the deadly effect of Corrosion, toggleable when mastered. |
 | ![](assets/icons/tensura/skill/farsight.png) | [Farsight](Farsight-(Tensura-Reincarnated)) | Focus your eyes and become able to see things far away. |
-| ![](assets/icons/tensura/skill/gravity_field.png) | [Gravity Field](Gravity-Field-(Tensura-Reincarnated-abilitie)) | Weaken gravity around yourself to make movement easier or create a variously sized sphere granting previous effects while debuffing enemies. |
+| ![](assets/icons/tensura/skill/gravity_field.png) | [Gravity Field](Gravity-Field-(Tensura-Reincarnated)) | Weaken gravity around yourself to make movement easier or create a variously sized sphere granting previous effects while debuffing enemies. |
 | ![](assets/icons/tensura/skill/gravity_flight.png) | [Gravity Flight](Gravity-Flight-(Tensura-Reincarnated)) | Manipulate gravity to allow flight, your momentum from before will be continued. |
 | ![](assets/icons/tensura/skill/hydraulic_propulsion.png) | [Hydraulic Propulsion](Hydraulic-Propulsion-(Tensura-Reincarnated)) | Propel yourself at high speeds underwater. |
 | ![](assets/icons/tensura/skill/paralysis.png) | [Paralysis](Paralysis-(Tensura-Reincarnated-abilitie)) | Empower your attacks with the effect of Paralysis, toggleable when mastered. |

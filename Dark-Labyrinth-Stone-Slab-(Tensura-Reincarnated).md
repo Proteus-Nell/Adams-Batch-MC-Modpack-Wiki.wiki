@@ -12,6 +12,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [Dark Labyrinth Stone](Dark-Labyrinth-Stone-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:labyrinth_blocks`

@@ -45,6 +45,7 @@
 ## Related
 
 - **Items:** [Blade of The End](Blade-of-The-End-(TR-Nightmares-item)), [Blade of The End](Blade-of-The-End-(TR-Nightmares))
+- **Summons / entities:** Tensura, Disintegration
 
 ## Stats (config defaults)
 

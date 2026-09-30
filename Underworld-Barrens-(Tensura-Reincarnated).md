@@ -16,7 +16,11 @@
 
 </div>
 
-Found in: [Hell](Hell-(Tensura-Reincarnated))
+## What it does
+
+Hell's rocky barrens (ambient magicule +3,500), always foggy.
+
+A temperate biome in [Hell](Hell-(Tensura-Reincarnated)) where it never rains or snows. Mobs that spawn here: [Hound Dog](Hound-Dog-(Tensura-Reincarnated)), [Lesser Daemon](Lesser-Daemon-(Tensura-Reincarnated)) and [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated)).
 
 ## Mob spawns
 

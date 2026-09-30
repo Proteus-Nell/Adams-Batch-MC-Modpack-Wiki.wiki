@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Scythe](Adamantite-Scythe-(Tensura-Reincarnated)), [Adamantite Spear](Adamantite-Spear-(Tensura-Reincarnated)), [Beast Horn Spear](Beast-Horn-Spear-(Tensura-Reincarnated)), [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)), [Diamond Scythe](Diamond-Scythe-(Tensura-Reincarnated)), [Diamond Spear](Diamond-Spear-(Tensura-Reincarnated)) and 25 more. It is found in 4 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

@@ -1,18 +1,30 @@
 # Metal Slime
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:metal_slime` |
+| **Type** | Monster |
+| **Health** | 20 |
+| **Attack damage** | 1 |
+| **Armor** | 10 |
+| **Speed** | 0.2 |
+| **Follow range** | 64 |
+| **Knockback resistance** | 1 |
 | **Magicule (EP)** | 100,000 - 300,000 |
 | **Aura** | 10 - 10 |
 | **Spiritual health** | 500 |
+| **Hitbox** | 0.25 x 0.21 blocks |
 | **Spawn egg** |  [Metal Slime Spawn Egg](Metal-Slime-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **20** health, **1** attack damage and **100,000-300,000** magicule. It has 4 skills you can take from it with Predator-type skills. Drops [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item)) and [Slime Core](Slime-Core-(Tensura-Reincarnated)).
 
 ## Abilities
 

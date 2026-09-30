@@ -13,5 +13,9 @@
 
 </div>
 
+## What it does
+
+A severed leg, from Butcher's butchering. Your movement speed, step height and jump strength drop by **50%** at level I and to **zero** from level II.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-mysticism/effects/severed-leg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-mysticism/effects/severed-leg/)</sub>

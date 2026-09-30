@@ -13,6 +13,26 @@
 
 </div>
 
+## What it does
+
+A blank scroll for making **Magic Scrolls** by combining it in your inventory (right-click it onto the ingredient):
+
+| Combine with | Scroll of |
+|---|---|
+| Rabbit's Foot | Preservation |
+| Ghast Tear | Unstable Intangibility |
+| Feather | Feather Fall |
+| Lapis Lazuli | Purification |
+| Fermented Spider Eye | True Sight |
+| Sunflower | Reach |
+| Lightning Rod | Lightning Resistance |
+| Snowball | Frost Resistance |
+| Nautilus Shell | Aquatic Life |
+| Honeycomb | Mercy |
+| Glowstone Dust | [Scroll of Knowledge](Scroll-of-Knowledge-(Corail-Tombstone)) |
+
+Used to make [Scroll of Aquatic Life](Scroll-of-Aquatic-Life-(Corail-Tombstone)), [Scroll of Feather Falling](Scroll-of-Feather-Falling-(Corail-Tombstone)), [Scroll of Frost Resistance](Scroll-of-Frost-Resistance-(Corail-Tombstone)), [Scroll of Knowledge](Scroll-of-Knowledge-(Corail-Tombstone)), [Scroll of Lightning Resistance](Scroll-of-Lightning-Resistance-(Corail-Tombstone)) and 6 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

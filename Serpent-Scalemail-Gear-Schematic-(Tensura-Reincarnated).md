@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Serpent Scalemail Boots](Serpent-Scalemail-Boots-(Tensura-Reincarnated)), [Serpent Scalemail Chestplate](Serpent-Scalemail-Chestplate-(Tensura-Reincarnated)), [Serpent Scalemail Helmet](Serpent-Scalemail-Helmet-(Tensura-Reincarnated)) and [Serpent Scalemail Leggings](Serpent-Scalemail-Leggings-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -67,6 +67,7 @@
 - **Related skills:** [Greed](Greed-(Tensura-Reincarnated)), [Burden](Burden-(Tensura-Reincarnated-abilitie)), [Curse](Curse-(Tensura-Reincarnated-abilitie)), [｢ Astral Light, Lord of Creation ｣](Astral-Light-Lord-of-Creation-(TR-Nightmares)), [｢ Akashic Records, God of Origin ｣](Akashic-Records-God-of-Origin-(TR-Nightmares))
 - **Effects:** [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated)), [Fragility](Fragility-(Tensura-Reincarnated)), [Fatal Poison](Fatal-Poison-(Tensura-Reincarnated)), [Paralysis](Paralysis-(Tensura-Reincarnated)), [Petrification](Petrification-(Tensura-Reincarnated)), [Hypnosis](Hypnosis-(Tensura-Reincarnated)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
 - **Items:** [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Divine Wisdom Core](Divine-Wisdom-Core-(TR-Nightmares)), [Greedy Manas](Greedy-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -54,7 +54,7 @@
 
 ## Related
 
-- **Related skills:** [Abnormal Condition Nullification](Abnormal-Condition-Nullification-(Tensura-Reincarnated)), [Curse](Curse-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Abnormal Condition Nullification](Abnormal-Condition-Nullification-(Tensura-Reincarnated)), [Curse](Curse-(Tensura-Reincarnated-abilitie)), [Fire Bolt](Fire-Bolt-(Tensura-Reincarnated))
 - **Effects:** [Chill](Chill-(Tensura-Reincarnated)), [Black Burn](Black-Burn-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated)), [True Blindness](True-Blindness-(Tensura-Reincarnated)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated)), [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated)), [Disintegrating](Disintegrating-(Tensura-Reincarnated)), [Soul Drain](Soul-Drain-(Tensura-Reincarnated)), [Fear](Fear-(Tensura-Reincarnated)), [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Infection](Infection-(Tensura-Reincarnated)), [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated)), [Silence](Silence-(Tensura-Reincarnated)), [Rest](Rest-(Tensura-Reincarnated)), [Drowsiness](Drowsiness-(Tensura-Reincarnated)), [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

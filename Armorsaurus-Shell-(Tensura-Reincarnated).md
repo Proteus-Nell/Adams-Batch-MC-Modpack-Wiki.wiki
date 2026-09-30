@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Armorsaurus Shield](Armorsaurus-Shield-(Tensura-Reincarnated)). It is dropped by [Armorsaurus](Armorsaurus-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

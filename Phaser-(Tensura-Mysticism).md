@@ -49,7 +49,8 @@
 ## Related
 
 - **Effects:** [Intangible](Intangible-(Tensura-Mysticism))
-- **Items:** [Severer Blade](Severer-Blade-(Tensura-Reincarnated-item))
+- **Items:** [Severer Blade](Severer-Blade-(Tensura-Reincarnated)), [Kunai](Kunai-(Tensura-Reincarnated))
+- **Summons / entities:** Kamui Portal, Web Bullet, Severer Blade, Spear
 
 ## Stats (config defaults)
 

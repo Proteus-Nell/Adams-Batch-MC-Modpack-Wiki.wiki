@@ -46,6 +46,10 @@
 - Innate to mobs: [Hinata Sakaguchi](Hinata-Sakaguchi-(Tensura-Reincarnated))
 - Removed and re-rolled when you change race
 
+## Related
+
+- **Summons / entities:** [Beast Gnome](Beast-Gnome-(Tensura-Reincarnated)), [Salamander](Salamander-(Tensura-Reincarnated)), [Winged Cat](Winged-Cat-(Tensura-Reincarnated)), [Aqua Frog](Aqua-Frog-(Tensura-Reincarnated)), [Feathered Serpent](Feathered-Serpent-(Tensura-Reincarnated))
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ability/magic/summoning_config.toml`](Tensura-Reincarnated-config-summoning_config).

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Ant Carapace Boots](Ant-Carapace-Boots-(Tensura-Reincarnated)), [Ant Carapace Chestplate](Ant-Carapace-Chestplate-(Tensura-Reincarnated)), [Ant Carapace Helmet](Ant-Carapace-Helmet-(Tensura-Reincarnated)) and [Ant Carapace Leggings](Ant-Carapace-Leggings-(Tensura-Reincarnated)). It is dropped by [Giant Ant](Giant-Ant-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

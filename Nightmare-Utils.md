@@ -21,7 +21,7 @@ Library mod (Nightmare's Tensura Utils) used by TR: Nightmares. Adds the Mimicry
 | Section | Entries |
 |---|---|
 | [Abilities](Nightmare-Utils-Abilities) | 11 |
-| [Mobs](Nightmare-Utils-Mobs) | 2 |
+| [Mobs](Nightmare-Utils-Mobs) | 4 |
 | [Mechanics](Nightmare-Utils-Mechanics) | guide |
 | [Commands](Nightmare-Utils-Commands) | 33 |
 

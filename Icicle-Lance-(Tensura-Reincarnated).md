@@ -48,6 +48,7 @@
 
 ## Related
 
+- **Summons / entities:** Ice Lance
 - **Referenced by:** [Icicle Rain](Icicle-Rain-(Tensura-Reincarnated)), [Ice Breaker](Ice-Breaker-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

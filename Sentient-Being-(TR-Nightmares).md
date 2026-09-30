@@ -38,6 +38,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Ruler](Ruler-(TR-Nightmares)), [Carnation](Carnation-(TR-Nightmares))
 
 ## Stats (config defaults)

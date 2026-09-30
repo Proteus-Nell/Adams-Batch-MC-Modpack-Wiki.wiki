@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Building block. Used to make [Bowl](https://minecraft.wiki/w/Bowl), [Ladder](https://minecraft.wiki/w/Ladder), [Palm Button](Palm-Button-(Tensura-Reincarnated)), [Palm Fence](Palm-Fence-(Tensura-Reincarnated)), [Palm Slab](Palm-Slab-(Tensura-Reincarnated)) and 21 more.
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -46,6 +46,7 @@
 
 ## Related
 
+- **Summons / entities:** Earth Pillar
 - **Referenced by:** [Gaia, Lord of Earth](Gaia-Lord-of-Earth-(Elite-Tensura))
 
 ## Stats (config defaults)

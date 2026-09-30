@@ -49,11 +49,11 @@
 
 ## Obtaining
 
-- Acquisition checks: [Earth Wall](Earth-Wall-(Tensura-Reincarnated)), [Stone Shot](Stone-Shot-(Tensura-Reincarnated-abilitie))
+- Acquisition checks: [Earth Wall](Earth-Wall-(Tensura-Reincarnated)), [Stone Shot](Stone-Shot-(Tensura-Reincarnated))
 
 ## Related
 
-- **Related skills:** [Earth Wall](Earth-Wall-(Tensura-Reincarnated)), [Stone Shot](Stone-Shot-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Earth Wall](Earth-Wall-(Tensura-Reincarnated)), [Stone Shot](Stone-Shot-(Tensura-Reincarnated))
 - **Effects:** [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

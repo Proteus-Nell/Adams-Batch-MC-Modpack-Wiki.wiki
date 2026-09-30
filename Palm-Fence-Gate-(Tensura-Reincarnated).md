@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Decorative fence gate made from [Palm Planks](Palm-Planks-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

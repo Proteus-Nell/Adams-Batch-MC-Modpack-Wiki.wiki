@@ -37,6 +37,7 @@
 ## Related
 
 - **Related skills:** [Lightning Domination](Lightning-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Lightning Bolt
 - **Referenced by:** [Lightning Domination](Lightning-Domination-(Tensura-Reincarnated)), [Weather Manipulation](Weather-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -41,6 +41,7 @@
 ## Related
 
 - **Effects:** [Cultivating](Cultivating-(Tensura-Mysticism))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

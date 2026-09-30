@@ -37,6 +37,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Farsight](Farsight-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -58,6 +58,7 @@
 
 - **Related skills:** [Creator](Creator-(Tensura-Reincarnated))
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Mammon, Lord of Greed ｣](Mammon-Lord-of-Greed-(TR-Nightmares)), [｢ Akashic Records, God of Origin ｣](Akashic-Records-God-of-Origin-(TR-Nightmares))
 
 ## Stats (config defaults)

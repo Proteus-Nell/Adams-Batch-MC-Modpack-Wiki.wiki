@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+The core of a Pure Ichor Spirit, dropped when you kill one in the Nether. A cursed material used for defensive items.
+
+Used to make [Tome of Divination](Tome-of-Divination-(EnigmaticLegacy-Plus)), [Holy Stone](Holy-Stone-(EnigmaticLegacy-Plus)), [Promise of the Earth](Promise-of-the-Earth-(EnigmaticLegacy-Plus)), [Flawless Forging Gem](Flawless-Forging-Gem-(EnigmaticLegacy-Plus)), [Amulet of Radiance](Amulet-of-Radiance-(EnigmaticLegacy-Plus)) and 4 more. It is dropped by [Purified Ichor Spirit](Purified-Ichor-Spirit-(EnigmaticLegacy-Plus)).
+
 ## Obtaining
 
 ### Loot

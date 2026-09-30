@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+A heart that holds both hidden corruption and faint divinity. While carried by a player bearing either the Ring of the Seven Curses or the Ring of Redemption, it becomes **tainted** for recipes that need it. Brewing it into a Honey Bottle makes a Blessing Potion.
+
+Used to make [Holy Stone](Holy-Stone-(EnigmaticLegacy-Plus)), [Promise of the Earth](Promise-of-the-Earth-(EnigmaticLegacy-Plus)), [Amulet of Radiance](Amulet-of-Radiance-(EnigmaticLegacy-Plus)), [Charm of Scorched Sun](Charm-of-Scorched-Sun-(EnigmaticLegacy-Plus)) and [The Bless](The-Bless-(EnigmaticLegacy-Plus)). It is made at the Crafting (cursed).
+
 ## Obtaining
 
 ### Recipes

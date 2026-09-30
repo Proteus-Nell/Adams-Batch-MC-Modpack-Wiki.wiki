@@ -27,14 +27,10 @@
 
 - Activated by pressing the skill key
 
-## Obtaining
-
-- Acquisition checks: [Aura Slash](Aura-Slash-(Tensura-Reincarnated-abilitie))
-
 ## Related
 
-- **Related skills:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated-abilitie))
-- **Referenced by:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated-abilitie)), [Phainon, The Deliverer](Phainon-The-Deliverer-(TensuraMoreSkills))
+- **Summons / entities:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated))
+- **Referenced by:** [Aura Slash](Aura-Slash-(Tensura-Reincarnated)), [Phainon, The Deliverer](Phainon-The-Deliverer-(TensuraMoreSkills))
 
 ## Stats (config defaults)
 

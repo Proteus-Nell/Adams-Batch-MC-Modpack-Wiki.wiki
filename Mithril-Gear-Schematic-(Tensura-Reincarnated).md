@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Enchanted Silver Apple](Enchanted-Silver-Apple-(Tensura-Reincarnated)), [Race Reset Scroll](Race-Reset-Scroll-(Tensura-Reincarnated)), [Mithril Axe](Mithril-Axe-(Tensura-Reincarnated)), [Mithril Boots](Mithril-Boots-(Tensura-Reincarnated)), [Mithril Chestplate](Mithril-Chestplate-(Tensura-Reincarnated)), [Mithril Great Sword](Mithril-Great-Sword-(Tensura-Reincarnated)) and 15 more.
+
 ## Obtaining
 
 ### Loot

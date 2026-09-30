@@ -1,18 +1,32 @@
 # Gazel Dwargo
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Bosses</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:gazel_dwargo` |
+| **Type** | Boss |
+| **Health** | 3,000 |
+| **Attack damage** | 80 |
+| **Armor** | 60 |
+| **Speed** | 0.25 |
+| **Follow range** | 64 |
+| **Knockback resistance** | 1 |
 | **Magicule (EP)** | 300,000 - 300,000 |
 | **Aura** | 736,331 - 736,332 |
 | **Spiritual health** | 3,600 |
+| **Hitbox** | 0.6 x 2 blocks |
 | **Spawn egg** |  [Gazel Dwargo Spawn Egg](Gazel-Dwargo-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+Gazel Dwargo, the Dwarf King, fought in his own arena. Reach it through the warp pad at the top of the royal tower in a [Dwarf Village](Dwarf-Village-(Tensura-Reincarnated)), which takes you to the [Boss Area](Boss-Area-(Tensura-Reincarnated)). Operators can reset the fight with Tensura's boss fight command.
+
+A boss with **3,000** health, **80** attack damage and **300,000** magicule. It has 24 skills you can take from it with Predator-type skills.
 
 ## Abilities
 
@@ -40,7 +54,7 @@ This mob has these skills (and they can be obtained from it, for example with Pr
 - ![](assets/icons/tensura/skill/magic_resistance.png) [Magic Resistance](Magic-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/earth_spikes.png) [Earth Spikes](Earth-Spikes-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/earth_storm.png) [Earth Storm](Earth-Storm-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/earth_storm.png) [Earth Storm](Earth-Storm-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/summon_greater_elemental.png) [Summon Greater Elemental](Summon-Greater-Elemental-(Tensura-Reincarnated))
 
 ## Tags

@@ -36,6 +36,7 @@
 ## Related
 
 - **Related skills:** [Burden](Burden-(Tensura-Reincarnated-abilitie))
+- **Summons / entities:** Magma Shot
 
 ## Stats (config defaults)
 

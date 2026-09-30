@@ -12,6 +12,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Cream Labyrinth Bricks](Cream-Labyrinth-Bricks-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:labyrinth_blocks`

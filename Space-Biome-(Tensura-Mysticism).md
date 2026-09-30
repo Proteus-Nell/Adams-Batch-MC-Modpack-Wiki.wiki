@@ -16,7 +16,11 @@
 
 </div>
 
-Found in: [Elemental Realm](Elemental-Realm-(Tensura-Mysticism))
+## What it does
+
+A temperate biome in [Elemental Realm](Elemental-Realm-(Tensura-Mysticism)) where it never rains or snows. Mobs that spawn here: [Allay](https://minecraft.wiki/w/Allay), [Winged Cat](Winged-Cat-(Tensura-Reincarnated)), [Memoires](Memoires-(Tensura-Mysticism)) and [Vex](https://minecraft.wiki/w/Vex).
+
+Ambient magicule **+3,500**, and magicule refills a little faster.
 
 ## Mob spawns
 

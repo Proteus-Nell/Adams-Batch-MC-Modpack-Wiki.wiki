@@ -18,6 +18,10 @@
 
 Slightly tainted by cursed one's presence.
 
+## What it does
+
+Used to make [Ethereal Forging Charm](Ethereal-Forging-Charm-(EnigmaticLegacy-Plus)), [Essence of Raging Life](Essence-of-Raging-Life-(EnigmaticLegacy-Plus)), [Charm of Treasure Hunter](Charm-of-Treasure-Hunter-(EnigmaticLegacy-Plus)), [Ode to Living Beings](Ode-to-Living-Beings-(EnigmaticLegacy-Plus)), [Pure Heart](Pure-Heart-(EnigmaticLegacy-Plus)) and 2 more. It is crafted and found in 2 kinds of loot chest.
+
 ## Obtaining
 
 ### Recipes

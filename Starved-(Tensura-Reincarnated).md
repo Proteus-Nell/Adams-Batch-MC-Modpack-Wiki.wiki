@@ -63,6 +63,7 @@
 
 - **Related skills:** [Gluttony](Gluttony-(Tensura-Reincarnated)), [Predator](Predator-(Tensura-Reincarnated))
 - **Effects:** [Corrosion](Corrosion-(Tensura-Reincarnated)), [Rampage](Rampage-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Gluttony](Gluttony-(Tensura-Reincarnated)), [Predator](Predator-(Tensura-Reincarnated)), [Food Chain](Food-Chain-(TR-Nightmares)), [｢ Tenebrosum, God of Souls ｣](Tenebrosum-God-of-Souls-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -30,7 +30,7 @@
 
 ## Related
 
-- **Related skills:** [Thunder Lance](Thunder-Lance-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Thunder Lance](Thunder-Lance-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

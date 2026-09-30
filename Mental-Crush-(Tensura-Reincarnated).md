@@ -42,6 +42,7 @@
 
 - **Related skills:** [Spiritual Attack Nullification](Spiritual-Attack-Nullification-(Tensura-Reincarnated)), [Spiritual Attack Resistance](Spiritual-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Fragility](Fragility-(Tensura-Reincarnated)), [Flashed Blindness](Flashed-Blindness-(Tensura-Reincarnated)), [Insanity](Insanity-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

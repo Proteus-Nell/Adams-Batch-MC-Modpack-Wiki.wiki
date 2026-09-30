@@ -2,196 +2,217 @@
 
 <small>[Tensura: Mysticism](Tensura-Mysticism)</small>
 
-Tensura: Mysticism adds **186** races. Starting races can be chosen or rolled when you reincarnate; the rest are reached by evolving.
+Tensura: Mysticism adds **186** races: **12** starting, **142** in-between and **32** final.
 
-| Race | Difficulty | Alignment | Evolves into |
-|---|---|---|---|
-| [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)) | Easy | Majin | [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Ant](Ant-(Tensura-Mysticism)) | Easy | Majin | [Fire Ant](Fire-Ant-(Tensura-Mysticism)), [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)) |
-| [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Arch Angel](Arch-Angel-(Tensura-Mysticism)) | Easy | Holy | [Cherub](Cherub-(Tensura-Mysticism)) |
-| [Arch Doll](Arch-Doll-(Tensura-Mysticism)) | Easy | Majin | [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)), [Chaos Doll](Chaos-Doll-(Tensura-Mysticism)) |
-| [Arch Fallen](Arch-Fallen-(Tensura-Mysticism)) | Easy | Majin | [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) |
-| [Army Wasp](Army-Wasp-(Tensura-Mysticism)) | Easy | Majin | [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) |
-| [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Army Wasp Savant](Army-Wasp-Savant-(Tensura-Mysticism)), [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)) |
-| [Army Wasp Savant](Army-Wasp-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) |
-| [Ascended](Ascended-(Tensura-Mysticism)) | Intermediate | Holy | [Divine Excelsius](Divine-Excelsius-(Tensura-Mysticism)) |
-| [Attuned Wyrm](Attuned-Wyrm-(Tensura-Mysticism)) | Hard | Default | [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)), [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)) |
-| [Beetle](Beetle-(Tensura-Mysticism)) | Easy | Majin | [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)), [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)) |
-| [Black Fang](Black-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism)) |
-| [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Molten Spirit Wolf](Molten-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)) | Easy | Majin | [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)) |
-| [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Blue Centipede Savant](Blue-Centipede-Savant-(Tensura-Mysticism)), [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) |
-| [Blue Centipede Savant](Blue-Centipede-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) |
-| [Blue Fang](Blue-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)) |
-| [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) | Hard | Default | [Heavenly Restriction](Heavenly-Restriction-(Tensura-Mysticism)) |
-| [Brown Fang](Brown-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)) |
-| [Centipede](Centipede-(Tensura-Mysticism)) | Easy | Majin | [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)), [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)), [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)) |
-| [Chaos Doll](Chaos-Doll-(Tensura-Mysticism)) | Easy | Majin | [Chaos Metalloid](Chaos-Metalloid-(Tensura-Mysticism)) |
-| [Chaos Metalloid](Chaos-Metalloid-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)) | Extreme | Majin | [Overloading Worm](Overloading-Worm-(Tensura-Mysticism)) |
-| [Cherub](Cherub-(Tensura-Mysticism)) | Easy | Holy | [Seraph](Seraph-(Tensura-Mysticism)) |
-| [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) |
-| [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)) | Easy | Majin | [Devil Doll](Devil-Doll-(Tensura-Mysticism)) |
-| [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)) |
-| [Devil Doll](Devil-Doll-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Direwolf](Direwolf-(Tensura-Mysticism)) | Easy | Majin | [Black Fang](Black-Fang-(Tensura-Mysticism)), [Blue Fang](Blue-Fang-(Tensura-Mysticism)), [Brown Fang](Brown-Fang-(Tensura-Mysticism)), [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)), [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)), [Green Fang](Green-Fang-(Tensura-Mysticism)) and 6 more |
-| [Dissonance Deity](Dissonance-Deity-(Tensura-Mysticism)) | Extreme | Majin |  |
-| [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Elemental](Divine-Elemental-(Tensura-Mysticism)) | Hard | Default |  |
-| [Divine Excelsius](Divine-Excelsius-(Tensura-Mysticism)) | Intermediate | Holy |  |
-| [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Inferius](Divine-Inferius-(Tensura-Mysticism)) | Intermediate | Majin |  |
-| [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Majin Elemental](Divine-Majin-Elemental-(Tensura-Mysticism)) | Hard | Majin |  |
-| [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Tengu](Divine-Tengu-(Tensura-Mysticism)) | Easy | Holy |  |
-| [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Dragonoid](Dragonoid-(Tensura-Mysticism)) | Easy | Majin | [True Dragonoid](True-Dragonoid-(Tensura-Mysticism)) |
-| [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)) | Easy | Majin | [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) |
-| [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Drone Beetle Savant](Drone-Beetle-Savant-(Tensura-Mysticism)), [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)) |
-| [Drone Beetle Savant](Drone-Beetle-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) |
-| [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) |
-| [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) | Hard | Default | [Divine Elemental](Divine-Elemental-(Tensura-Mysticism)) |
-| [Empty](Empty-(Tensura-Mysticism)) | Intermediate | Majin | [Revenant](Revenant-(Tensura-Mysticism)) |
-| [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) | Extreme | Majin | [Violence Deity](Violence-Deity-(Tensura-Mysticism)) |
-| [Fallen](Fallen-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Fallen Arch Angel](Fallen-Arch-Angel-(Tensura-Mysticism)) | Easy | Majin | [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) |
-| [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)) | Easy | Majin | [Fallen Arch Angel](Fallen-Arch-Angel-(Tensura-Mysticism)) |
-| [Fallen Lesser Angel](Fallen-Lesser-Angel-(Tensura-Mysticism)) | Easy | Majin | [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)) |
-| [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) | Easy | Majin | [Fallen](Fallen-(Tensura-Mysticism)) |
-| [Fallen ReaperAberration](Fallen-ReaperAberration-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) | Easy | Majin | [Fallen ReaperAberration](Fallen-ReaperAberration-(Tensura-Mysticism)) |
-| [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) |
-| [Field Officer](Field-Officer-(Tensura-Mysticism)) | Hard | Majin | [General](General-(Tensura-Mysticism)) |
-| [Fire Ant](Fire-Ant-(Tensura-Mysticism)) | Easy | Majin | [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)) |
-| [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Fire Ant Savant](Fire-Ant-Savant-(Tensura-Mysticism)), [Flame Soul Insect](Flame-Soul-Insect-(Tensura-Mysticism)) |
-| [Fire Ant Savant](Fire-Ant-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) |
-| [Flame Soul Insect](Flame-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) |
-| [Forgotten](Forgotten-(Tensura-Mysticism)) | Intermediate | Majin | [Remnant](Remnant-(Tensura-Mysticism)) |
-| [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)) |
-| [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) | Hard | Default | [Frostwrought Leviathan](Frostwrought-Leviathan-(Tensura-Mysticism)) |
-| [Frostwrought Leviathan](Frostwrought-Leviathan-(Tensura-Mysticism)) | Hard | Default |  |
-| [General](General-(Tensura-Mysticism)) | Hard | Majin | [Staff Officer](Staff-Officer-(Tensura-Mysticism)) |
-| [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) |
-| [Greater Angel](Greater-Angel-(Tensura-Mysticism)) | Easy | Holy | [Arch Angel](Arch-Angel-(Tensura-Mysticism)) |
-| [Greater Doll](Greater-Doll-(Tensura-Mysticism)) | Easy | Majin | [Arch Doll](Arch-Doll-(Tensura-Mysticism)) |
-| [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)) | Hard | Default | [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)), [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) |
-| [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)) | Easy | Majin | [Arch Fallen](Arch-Fallen-(Tensura-Mysticism)) |
-| [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)) | Hard | Default | [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)), [Rimefang Drake](Rimefang-Drake-(Tensura-Mysticism)) |
-| [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) | Hard | Default | [Scorchtail Salamander](Scorchtail-Salamander-(Tensura-Mysticism)), [Sunfire Lindwurm](Sunfire-Lindwurm-(Tensura-Mysticism)) |
-| [Green Fang](Green-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)) |
-| [Guitar Wolf](Guitar-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)) |
-| [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)) | Easy | Majin | [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)) |
-| [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Hardshell Ant Savant](Hardshell-Ant-Savant-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |
-| [Hardshell Ant Savant](Hardshell-Ant-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) |
-| [Heavenly Restriction](Heavenly-Restriction-(Tensura-Mysticism)) | Hard | Default |  |
-| [Insect](Insect-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Lesser Angel](Lesser-Angel-(Tensura-Mysticism)) | Easy | Holy | [Greater Angel](Greater-Angel-(Tensura-Mysticism)) |
-| [Lesser Elemental](Lesser-Elemental-(Tensura-Mysticism)) | Hard | Default | [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)) |
-| [Lesser Fallen](Lesser-Fallen-(Tensura-Mysticism)) | Easy | Majin | [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)) |
-| [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)) | Hard | Default | [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)) |
-| [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)) | Hard | Default | [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) |
-| [Light Fang](Light-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)) |
-| [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) | Extreme | Majin | [Dissonance Deity](Dissonance-Deity-(Tensura-Mysticism)) |
-| [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) |
-| [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)) | Easy | Majin | [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)) |
-| [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Lixivant Mantis Savant](Lixivant-Mantis-Savant-(Tensura-Mysticism)), [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) |
-| [Lixivant Mantis Savant](Lixivant-Mantis-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) |
-| [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)) | Easy | Majin | [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)) |
-| [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Loxodrome Scorpion Savant](Loxodrome-Scorpion-Savant-(Tensura-Mysticism)), [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) |
-| [Loxodrome Scorpion Savant](Loxodrome-Scorpion-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) |
-| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Magma Worm](Magma-Worm-(Tensura-Mysticism)) | Extreme | Majin | [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) |
-| [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) | Hard | Majin | [Divine Majin Elemental](Divine-Majin-Elemental-(Tensura-Mysticism)) |
-| [Mantis](Mantis-(Tensura-Mysticism)) | Easy | Majin | [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)), [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)) |
-| [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)) | Hard | Default | [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)) |
-| [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)) | Extreme | Majin | [Magma Worm](Magma-Worm-(Tensura-Mysticism)) |
-| [Molten Spirit Wolf](Molten-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Mystic Angel](Mystic-Angel-(Tensura-Mysticism)) | Hard | Chaos |  |
-| [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism)) | Easy | Majin | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)) |
-| [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)) | Easy | Majin | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) |
-| [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)) | Easy | Majin | [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)) | Easy | Majin | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)) | Easy | Majin | [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)) | Easy | Majin | [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)) | Easy | Majin | [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Overloading Worm](Overloading-Worm-(Tensura-Mysticism)) | Extreme | Majin | [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) |
-| [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) |
-| [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Phantom](Phantom-(Tensura-Mysticism)) | Hard | Majin | [Field Officer](Field-Officer-(Tensura-Mysticism)) |
-| [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) |
-| [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)) | Easy | Majin | [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)) |
-| [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Preying Mantis Savant](Preying-Mantis-Savant-(Tensura-Mysticism)), [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) |
-| [Preying Mantis Savant](Preying-Mantis-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) |
-| [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)) | Easy | Majin | [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) |
-| [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) |
-| [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) |
-| [Purple Fang](Purple-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)) |
-| [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)) | Easy | Majin | [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)) |
-| [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Queen Wasp Savant](Queen-Wasp-Savant-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |
-| [Queen Wasp Savant](Queen-Wasp-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) |
-| [Reaper Aberration](Reaper-Aberration-(Tensura-Mysticism)) | Extreme | Majin |  |
-| [Red Fang](Red-Fang-(Tensura-Mysticism)) | Easy | Majin | [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)) |
-| [Remnant](Remnant-(Tensura-Mysticism)) | Intermediate | Majin | [Empty](Empty-(Tensura-Mysticism)), [Whole](Whole-(Tensura-Mysticism)) |
-| [Restricted Human](Restricted-Human-(Tensura-Mysticism)) | Hard | Default | [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)) |
-| [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)) | Hard | Default | [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) |
-| [Revenant](Revenant-(Tensura-Mysticism)) | Intermediate | Majin | [Divine Inferius](Divine-Inferius-(Tensura-Mysticism)) |
-| [Rimeblight Hydra](Rimeblight-Hydra-(Tensura-Mysticism)) | Hard | Majin |  |
-| [Rimefang Drake](Rimefang-Drake-(Tensura-Mysticism)) | Hard | Majin | [Rimeblight Hydra](Rimeblight-Hydra-(Tensura-Mysticism)) |
-| [Scorch Wolf](Scorch-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)) |
-| [Scorchtail Salamander](Scorchtail-Salamander-(Tensura-Mysticism)) | Hard | Majin | [Scorchtalon Wyvern](Scorchtalon-Wyvern-(Tensura-Mysticism)) |
-| [Scorchtalon Wyvern](Scorchtalon-Wyvern-(Tensura-Mysticism)) | Hard | Majin |  |
-| [Scorpion](Scorpion-(Tensura-Mysticism)) | Easy | Majin | [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)), [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)) |
-| [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)) | Extreme | Majin | [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)), [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)), [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)) |
-| [Seraph](Seraph-(Tensura-Mysticism)) | Easy | Holy |  |
-| [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)) | Easy | Majin | [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)) |
-| [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Singularity Scorpion Savant](Singularity-Scorpion-Savant-(Tensura-Mysticism)), [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) |
-| [Singularity Scorpion Savant](Singularity-Scorpion-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) |
-| [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) | Extreme | Majin | [Reaper Aberration](Reaper-Aberration-(Tensura-Mysticism)) |
-| [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)) | Extreme | Majin | [Warden](Warden-(Tensura-Mysticism)) |
-| [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) |
-| [Staff Officer](Staff-Officer-(Tensura-Mysticism)) | Hard | Chaos | [Mystic Angel](Mystic-Angel-(Tensura-Mysticism)) |
-| [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)) | Easy | Majin | [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)) |
-| [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Stag Beetle Savant](Stag-Beetle-Savant-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |
-| [Stag Beetle Savant](Stag-Beetle-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) |
-| [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) |
-| [Star Wolf](Star-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)) |
-| [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) |
-| [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Sundeity Loong](Sundeity-Loong-(Tensura-Mysticism)) | Hard | Default |  |
-| [Sunfire Lindwurm](Sunfire-Lindwurm-(Tensura-Mysticism)) | Hard | Default | [Sundeity Loong](Sundeity-Loong-(Tensura-Mysticism)) |
-| [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) |
-| [Tengu](Tengu-(Tensura-Mysticism)) | Easy | Holy | [Tengu Saint](Tengu-Saint-(Tensura-Mysticism)) |
-| [Tengu Saint](Tengu-Saint-(Tensura-Mysticism)) | Easy | Holy | [Divine Tengu](Divine-Tengu-(Tensura-Mysticism)) |
-| [True Dragonoid](True-Dragonoid-(Tensura-Mysticism)) | Easy | Majin |  |
-| [Violence Deity](Violence-Deity-(Tensura-Mysticism)) | Extreme | Majin |  |
-| [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) | Easy | Majin | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) |
-| [Warden](Warden-(Tensura-Mysticism)) | Extreme | Majin | [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) |
-| [Wasp](Wasp-(Tensura-Mysticism)) | Easy | Majin | [Army Wasp](Army-Wasp-(Tensura-Mysticism)), [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)) |
-| [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) |
-| [Whole](Whole-(Tensura-Mysticism)) | Intermediate | Holy | [Ascended](Ascended-(Tensura-Mysticism)) |
-| [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)) | Easy | Majin | [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) |
-| [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)) | Easy | Majin | [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)) |
-| [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)) | Easy | Majin | [Yellow Centipede Savant](Yellow-Centipede-Savant-(Tensura-Mysticism)), [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) |
-| [Yellow Centipede Savant](Yellow-Centipede-Savant-(Tensura-Mysticism)) | Easy | Majin | [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) |
+- **Starting:** the first race of its evolution line. Nothing evolves into it, so you get it by reincarnating into it or through a special item, skill or event.
+- **In-between:** reached by evolving, and can evolve further.
+- **Final:** the last step of its line. It does not evolve any further.
+
+Races that link to other mods' races (for example an addon race that evolves from a Tensura race) are placed using the whole pack's evolution trees.
+
+Jump to: [Starting races (12)](#starting-races) &middot; [In-between races (142)](#in-between-races) &middot; [Final evolutions (32)](#final-evolutions)
+
+## Starting races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Attuned Wyrm](Attuned-Wyrm-(Tensura-Mysticism)) | Starting | Hard | Default |  | [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)), [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)), [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) |
+| [Direwolf](Direwolf-(Tensura-Mysticism)) | Starting | Easy | Majin |  | [Black Fang](Black-Fang-(Tensura-Mysticism)), [Blue Fang](Blue-Fang-(Tensura-Mysticism)), [Brown Fang](Brown-Fang-(Tensura-Mysticism)), [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)), [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)), [Green Fang](Green-Fang-(Tensura-Mysticism)) and 7 more |
+| [Dragonoid](Dragonoid-(Tensura-Mysticism)) | Starting | Easy | Majin |  | [True Dragonoid](True-Dragonoid-(Tensura-Mysticism)) |
+| [Fallen Lesser Angel](Fallen-Lesser-Angel-(Tensura-Mysticism)) | Starting | Easy | Majin |  | [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)), [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) |
+| [Forgotten](Forgotten-(Tensura-Mysticism)) | Starting | Intermediate | Majin |  | [Remnant](Remnant-(Tensura-Mysticism)), [Revenant](Revenant-(Tensura-Mysticism)) |
+| [Insect](Insect-(Tensura-Mysticism)) | Starting | Easy | Majin |  | [Ant](Ant-(Tensura-Mysticism)), [Beetle](Beetle-(Tensura-Mysticism)), [Centipede](Centipede-(Tensura-Mysticism)), [Mantis](Mantis-(Tensura-Mysticism)), [Scorpion](Scorpion-(Tensura-Mysticism)), [Wasp](Wasp-(Tensura-Mysticism)) and 1 more |
+| [Lesser Angel](Lesser-Angel-(Tensura-Mysticism)) | Starting | Easy | Holy |  | [Greater Angel](Greater-Angel-(Tensura-Mysticism)), [Cherub](Cherub-(Tensura-Mysticism)) |
+| [Lesser Elemental](Lesser-Elemental-(Tensura-Mysticism)) | Starting | Hard | Default |  | [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)), [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) |
+| [Lesser Fallen](Lesser-Fallen-(Tensura-Mysticism)) | Starting | Easy | Majin |  | [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)), [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) |
+| [Phantom](Phantom-(Tensura-Mysticism)) | Starting | Hard | Majin |  | [Field Officer](Field-Officer-(Tensura-Mysticism)), [Staff Officer](Staff-Officer-(Tensura-Mysticism)) |
+| [Restricted Human](Restricted-Human-(Tensura-Mysticism)) | Starting | Hard | Default |  | [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)), [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) |
+| [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)) | Starting | Extreme | Majin |  | [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)), [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)), [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)), [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) |
+
+## In-between races
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Guitar Wolf](Guitar-Wolf-(Tensura-Mysticism)), [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) | [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Ant](Ant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Fire Ant](Fire-Ant-(Tensura-Mysticism)), [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |
+| [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Light Fang](Light-Fang-(Tensura-Mysticism)), [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)) |
+| [Arch Angel](Arch-Angel-(Tensura-Mysticism)) | In-between | Easy | Holy | [Greater Angel](Greater-Angel-(Tensura-Mysticism)) | [Cherub](Cherub-(Tensura-Mysticism)), [Tengu](Tengu-(Tensura-Mysticism)) |
+| [Arch Doll](Arch-Doll-(Tensura-Mysticism)) | In-between | Easy | Majin | [Greater Doll](Greater-Doll-(Tensura-Mysticism)) | [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)), [Chaos Doll](Chaos-Doll-(Tensura-Mysticism)) |
+| [Arch Fallen](Arch-Fallen-(Tensura-Mysticism)) | In-between | Easy | Majin | [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)) | [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) |
+| [Army Wasp](Army-Wasp-(Tensura-Mysticism)) | In-between | Easy | Majin | [Wasp](Wasp-(Tensura-Mysticism)) | [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |
+| [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Army Wasp](Army-Wasp-(Tensura-Mysticism)) | [Army Wasp Savant](Army-Wasp-Savant-(Tensura-Mysticism)), [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |
+| [Army Wasp Savant](Army-Wasp-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) | [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) |
+| [Ascended](Ascended-(Tensura-Mysticism)) | In-between | Intermediate | Holy | [Whole](Whole-(Tensura-Mysticism)) | [Divine Excelsius](Divine-Excelsius-(Tensura-Mysticism)) |
+| [Beetle](Beetle-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)), [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)), [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)) |
+| [Black Fang](Black-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)), [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) | [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)) |
+| [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Scorch Wolf](Scorch-Wolf-(Tensura-Mysticism)), [Molten Spirit Wolf](Molten-Spirit-Wolf-(Tensura-Mysticism)) | [Molten Spirit Wolf](Molten-Spirit-Wolf-(Tensura-Mysticism)), [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)) | In-between | Easy | Majin | [Centipede](Centipede-(Tensura-Mysticism)) | [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)), [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) |
+| [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)) | [Blue Centipede Savant](Blue-Centipede-Savant-(Tensura-Mysticism)), [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) |
+| [Blue Centipede Savant](Blue-Centipede-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) |
+| [Blue Fang](Blue-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) |
+| [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) | In-between | Hard | Default | [Restricted Human](Restricted-Human-(Tensura-Mysticism)), [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)) | [Heavenly Restriction](Heavenly-Restriction-(Tensura-Mysticism)) |
+| [Brown Fang](Brown-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)), [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Centipede](Centipede-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)), [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)), [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)), [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) |
+| [Chaos Doll](Chaos-Doll-(Tensura-Mysticism)) | In-between | Easy | Majin | [Arch Doll](Arch-Doll-(Tensura-Mysticism)) | [Chaos Metalloid](Chaos-Metalloid-(Tensura-Mysticism)) |
+| [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)) | [Overloading Worm](Overloading-Worm-(Tensura-Mysticism)), [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) |
+| [Cherub](Cherub-(Tensura-Mysticism)) | In-between | Easy | Holy | [Lesser Angel](Lesser-Angel-(Tensura-Mysticism)), [Greater Angel](Greater-Angel-(Tensura-Mysticism)), [Arch Angel](Arch-Angel-(Tensura-Mysticism)) | [Seraph](Seraph-(Tensura-Mysticism)), [Divine Tengu](Divine-Tengu-(Tensura-Mysticism)) |
+| [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)), [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)) | [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) |
+| [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)) | In-between | Easy | Majin | [Greater Doll](Greater-Doll-(Tensura-Mysticism)), [Arch Doll](Arch-Doll-(Tensura-Mysticism)) | [Devil Doll](Devil-Doll-(Tensura-Mysticism)) |
+| [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)), [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2), [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)), [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)), [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) and 6 more | [Black Fang](Black-Fang-(Tensura-Mysticism)) |
+| [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)) | In-between | Easy | Majin | [Beetle](Beetle-(Tensura-Mysticism)) | [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |
+| [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)) | [Drone Beetle Savant](Drone-Beetle-Savant-(Tensura-Mysticism)), [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |
+| [Drone Beetle Savant](Drone-Beetle-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) | [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) |
+| [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Ant](Ant-(Tensura-Mysticism)), [Fire Ant](Fire-Ant-(Tensura-Mysticism)), [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)), [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)) | [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) |
+| [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) | In-between | Hard | Default | [Lesser Elemental](Lesser-Elemental-(Tensura-Mysticism)), [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)), [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)), [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) | [Divine Elemental](Divine-Elemental-(Tensura-Mysticism)) |
+| [Empty](Empty-(Tensura-Mysticism)) | In-between | Intermediate | Majin | [Remnant](Remnant-(Tensura-Mysticism)) | [Revenant](Revenant-(Tensura-Mysticism)) |
+| [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)), [Magma Worm](Magma-Worm-(Tensura-Mysticism)) | [Violence Deity](Violence-Deity-(Tensura-Mysticism)) |
+| [Fallen Arch Angel](Fallen-Arch-Angel-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)) | [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) |
+| [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fallen Lesser Angel](Fallen-Lesser-Angel-(Tensura-Mysticism)) | [Fallen Arch Angel](Fallen-Arch-Angel-(Tensura-Mysticism)), [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) |
+| [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) | In-between | Easy | Majin | [Lesser Fallen](Lesser-Fallen-(Tensura-Mysticism)), [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)), [Arch Fallen](Arch-Fallen-(Tensura-Mysticism)) | [Fallen](Fallen-(Tensura-Mysticism)) |
+| [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fallen Lesser Angel](Fallen-Lesser-Angel-(Tensura-Mysticism)), [Fallen Greater Angel](Fallen-Greater-Angel-(Tensura-Mysticism)), [Fallen Arch Angel](Fallen-Arch-Angel-(Tensura-Mysticism)) | [Fallen ReaperAberration](Fallen-ReaperAberration-(Tensura-Mysticism)) |
+| [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)), [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)), [Drone Beetle](Drone-Beetle-(Tensura-Mysticism)), [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) | [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) |
+| [Field Officer](Field-Officer-(Tensura-Mysticism)) | In-between | Hard | Majin | [Phantom](Phantom-(Tensura-Mysticism)) | [General](General-(Tensura-Mysticism)), [Staff Officer](Staff-Officer-(Tensura-Mysticism)) |
+| [Fire Ant](Fire-Ant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Ant](Ant-(Tensura-Mysticism)) | [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |
+| [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fire Ant](Fire-Ant-(Tensura-Mysticism)) | [Fire Ant Savant](Fire-Ant-Savant-(Tensura-Mysticism)), [Flame Soul Insect](Flame-Soul-Insect-(Tensura-Mysticism)) |
+| [Fire Ant Savant](Fire-Ant-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)) | [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) |
+| [Flame Soul Insect](Flame-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Fire Ant Insectar](Fire-Ant-Insectar-(Tensura-Mysticism)) | [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) |
+| [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)), [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) | In-between | Hard | Default | [Attuned Wyrm](Attuned-Wyrm-(Tensura-Mysticism)), [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)), [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)), [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)), [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) | [Frostwrought Leviathan](Frostwrought-Leviathan-(Tensura-Mysticism)) |
+| [General](General-(Tensura-Mysticism)) | In-between | Hard | Majin | [Field Officer](Field-Officer-(Tensura-Mysticism)) | [Staff Officer](Staff-Officer-(Tensura-Mysticism)) |
+| [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)), [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)) |
+| [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)), [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)) | [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) |
+| [Greater Angel](Greater-Angel-(Tensura-Mysticism)) | In-between | Easy | Holy | [Lesser Angel](Lesser-Angel-(Tensura-Mysticism)) | [Arch Angel](Arch-Angel-(Tensura-Mysticism)), [Cherub](Cherub-(Tensura-Mysticism)), [Tengu](Tengu-(Tensura-Mysticism)) |
+| [Greater Doll](Greater-Doll-(Tensura-Mysticism)) | In-between | Easy | Majin | [Greater Daemon](Greater-Daemon-(Tensura-Reincarnated-race)) | [Arch Doll](Arch-Doll-(Tensura-Mysticism)), [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)) |
+| [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)) | In-between | Hard | Default | [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)) | [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)), [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) |
+| [Greater Fallen](Greater-Fallen-(Tensura-Mysticism)) | In-between | Easy | Majin | [Lesser Fallen](Lesser-Fallen-(Tensura-Mysticism)) | [Arch Fallen](Arch-Fallen-(Tensura-Mysticism)), [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) |
+| [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)) | In-between | Hard | Default | [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)) | [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)), [Rimefang Drake](Rimefang-Drake-(Tensura-Mysticism)) |
+| [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) | In-between | Hard | Default | [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)) | [Scorchtail Salamander](Scorchtail-Salamander-(Tensura-Mysticism)), [Sunfire Lindwurm](Sunfire-Lindwurm-(Tensura-Mysticism)), [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) |
+| [Green Fang](Green-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Guitar Wolf](Guitar-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)), [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Ant](Ant-(Tensura-Mysticism)) | [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |
+| [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Hardshell Ant](Hardshell-Ant-(Tensura-Mysticism)) | [Hardshell Ant Savant](Hardshell-Ant-Savant-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |
+| [Hardshell Ant Savant](Hardshell-Ant-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Hardshell Ant Insectar](Hardshell-Ant-Insectar-(Tensura-Mysticism)) | [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) |
+| [Heavenly Restriction](Heavenly-Restriction-(Tensura-Mysticism)) | In-between | Hard | Default | [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) | [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)) |
+| [Lesser Glacier Wyrm](Lesser-Glacier-Wyrm-(Tensura-Mysticism)) | In-between | Hard | Default | [Attuned Wyrm](Attuned-Wyrm-(Tensura-Mysticism)) | [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)), [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) |
+| [Lesser Pyre Wyrm](Lesser-Pyre-Wyrm-(Tensura-Mysticism)) | In-between | Hard | Default | [Attuned Wyrm](Attuned-Wyrm-(Tensura-Mysticism)) | [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)), [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) |
+| [Light Fang](Light-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)), [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)), [Overloading Worm](Overloading-Worm-(Tensura-Mysticism)) | [Dissonance Deity](Dissonance-Deity-(Tensura-Mysticism)) |
+| [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Beetle](Beetle-(Tensura-Mysticism)), [Drone Beetle Insectar](Drone-Beetle-Insectar-(Tensura-Mysticism)) | [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) |
+| [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)) | In-between | Easy | Majin | [Mantis](Mantis-(Tensura-Mysticism)) | [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)), [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) |
+| [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)) | [Lixivant Mantis Savant](Lixivant-Mantis-Savant-(Tensura-Mysticism)), [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) |
+| [Lixivant Mantis Savant](Lixivant-Mantis-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Lixivant Mantis Insectar](Lixivant-Mantis-Insectar-(Tensura-Mysticism)) | [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) |
+| [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)) | In-between | Easy | Majin | [Scorpion](Scorpion-(Tensura-Mysticism)) | [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)), [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) |
+| [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)) | [Loxodrome Scorpion Savant](Loxodrome-Scorpion-Savant-(Tensura-Mysticism)), [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) |
+| [Loxodrome Scorpion Savant](Loxodrome-Scorpion-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)) | [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) |
+| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)), [Black Fang](Black-Fang-(Tensura-Mysticism)), [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Black Fang](Black-Fang-(Tensura-Mysticism)) |
+| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) | In-between | Easy | Majin | [Blue Fang](Blue-Fang-(Tensura-Mysticism)), [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)) |
+| [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Green Fang](Green-Fang-(Tensura-Mysticism)), [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)) |
+| [Magma Worm](Magma-Worm-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)) | [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) |
+| [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) | In-between | Hard | Majin | [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)) | [Divine Majin Elemental](Divine-Majin-Elemental-(Tensura-Mysticism)), [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) |
+| [Mantis](Mantis-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)), [Lixivant Mantis](Lixivant-Mantis-(Tensura-Mysticism)), [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) |
+| [Medium Elemental](Medium-Elemental-(Tensura-Mysticism)) | In-between | Hard | Default | [Lesser Elemental](Lesser-Elemental-(Tensura-Mysticism)) | [Greater Elemental](Greater-Elemental-(Tensura-Mysticism)), [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) |
+| [Molten Perforator](Molten-Perforator-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)) | [Magma Worm](Magma-Worm-(Tensura-Mysticism)), [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) |
+| [Molten Spirit Wolf](Molten-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)) |
+| [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Brown Fang](Brown-Fang-(Tensura-Mysticism)), [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)) |
+| [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Black Fang](Black-Fang-(Tensura-Mysticism)) | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)) |
+| [Mystical Black Fang](Mystical-Black-Fang-(Tensura-Mysticism-race)) | In-between | Easy | Majin | [Blue Fang](Blue-Fang-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism-race)-2) |
+| [Mystical Brown Fang](Mystical-Brown-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Brown Fang](Brown-Fang-(Tensura-Mysticism)), [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) | [Mountain Spirit Wolf](Mountain-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)), [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) | [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Mystical Green Fang](Mystical-Green-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Green Fang](Green-Fang-(Tensura-Mysticism)), [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) | [Magic Spirit Wolf](Magic-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Mystical Light Fang](Mystical-Light-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Light Fang](Light-Fang-(Tensura-Mysticism)), [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) | [Antumbra Spirit Wolf](Antumbra-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Purple Fang](Purple-Fang-(Tensura-Mysticism)), [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) | [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Red Fang](Red-Fang-(Tensura-Mysticism)), [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) | [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Nivalis Frost Wolf](Nivalis-Frost-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Frost Wolf](Frost-Wolf-(Tensura-Mysticism)), [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) | [Glacier Spirit Wolf](Glacier-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Overloading Worm](Overloading-Worm-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Charged Perforator](Charged-Perforator-(Tensura-Mysticism)) | [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) |
+| [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Centipede](Centipede-(Tensura-Mysticism)), [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)), [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) |
+| [Penumbra Spirit Wolf](Penumbra-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Darkness Fang](Darkness-Fang-(Tensura-Mysticism)), [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Darkness Fang](Mystical-Darkness-Fang-(Tensura-Mysticism)) |
+| [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Purple Fang](Purple-Fang-(Tensura-Mysticism)), [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)) |
+| [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Scorpion](Scorpion-(Tensura-Mysticism)), [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)), [Loxodrome Scorpion Insectar](Loxodrome-Scorpion-Insectar-(Tensura-Mysticism)) | [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) |
+| [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)) | In-between | Easy | Majin | [Mantis](Mantis-(Tensura-Mysticism)) | [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)), [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) |
+| [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)) | [Preying Mantis Savant](Preying-Mantis-Savant-(Tensura-Mysticism)), [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) |
+| [Preying Mantis Savant](Preying-Mantis-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)) | [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) |
+| [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)) | In-between | Easy | Majin | [Centipede](Centipede-(Tensura-Mysticism)), [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) | [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) |
+| [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)) | [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)), [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) |
+| [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) |
+| [Purple Fang](Purple-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Purple Fang](Mystical-Purple-Fang-(Tensura-Mysticism)), [Planet Spirit Wolf](Planet-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)) | In-between | Easy | Majin | [Wasp](Wasp-(Tensura-Mysticism)) | [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |
+| [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)) | [Queen Wasp Savant](Queen-Wasp-Savant-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |
+| [Queen Wasp Savant](Queen-Wasp-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)) | [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) |
+| [Red Fang](Red-Fang-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)), [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Remnant](Remnant-(Tensura-Mysticism)) | In-between | Intermediate | Majin | [Forgotten](Forgotten-(Tensura-Mysticism)) | [Empty](Empty-(Tensura-Mysticism)), [Whole](Whole-(Tensura-Mysticism)), [Revenant](Revenant-(Tensura-Mysticism)) |
+| [Restricted Saint](Restricted-Saint-(Tensura-Mysticism)) | In-between | Hard | Default | [Restricted Human](Restricted-Human-(Tensura-Mysticism)), [Heavenly Restriction](Heavenly-Restriction-(Tensura-Mysticism)) | [Bound Enlightenment](Bound-Enlightenment-(Tensura-Mysticism)) |
+| [Revenant](Revenant-(Tensura-Mysticism)) | In-between | Intermediate | Majin | [Forgotten](Forgotten-(Tensura-Mysticism)), [Remnant](Remnant-(Tensura-Mysticism)), [Empty](Empty-(Tensura-Mysticism)) | [Divine Inferius](Divine-Inferius-(Tensura-Mysticism)) |
+| [Rimefang Drake](Rimefang-Drake-(Tensura-Mysticism)) | In-between | Hard | Majin | [Greater Glacier Wyrm](Greater-Glacier-Wyrm-(Tensura-Mysticism)) | [Rimeblight Hydra](Rimeblight-Hydra-(Tensura-Mysticism)) |
+| [Scorch Wolf](Scorch-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)), [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Scorchtail Salamander](Scorchtail-Salamander-(Tensura-Mysticism)) | In-between | Hard | Majin | [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) | [Scorchtalon Wyvern](Scorchtalon-Wyvern-(Tensura-Mysticism)) |
+| [Scorpion](Scorpion-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Loxodrome Scorpion](Loxodrome-Scorpion-(Tensura-Mysticism)), [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)), [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) |
+| [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)) | In-between | Easy | Majin | [Scorpion](Scorpion-(Tensura-Mysticism)) | [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)), [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) |
+| [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Singularity Scorpion](Singularity-Scorpion-(Tensura-Mysticism)) | [Singularity Scorpion Savant](Singularity-Scorpion-Savant-(Tensura-Mysticism)), [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) |
+| [Singularity Scorpion Savant](Singularity-Scorpion-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Singularity Scorpion Insectar](Singularity-Scorpion-Insectar-(Tensura-Mysticism)) | [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) |
+| [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)), [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)), [Warden](Warden-(Tensura-Mysticism)) | [Reaper Aberration](Reaper-Aberration-(Tensura-Mysticism)), [Warden](Warden-(Tensura-Mysticism)) |
+| [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Sculk Worm](Sculk-Worm-(Tensura-Mysticism)) | [Warden](Warden-(Tensura-Mysticism)), [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) |
+| [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Purple Centipede](Purple-Centipede-(Tensura-Mysticism)), [Purple Centipede Insectar](Purple-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) |
+| [Staff Officer](Staff-Officer-(Tensura-Mysticism)) | In-between | Hard | Chaos | [Phantom](Phantom-(Tensura-Mysticism)), [Field Officer](Field-Officer-(Tensura-Mysticism)), [General](General-(Tensura-Mysticism)) | [Mystic Angel](Mystic-Angel-(Tensura-Mysticism)) |
+| [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)) | In-between | Easy | Majin | [Beetle](Beetle-(Tensura-Mysticism)) | [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |
+| [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Stag Beetle](Stag-Beetle-(Tensura-Mysticism)) | [Stag Beetle Savant](Stag-Beetle-Savant-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |
+| [Stag Beetle Savant](Stag-Beetle-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Stag Beetle Insectar](Stag-Beetle-Insectar-(Tensura-Mysticism)) | [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) |
+| [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)), [Queen Wasp Insectar](Queen-Wasp-Insectar-(Tensura-Mysticism)), [Army Wasp](Army-Wasp-(Tensura-Mysticism)), [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) | [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) |
+| [Star Wolf](Star-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Direwolf](Direwolf-(Tensura-Mysticism)) | [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)), [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Mantis](Mantis-(Tensura-Mysticism)), [Preying Mantis](Preying-Mantis-(Tensura-Mysticism)), [Preying Mantis Insectar](Preying-Mantis-Insectar-(Tensura-Mysticism)) | [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) |
+| [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Scorch Wolf](Scorch-Wolf-(Tensura-Mysticism)), [Blazing Scorch Wolf](Blazing-Scorch-Wolf-(Tensura-Mysticism)), [Star Wolf](Star-Wolf-(Tensura-Mysticism)), [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)) |
+| [String Spirit Wolf](String-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Guitar Wolf](Guitar-Wolf-(Tensura-Mysticism)), [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Amped Guitar Wolf](Amped-Guitar-Wolf-(Tensura-Mysticism)) |
+| [Sunfire Lindwurm](Sunfire-Lindwurm-(Tensura-Mysticism)) | In-between | Hard | Default | [Greater Pyre Wyrm](Greater-Pyre-Wyrm-(Tensura-Mysticism)) | [Sundeity Loong](Sundeity-Loong-(Tensura-Mysticism)) |
+| [Tempest Star Wolf](Tempest-Star-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Star Wolf](Star-Wolf-(Tensura-Mysticism)), [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) | [Storm Spirit Wolf](Storm-Spirit-Wolf-(Tensura-Mysticism)) |
+| [Tengu](Tengu-(Tensura-Mysticism)) | In-between | Easy | Holy | [Greater Angel](Greater-Angel-(Tensura-Mysticism)), [Arch Angel](Arch-Angel-(Tensura-Mysticism)) | [Tengu Saint](Tengu-Saint-(Tensura-Mysticism)) |
+| [Tengu Saint](Tengu-Saint-(Tensura-Mysticism)) | In-between | Easy | Holy | [Tengu](Tengu-(Tensura-Mysticism)) | [Divine Tengu](Divine-Tengu-(Tensura-Mysticism)) |
+| [Volcanic Spirit Wolf](Volcanic-Spirit-Wolf-(Tensura-Mysticism)) | In-between | Easy | Majin | [Red Fang](Red-Fang-(Tensura-Mysticism)), [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)) | [Divine Wolf](Divine-Wolf-(Tensura-Mysticism)), [Mystical Red Fang](Mystical-Red-Fang-(Tensura-Mysticism)) |
+| [Warden](Warden-(Tensura-Mysticism)) | In-between | Extreme | Majin | [Soul Shrieker](Soul-Shrieker-(Tensura-Mysticism)), [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) | [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) |
+| [Wasp](Wasp-(Tensura-Mysticism)) | In-between | Easy | Majin | [Insect](Insect-(Tensura-Mysticism)) | [Army Wasp](Army-Wasp-(Tensura-Mysticism)), [Queen Wasp](Queen-Wasp-(Tensura-Mysticism)), [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)) |
+| [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Blue Centipede](Blue-Centipede-(Tensura-Mysticism)), [Blue Centipede Insectar](Blue-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) |
+| [Whole](Whole-(Tensura-Mysticism)) | In-between | Intermediate | Holy | [Remnant](Remnant-(Tensura-Mysticism)) | [Ascended](Ascended-(Tensura-Mysticism)) |
+| [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)) | In-between | Easy | Majin | [Wasp](Wasp-(Tensura-Mysticism)), [Army Wasp Insectar](Army-Wasp-Insectar-(Tensura-Mysticism)) | [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) |
+| [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)) | In-between | Easy | Majin | [Centipede](Centipede-(Tensura-Mysticism)), [Insect](Insect-(Tensura-Mysticism)) | [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)), [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) |
+| [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)) | In-between | Easy | Majin | [Yellow Centipede](Yellow-Centipede-(Tensura-Mysticism)) | [Yellow Centipede Savant](Yellow-Centipede-Savant-(Tensura-Mysticism)), [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) |
+| [Yellow Centipede Savant](Yellow-Centipede-Savant-(Tensura-Mysticism)) | In-between | Easy | Majin | [Yellow Centipede Insectar](Yellow-Centipede-Insectar-(Tensura-Mysticism)) | [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) |
+
+## Final evolutions
+
+| Race | Stage | Difficulty | Alignment | Evolves from | Evolves into |
+|---|---|---|---|---|---|
+| [Chaos Metalloid](Chaos-Metalloid-(Tensura-Mysticism)) | Final | Easy | Majin | [Chaos Doll](Chaos-Doll-(Tensura-Mysticism)) |  |
+| [Devil Doll](Devil-Doll-(Tensura-Mysticism)) | Final | Easy | Majin | [Daemon Doll](Daemon-Doll-(Tensura-Mysticism)) |  |
+| [Dissonance Deity](Dissonance-Deity-(Tensura-Mysticism)) | Final | Extreme | Majin | [Lightning Aberration](Lightning-Aberration-(Tensura-Mysticism)) |  |
+| [Divine Army Wasp](Divine-Army-Wasp-(Tensura-Mysticism)) | Final | Easy | Majin | [Army Wasp Savant](Army-Wasp-Savant-(Tensura-Mysticism)), [Wind Soul Insect](Wind-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Blue Centipede](Divine-Blue-Centipede-(Tensura-Mysticism)) | Final | Easy | Majin | [Blue Centipede Savant](Blue-Centipede-Savant-(Tensura-Mysticism)), [Water Soul Insect](Water-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Drone Beetle](Divine-Drone-Beetle-(Tensura-Mysticism)) | Final | Easy | Majin | [Drone Beetle Savant](Drone-Beetle-Savant-(Tensura-Mysticism)), [Lightning Soul Insect](Lightning-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Elemental](Divine-Elemental-(Tensura-Mysticism)) | Final | Hard | Default | [Elemental Lord](Elemental-Lord-(Tensura-Mysticism)) |  |
+| [Divine Excelsius](Divine-Excelsius-(Tensura-Mysticism)) | Final | Intermediate | Holy | [Ascended](Ascended-(Tensura-Mysticism)) |  |
+| [Divine Fire Ant](Divine-Fire-Ant-(Tensura-Mysticism)) | Final | Easy | Majin | [Fire Ant Savant](Fire-Ant-Savant-(Tensura-Mysticism)), [Flame Soul Insect](Flame-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Hardshell Ant](Divine-Hardshell-Ant-(Tensura-Mysticism)) | Final | Easy | Majin | [Hardshell Ant Savant](Hardshell-Ant-Savant-(Tensura-Mysticism)), [Earth Soul Insect](Earth-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Inferius](Divine-Inferius-(Tensura-Mysticism)) | Final | Intermediate | Majin | [Revenant](Revenant-(Tensura-Mysticism)) |  |
+| [Divine Lixivant Mantis](Divine-Lixivant-Mantis-(Tensura-Mysticism)) | Final | Easy | Majin | [Lixivant Mantis Savant](Lixivant-Mantis-Savant-(Tensura-Mysticism)), [Corrosion Soul Insect](Corrosion-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Loxodrome Scorpion](Divine-Loxodrome-Scorpion-(Tensura-Mysticism)) | Final | Easy | Majin | [Loxodrome Scorpion Savant](Loxodrome-Scorpion-Savant-(Tensura-Mysticism)), [Poison Soul Insect](Poison-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Majin Elemental](Divine-Majin-Elemental-(Tensura-Mysticism)) | Final | Hard | Majin | [Majin Elemental Lord](Majin-Elemental-Lord-(Tensura-Mysticism)) |  |
+| [Divine Preying Mantis](Divine-Preying-Mantis-(Tensura-Mysticism)) | Final | Easy | Majin | [Preying Mantis Savant](Preying-Mantis-Savant-(Tensura-Mysticism)), [Steel Soul Insect](Steel-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Purple Centipede](Divine-Purple-Centipede-(Tensura-Mysticism)) | Final | Easy | Majin | [Purple Centipede Savant](Purple-Centipede-Savant-(Tensura-Mysticism)), [Spatial Soul Insect](Spatial-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Queen Wasp](Divine-Queen-Wasp-(Tensura-Mysticism)) | Final | Easy | Majin | [Queen Wasp Savant](Queen-Wasp-Savant-(Tensura-Mysticism)), [Star Soul Insect](Star-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Singularity Scorpion](Divine-Singularity-Scorpion-(Tensura-Mysticism)) | Final | Easy | Majin | [Singularity Scorpion Savant](Singularity-Scorpion-Savant-(Tensura-Mysticism)), [Gravity Soul Insect](Gravity-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Stag Beetle](Divine-Stag-Beetle-(Tensura-Mysticism)) | Final | Easy | Majin | [Stag Beetle Savant](Stag-Beetle-Savant-(Tensura-Mysticism)), [Fantasy Soul Insect](Fantasy-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Divine Tengu](Divine-Tengu-(Tensura-Mysticism)) | Final | Easy | Holy | [Tengu Saint](Tengu-Saint-(Tensura-Mysticism)), [Cherub](Cherub-(Tensura-Mysticism)) |  |
+| [Divine Yellow Centipede](Divine-Yellow-Centipede-(Tensura-Mysticism)) | Final | Easy | Majin | [Yellow Centipede Savant](Yellow-Centipede-Savant-(Tensura-Mysticism)), [Paralysis Soul Insect](Paralysis-Soul-Insect-(Tensura-Mysticism)) |  |
+| [Fallen](Fallen-(Tensura-Mysticism)) | Final | Easy | Majin | [Fallen Lord](Fallen-Lord-(Tensura-Mysticism)) |  |
+| [Fallen ReaperAberration](Fallen-ReaperAberration-(Tensura-Mysticism)) | Final | Easy | Majin | [Fallen SoulAberration](Fallen-SoulAberration-(Tensura-Mysticism)) |  |
+| [Frostwrought Leviathan](Frostwrought-Leviathan-(Tensura-Mysticism)) | Final | Hard | Default | [Frostcoil Sea Serpent](Frostcoil-Sea-Serpent-(Tensura-Mysticism)) |  |
+| [Mystic Angel](Mystic-Angel-(Tensura-Mysticism)) | Final | Hard | Chaos | [Staff Officer](Staff-Officer-(Tensura-Mysticism)) |  |
+| [Reaper Aberration](Reaper-Aberration-(Tensura-Mysticism)) | Final | Extreme | Majin | [Soul Aberration](Soul-Aberration-(Tensura-Mysticism)) |  |
+| [Rimeblight Hydra](Rimeblight-Hydra-(Tensura-Mysticism)) | Final | Hard | Majin | [Rimefang Drake](Rimefang-Drake-(Tensura-Mysticism)) |  |
+| [Scorchtalon Wyvern](Scorchtalon-Wyvern-(Tensura-Mysticism)) | Final | Hard | Majin | [Scorchtail Salamander](Scorchtail-Salamander-(Tensura-Mysticism)) |  |
+| [Seraph](Seraph-(Tensura-Mysticism)) | Final | Easy | Holy | [Cherub](Cherub-(Tensura-Mysticism)) |  |
+| [Sundeity Loong](Sundeity-Loong-(Tensura-Mysticism)) | Final | Hard | Default | [Sunfire Lindwurm](Sunfire-Lindwurm-(Tensura-Mysticism)) |  |
+| [True Dragonoid](True-Dragonoid-(Tensura-Mysticism)) | Final | Easy | Majin | [Dragonoid](Dragonoid-(Tensura-Mysticism)) |  |
+| [Violence Deity](Violence-Deity-(Tensura-Mysticism)) | Final | Extreme | Majin | [Enflamed Aberration](Enflamed-Aberration-(Tensura-Mysticism)) |  |
+
 
 ## Evolution trees
 

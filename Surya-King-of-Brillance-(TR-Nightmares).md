@@ -61,6 +61,7 @@
 
 - **Related skills:** [｢ Metatron, Lord of Purity ｣](Metatron-Lord-of-Purity-(TR-Nightmares))
 - **Effects:** [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Anti-Magic](Anti-Magic-(Tensura-Reincarnated)), [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Disintegration
 
 ## Stats (config defaults)
 

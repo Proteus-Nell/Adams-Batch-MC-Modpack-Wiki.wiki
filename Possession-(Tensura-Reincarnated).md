@@ -36,6 +36,7 @@
 ## Related
 
 - **Effects:** [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Possession](Possession-(Tensura-Reincarnated-abilitie))
 
 ## Stats (config defaults)

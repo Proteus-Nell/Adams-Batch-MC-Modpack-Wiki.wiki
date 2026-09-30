@@ -36,6 +36,7 @@
 
 - **Related skills:** [Darkness Attack Nullification](Darkness-Attack-Nullification-(Tensura-Reincarnated)), [Darkness Attack Resistance](Darkness-Attack-Resistance-(Tensura-Reincarnated))
 - **Effects:** [Movement Interference](Movement-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Shadow Bind Hands, Tensura
 - **Referenced by:** [Witch of Envy, Satella](Witch-of-Envy-Satella-(TensuraMoreSkills)), [Satella](Satella-(TensuraMoreSkills))
 
 ## Stats (config defaults)

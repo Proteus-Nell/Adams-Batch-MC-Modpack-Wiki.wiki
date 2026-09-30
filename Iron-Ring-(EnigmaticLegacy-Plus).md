@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+A plain ring (Curios slot) that gives **+1 armor**. One per player.
+
+Used to make [Ring of Ender](Ring-of-Ender-(EnigmaticLegacy-Plus)), [Exquisite Ring](Exquisite-Ring-(EnigmaticLegacy-Plus)), [Ring of Quenching](Ring-of-Quenching-(EnigmaticLegacy-Plus)), [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot), [Magnetic Ring](Magnetic-Ring-(EnigmaticLegacy-Plus)) and 2 more. It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

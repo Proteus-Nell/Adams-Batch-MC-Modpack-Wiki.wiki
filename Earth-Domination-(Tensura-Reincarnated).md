@@ -47,6 +47,7 @@
 ## Related
 
 - **Related skills:** [Earth Manipulation](Earth-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Earth Pillar
 - **Referenced by:** [Earth Manipulation](Earth-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

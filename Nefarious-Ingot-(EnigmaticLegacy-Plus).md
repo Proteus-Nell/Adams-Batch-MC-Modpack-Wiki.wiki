@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+**Nefarious Ingot**, a cursed metal. It's the centerpiece of the Annihilating (abyssal) recipes.
+
+Used to make [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus)). It is made at the Crafting (cursed).
+
 ## Obtaining
 
 ### Recipes

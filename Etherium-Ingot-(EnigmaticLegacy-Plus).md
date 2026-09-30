@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dimensional Anchor](Dimensional-Anchor-(EnigmaticLegacy-Plus)), [Dragon Breath Bow](Dragon-Breath-Bow-(EnigmaticLegacy-Plus)), [Ethereal Forging Charm](Ethereal-Forging-Charm-(EnigmaticLegacy-Plus)), [Ethereal Lantern](Ethereal-Lantern-(EnigmaticLegacy-Plus)), [Etherium Block](Etherium-Block-(EnigmaticLegacy-Plus)) and 11 more. It is smelted in a blast furnace, crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

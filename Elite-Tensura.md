@@ -25,9 +25,9 @@ Tensura addon with Ultimate skills, Saiyan-style races, the Divine Forge, nation
 |---|---|
 | [Abilities](Elite-Tensura-Abilities) | 26 |
 | [Races](Elite-Tensura-Races) | 4 |
-| [Items](Elite-Tensura-Items) | 30 |
+| [Items](Elite-Tensura-Items) | 26 |
 | [Blocks](Elite-Tensura-Blocks) | 130 |
-| [Mobs](Elite-Tensura-Mobs) | 15 |
+| [Mobs](Elite-Tensura-Mobs) | 6 |
 | [Effects](Elite-Tensura-Effects) | 11 |
 | [Enchantments](Elite-Tensura-Enchantments) | 28 |
 | [Biomes](Elite-Tensura-Biomes) | 1 |
@@ -39,6 +39,22 @@ Tensura addon with Ultimate skills, Saiyan-style races, the Divine Forge, nation
 ### Abilities at a glance
 
 Ultimate Skills **7**, Unique Skills **8**, Extra Skills **5**, Intrinsic Skills **3**, Aspectual Magic **3**
+
+### Not in the game
+
+These names are in Elite Tensura's language or model files, but nothing in its code registers them, so you won't find them in-game (they are usually leftovers or unfinished content). Other wikis may still list them.
+
+<details><summary>Show 7 unregistered names</summary>
+
+- Black Sword Master Spawn Egg `elitetensura:black_sword_master`
+- Ninja Skeleton `elitetensura:etskeleton`
+- Nightingale Boots `elitetensura:nightingale_boots`
+- Nightingale Armor `elitetensura:nightingale_chestplate`
+- Nightingale Helmet `elitetensura:nightingale_helmet`
+- Nightingale Leggings `elitetensura:nightingale_leggings`
+- Summons `elitetensura:occultistsummon`
+
+</details>
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/elite-tensura/)</sub>

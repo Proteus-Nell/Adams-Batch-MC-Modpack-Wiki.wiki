@@ -10,5 +10,9 @@
 
 </div>
 
+## What it does
+
+A mob.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/angel-knight/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/angel-knight/)</sub>

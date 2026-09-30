@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **1** hunger (0.5 shanks) and **1.4** saturation. Used to make [Cooked Spear Toro Fin](Cooked-Spear-Toro-Fin-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)) and [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated)). It is dropped by [Spear Toro](Spear-Toro-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot
@@ -24,7 +28,7 @@
 
 ## Used in
 
-[Cooked Spear Toro Fin](Cooked-Spear-Toro-Fin-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated-item))
+[Cooked Spear Toro Fin](Cooked-Spear-Toro-Fin-(Tensura-Reincarnated)), [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Speared Fin Arrow](Speared-Fin-Arrow-(Tensura-Reincarnated))
 
 ## Tags
 

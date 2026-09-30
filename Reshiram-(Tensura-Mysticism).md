@@ -51,8 +51,9 @@
 
 ## Related
 
-- **Related skills:** [Zekrom](Zekrom-(Tensura-Mysticism)), [Kyurem](Kyurem-(Tensura-Mysticism)), [Flame Breath](Flame-Breath-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Zekrom](Zekrom-(Tensura-Mysticism)), [Kyurem](Kyurem-(Tensura-Mysticism))
 - **Items:** [Flame Essence](Flame-Essence-(Tensura-Mysticism)), [Dragon Essence](Dragon-Essence-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Blue Flare Projectile, Draconic Meteor, [Flame Breath](Flame-Breath-(Tensura-Reincarnated))
 - **Referenced by:** [Kyurem](Kyurem-(Tensura-Mysticism)), [Zekrom](Zekrom-(Tensura-Mysticism))
 
 ## Stats (config defaults)

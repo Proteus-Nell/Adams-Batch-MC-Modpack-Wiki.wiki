@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Diamond Sickle](Diamond-Sickle-(Tensura-Reincarnated)), [Diamond Great Sword](Diamond-Great-Sword-(Tensura-Reincarnated)), [Diamond Katana](Diamond-Katana-(Tensura-Reincarnated)), [Diamond Kodachi](Diamond-Kodachi-(Tensura-Reincarnated)), [Diamond Long Sword](Diamond-Long-Sword-(Tensura-Reincarnated)), [Diamond Odachi](Diamond-Odachi-(Tensura-Reincarnated)) and 4 more.
+
 ## Obtaining
 
 ### Loot

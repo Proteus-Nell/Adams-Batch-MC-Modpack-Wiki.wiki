@@ -17,7 +17,7 @@
 | ![](assets/icons/enigmaticlegacyplus/item/spellstone_sword.png) | [Resonator of Spell](Resonator-of-Spell-(EnigmaticLegacy-Plus)) | Right-click to resonate with the Spellstone in the off hand. |
 | ![](assets/icons/enigmaticlegacyplus/item/revival_leaf.png) | [Revival Leaves](Revival-Leaves-(EnigmaticLegacy-Plus)) | Active ability: |
 | ![](assets/icons/enigmaticlegacyplus/item/illusion_lantern.png) | [Soul Lantern of Illusion](Soul-Lantern-of-Illusion-(EnigmaticLegacy-Plus)) | Active ability: |
-| ![](assets/icons/enigmaticlegacyplus/item/spellcore.png) | [Spellcore](Spellcore-(EnigmaticLegacy-Plus)) |  |
+| ![](assets/icons/enigmaticlegacyplus/item/spellcore.png) | [Spellcore](Spellcore-(EnigmaticLegacy-Plus)) | The core that spellstones are built on. |
 | ![](assets/icons/enigmaticlegacyplus/item/spelltuner.png) | [Spelltuner](Spelltuner-(EnigmaticLegacy-Plus)) | Right click the Spellstone in the inventory to |
 | ![](assets/icons/enigmaticlegacyplus/item/ocean_stone.png) | [Will of the Ocean](Will-of-the-Ocean-(EnigmaticLegacy-Plus)) | Active ability: |
 

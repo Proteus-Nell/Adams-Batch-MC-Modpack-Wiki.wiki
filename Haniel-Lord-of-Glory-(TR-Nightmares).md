@@ -56,6 +56,7 @@
 
 - **Related skills:** [Glorious](Glorious-(TR-Nightmares))
 - **Effects:** [Glorious Regen](Glorious-Regen-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

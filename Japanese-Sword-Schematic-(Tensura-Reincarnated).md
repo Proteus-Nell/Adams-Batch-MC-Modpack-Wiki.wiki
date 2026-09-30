@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Katana](Adamantite-Katana-(Tensura-Reincarnated)), [Adamantite Kodachi](Adamantite-Kodachi-(Tensura-Reincarnated)), [Adamantite Odachi](Adamantite-Odachi-(Tensura-Reincarnated)), [Adamantite Tachi](Adamantite-Tachi-(Tensura-Reincarnated)), [Diamond Katana](Diamond-Katana-(Tensura-Reincarnated)), [Diamond Kodachi](Diamond-Kodachi-(Tensura-Reincarnated)) and 46 more.
+
 ## Tags
 
 `tensura:schematics`

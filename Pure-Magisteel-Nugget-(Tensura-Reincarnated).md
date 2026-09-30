@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)), [Monster Saddle](Monster-Saddle-(Tensura-Reincarnated)), [Pure Magisteel Kunai](Pure-Magisteel-Kunai-(Tensura-Reincarnated)), [High Magisteel Ingot](High-Magisteel-Ingot-(Tensura-Reincarnated)), [Low Magisteel Ingot](Low-Magisteel-Ingot-(Tensura-Reincarnated)) and 2 more. It is crafted, smelted in a blast furnace, smelted in a furnace, made with Refining (Great Sage / Researcher), made at the Kiln (mixing), made with Create's compacting and made with Create's crushing wheels.
+
 ## Obtaining
 
 ### Recipes

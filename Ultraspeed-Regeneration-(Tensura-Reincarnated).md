@@ -34,6 +34,7 @@
 ## Related
 
 - **Effects:** [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated)), [Instant Regeneration](Instant-Regeneration-(Tensura-Reincarnated))
+- **Summons / entities:** Boss Killed, [Charybdis](Charybdis-(Tensura-Reincarnated))
 - **Referenced by:** [Infinite Regeneration](Infinite-Regeneration-(Tensura-Reincarnated)), [Imaginator](Imaginator-(TR-Nightmares)), [Arelkos](Arelkos-(TR-Nightmares)), [Tenacity](Tenacity-(Tensura-Mysticism)), [Butcher](Butcher-(Tensura-Mysticism)), [Timeless Mage](Timeless-Mage-(Ascension))
 
 ## Stats (config defaults)

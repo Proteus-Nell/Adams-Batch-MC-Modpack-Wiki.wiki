@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **5** hunger (2.5 shanks) and **3.3** saturation. Used to make [Cattledeer Steak](Cattledeer-Steak-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Cattledeer](Cattledeer-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

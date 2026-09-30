@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Andesite Warp Pad](Andesite-Warp-Pad-(Tensura-Reincarnated)), [Basalt Warp Pad](Basalt-Warp-Pad-(Tensura-Reincarnated)), [Blackstone Warp Pad](Blackstone-Warp-Pad-(Tensura-Reincarnated)), [Brick Warp Pad](Brick-Warp-Pad-(Tensura-Reincarnated)), [Calcite Warp Pad](Calcite-Warp-Pad-(Tensura-Reincarnated)) and 16 more. It is crafted and made at the Smithing Bench.
+
 ## Obtaining
 
 ### Recipes

@@ -47,5 +47,9 @@
 - Does something when first learned
 - Does something when mastered
 
+## Related
+
+- **Summons / entities:** Tensura
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/abilities/unique-skills/mitama-faith/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/abilities/unique-skills/mitama-faith/)</sub>

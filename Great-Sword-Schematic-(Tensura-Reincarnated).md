@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Adamantite Great Sword](Adamantite-Great-Sword-(Tensura-Reincarnated)), [Adamantite Odachi](Adamantite-Odachi-(Tensura-Reincarnated)), [Adamantite Scythe](Adamantite-Scythe-(Tensura-Reincarnated)), [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)), [Diamond Great Sword](Diamond-Great-Sword-(Tensura-Reincarnated)), [Diamond Odachi](Diamond-Odachi-(Tensura-Reincarnated)) and 34 more.
+
 ## Tags
 
 `tensura:schematics`

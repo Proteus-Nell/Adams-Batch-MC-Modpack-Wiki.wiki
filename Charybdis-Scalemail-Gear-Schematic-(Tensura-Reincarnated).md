@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Charybdis Scalemail Boots](Charybdis-Scalemail-Boots-(Tensura-Reincarnated)), [Charybdis Scalemail Chestplate](Charybdis-Scalemail-Chestplate-(Tensura-Reincarnated)), [Charybdis Scalemail Helmet](Charybdis-Scalemail-Helmet-(Tensura-Reincarnated)), [Charybdis Scalemail Leggings](Charybdis-Scalemail-Leggings-(Tensura-Reincarnated)), [Tempest Scale Knife](Tempest-Scale-Knife-(Tensura-Reincarnated)), [Tempest Scale Shield](Tempest-Scale-Shield-(Tensura-Reincarnated)) and 1 more.
+
 ## Obtaining
 
 ### Loot

@@ -47,6 +47,7 @@
 ## Related
 
 - **Related skills:** [Create Lesser Undead](Create-Lesser-Undead-(Tensura-Reincarnated))
+- **Summons / entities:** [Zombie](Zombie-(Tensura-Reincarnated)), [Skeleton](Skeleton-(Tensura-Reincarnated))
 - **Referenced by:** [Create Lesser Undead](Create-Lesser-Undead-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

@@ -35,6 +35,7 @@
 ## Related
 
 - **Related skills:** [Sense Heat Source](Sense-Heat-Source-(Tensura-Reincarnated)), [Magic Sense](Magic-Sense-(Tensura-Reincarnated)), [Universal Perception](Universal-Perception-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Danger Sense](Danger-Sense-(Tensura-Reincarnated)), [Magic Sense](Magic-Sense-(Tensura-Reincarnated)), [Sense Heat Source](Sense-Heat-Source-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

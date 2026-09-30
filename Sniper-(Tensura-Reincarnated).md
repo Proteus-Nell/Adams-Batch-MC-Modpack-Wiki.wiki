@@ -55,6 +55,7 @@
 ## Related
 
 - **Items:** [Walther P99](Walther-P99-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Sniper Grenade
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares))
 
 ## Stats (config defaults)

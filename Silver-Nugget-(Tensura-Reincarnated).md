@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Silver Ingot](Silver-Ingot-(Tensura-Reincarnated)) and [Mithril Ingot](Mithril-Ingot-(Tensura-Reincarnated)). It is crafted and made at the Kiln (mixing).
+
 ## Obtaining
 
 ### Recipes

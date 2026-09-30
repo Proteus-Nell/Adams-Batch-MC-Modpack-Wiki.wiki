@@ -16,7 +16,11 @@
 
 </div>
 
-Found in: [Elemental Realm](Elemental-Realm-(Tensura-Mysticism))
+## What it does
+
+A temperate biome in [Elemental Realm](Elemental-Realm-(Tensura-Mysticism)) where it never rains or snows. Mobs that spawn here: [Allay](https://minecraft.wiki/w/Allay), [Feathered Serpent](Feathered-Serpent-(Tensura-Reincarnated)), [Memoires](Memoires-(Tensura-Mysticism)) and [Vex](https://minecraft.wiki/w/Vex).
+
+Ambient magicule **+2,500**, and magicule refills a little faster. Lightning strikes at random around players here, and each strike has a **10%** chance to drop [Lightning Essence](Lightning-Essence-(Tensura-Mysticism)). Now and then 1 to 3 extra Breezes appear on the surface. Wind portal structures (a way back to the Overworld) generate here.
 
 ## Mob spawns
 

@@ -1,17 +1,31 @@
 # Akash
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Bosses</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:akash` |
+| **Type** | Boss |
+| **Health** | 300 |
+| **Attack damage** | 20 |
+| **Armor** | 5 |
+| **Speed** | 0.25 |
+| **Follow range** | 64 |
+| **Knockback resistance** | 1 |
 | **Magicule (EP)** | 120,000 - 150,000 |
 | **Spiritual health** | 2,000 |
+| **Hitbox** | 0.8 x 1.7 blocks |
 | **Spawn egg** |  [Akash Spawn Egg](Akash-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A greater spirit of space. When a [Winged Cat](Winged-Cat-(Tensura-Reincarnated)) spawns naturally in the Ancient Forest, there's a 1 in 400 chance Akash appears in its place. It can also be summoned with [Summon Greater Elemental](Summon-Greater-Elemental-(Tensura-Reincarnated)), and Hinata can call it.
+
+A boss with **300** health, **20** attack damage and **120,000-150,000** magicule. It has 4 skills you can take from it with Predator-type skills. Drops [Elemental Essence](Elemental-Essence-(Tensura-Reincarnated)) and [Elemental Shard (Space)](Elemental-Shard-(Space)-(Tensura-Reincarnated)).
 
 ## Abilities
 

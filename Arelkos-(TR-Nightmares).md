@@ -35,6 +35,7 @@
 
 - **Related skills:** [Earth Dig](Earth-Dig-(TR-Nightmares)), [Earth Tunnel](Earth-Tunnel-(TR-Nightmares)), [Earth Tremour](Earth-Tremour-(TR-Nightmares)), [Ultraspeed Regeneration](Ultraspeed-Regeneration-(Tensura-Reincarnated)), [Infinite Regeneration](Infinite-Regeneration-(Tensura-Reincarnated))
 - **Effects:** [Fragility](Fragility-(Tensura-Reincarnated)), [Paralysis](Paralysis-(Tensura-Reincarnated)), [Intangible](Intangible-(TR-Nightmares)), [Self-Regeneration](Self-Regeneration-(Tensura-Reincarnated)), [Instant Regeneration](Instant-Regeneration-(Tensura-Reincarnated))
+- **Summons / entities:** [Clone](Clone-(Tensura-Reincarnated))
 
 ## In-game messages
 

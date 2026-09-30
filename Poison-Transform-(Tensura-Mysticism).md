@@ -39,8 +39,8 @@
 
 ## Related
 
-- **Related skills:** [Poisonous Breath](Poisonous-Breath-(Tensura-Reincarnated))
 - **Effects:** [Fatal Poison](Fatal-Poison-(Tensura-Reincarnated))
+- **Summons / entities:** [Poisonous Breath](Poisonous-Breath-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

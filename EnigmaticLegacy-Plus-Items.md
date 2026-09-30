@@ -2,7 +2,7 @@
 
 <small>[EnigmaticLegacy+](EnigmaticLegacy-Plus)</small>
 
-EnigmaticLegacy+ adds **152** items.
+EnigmaticLegacy+ adds **149** items.
 
 | Group | Count |
 |---|---|
@@ -22,7 +22,7 @@ EnigmaticLegacy+ adds **152** items.
 | [Spellstones](EnigmaticLegacy-Plus-Spellstones) | 16 |
 | [Tools](EnigmaticLegacy-Plus-Tools) | 14 |
 | [Misc](EnigmaticLegacy-Plus-Misc) | 8 |
-| [Miscellaneous](EnigmaticLegacy-Plus-Miscellaneous) | 6 |
+| [Miscellaneous](EnigmaticLegacy-Plus-Miscellaneous) | 3 |
 
 ## Amulets
 
@@ -226,7 +226,7 @@ EnigmaticLegacy+ adds **152** items.
 | ![](assets/icons/enigmaticlegacyplus/item/infernal_shield.png) | [Bulwark of Blazing Pride](Bulwark-of-Blazing-Pride-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:infernal_shield` |
 |  | [Decision of Annihilation](Decision-of-Annihilation-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:annihilating_sword` |
 | ![](assets/icons/enigmaticlegacyplus/item/dragon_breath_bow.png) | [Dragon Breath Bow](Dragon-Breath-Bow-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:dragon_breath_bow` |
-| ![](assets/icons/enigmaticlegacyplus/item/ichor_spear.png) | [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus-item)) | `enigmaticlegacyplus:ichor_spear` |
+| ![](assets/icons/enigmaticlegacyplus/item/ichor_spear.png) | [Ichor Spear](Ichor-Spear-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:ichor_spear` |
 | ![](assets/icons/enigmaticlegacyplus/item/infernal_spear.png) | [Infernal Blazing Spear](Infernal-Blazing-Spear-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:infernal_spear` |
 | ![](assets/icons/enigmaticlegacyplus/item/majestic_elytra.png) | [Majestic Elytra](Majestic-Elytra-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:majestic_elytra` |
 | ![](assets/icons/enigmaticlegacyplus/item/sacred_chalice.png) | [Pseudo-Sacred Chalice](Pseudo-Sacred-Chalice-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:sacred_chalice` |
@@ -255,11 +255,8 @@ EnigmaticLegacy+ adds **152** items.
 | | Name | ID |
 |---|---|---|
 | ![](assets/icons/enigmaticlegacyplus/item/cosmic_heart.png) | [Heart of the Cosmos](Heart-of-the-Cosmos-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:cosmic_heart` |
-| ![](assets/icons/enigmaticlegacyplus/item/enigmatic_eye_active.png) | [Inscrutable Eye](Inscrutable-Eye-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:enigmatic_eye_active` |
 | ![](assets/icons/enigmaticlegacyplus/item/raw_etherium.png) | [Raw Etherium](Raw-Etherium-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:raw_etherium` |
 | ![](assets/icons/enigmaticlegacyplus/item/spellstone_debris.png) | [Spellstone Debris](Spellstone-Debris-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:spellstone_debris` |
-| ![](assets/icons/enigmaticlegacyplus/item/etherium_core_active.png) | [Starlight Core](Starlight-Core-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:etherium_core_active` |
-| ![](assets/icons/enigmaticlegacyplus/item/ethereal_forging_charm_active.png) | [Starlight Forging Charm](Starlight-Forging-Charm-(EnigmaticLegacy-Plus)) | `enigmaticlegacyplus:ethereal_forging_charm_active` |
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/enigmatic-legacy-plus/items/)</sub>

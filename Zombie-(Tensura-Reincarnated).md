@@ -1,17 +1,27 @@
 # Zombie
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:zombie` |
+| **Type** | Monster |
+| **Health** | 20 |
+| **Attack damage** | 5 |
+| **Armor** | 0 |
+| **Speed** | 0.2 |
 | **Magicule (EP)** | 1,000 - 3,000 |
 | **Spiritual health** | 100 |
+| **Hitbox** | 0.6 x 1.8 blocks |
 | **Spawn egg** |  [Zombie Spawn Egg](Zombie-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **20** health, **5** attack damage and **1,000-3,000** magicule. Drops [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh).
 
 ## Drops
 

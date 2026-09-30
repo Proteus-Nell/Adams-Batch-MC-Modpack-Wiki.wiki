@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A mob with **1,500-2,500** magicule.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/harpy/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/harpy/)</sub>

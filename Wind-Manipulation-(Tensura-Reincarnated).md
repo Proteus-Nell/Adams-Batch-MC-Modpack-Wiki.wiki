@@ -40,6 +40,7 @@
 ## Related
 
 - **Related skills:** [Wind Domination](Wind-Domination-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Wind Sphere, Wind Blow
 - **Referenced by:** [Black Lightning](Black-Lightning-(Tensura-Reincarnated)), [Wind Domination](Wind-Domination-(Tensura-Reincarnated)), [Weather Manipulation](Weather-Manipulation-(Tensura-Reincarnated)), [Wind Blessing](Wind-Blessing-(TR-Nightmares))
 
 ## Stats (config defaults)

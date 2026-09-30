@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `tensura:wight` |
+| **Stage** | <span class="stage stage-starting">Starting</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Majin |
 | **Aura** | 100 - 500 |
@@ -22,7 +23,7 @@
 
 ## Evolution
 
-- **Evolves into:** [Human](Human-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated))
+- **Evolves into:** [Human](Human-(Tensura-Reincarnated)), [Wight King](Wight-King-(Tensura-Reincarnated)), [Cursed Mariner](Cursed-Mariner-(Ascension)), [Zombie](Zombie-(Ascension))
 - **Default evolution:** [Wight King](Wight-King-(Tensura-Reincarnated))
 - **On awakening (True Demon Lord / True Hero):** [Spirit Skeleton](Spirit-Skeleton-(Tensura-Reincarnated))
 - **During the Harvest Festival:** [Wight King](Wight-King-(Tensura-Reincarnated))

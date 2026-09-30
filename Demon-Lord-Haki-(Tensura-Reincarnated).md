@@ -47,11 +47,11 @@
 ## Obtaining
 
 - Can be learned by: [Chaotic Deity](Chaotic-Deity-(Ascension)), [Abyssal Dragonewt](Abyssal-Dragonewt-(Ascension)), [Chaos Dragon](Chaos-Dragon-(Ascension)), [Death Tyrant](Death-Tyrant-(Ascension))
-- Acquisition checks: [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- Acquisition checks: [Haki](Haki-(Tensura-Reincarnated))
 
 ## Related
 
-- **Related skills:** [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Haki](Haki-(Tensura-Reincarnated))
 - **Effects:** [Haki Coat](Haki-Coat-(Tensura-Reincarnated))
 - **Referenced by:** [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares))
 

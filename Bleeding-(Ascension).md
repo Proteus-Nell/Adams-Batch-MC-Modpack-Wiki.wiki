@@ -12,6 +12,10 @@
 
 </div>
 
+## What it does
+
+Blood loss. Every second it deals **0.5** blood-drain damage per level, and ignores the usual invulnerability frames after a hit. Prickly Hands and Deus Sanguis inflict it on melee hits, and the [Serrated](Serrated-(Ascension)) enchantment does too.
+
 ## Applied by
 
 [Deus Sanguis](Deus-Sanguis-(Ascension)), [Prickly Hands](Prickly-Hands-(Ascension))

@@ -43,6 +43,7 @@
 ## Related
 
 - **Related skills:** [Eight Petals Flash](Eight-Petals-Flash-(Tensura-Reincarnated))
+- **Summons / entities:** Hazy Blossom
 
 ## Stats (config defaults)
 

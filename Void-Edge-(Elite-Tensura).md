@@ -47,6 +47,7 @@
 ## Related
 
 - **Effects:** [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated))
+- **Summons / entities:** Severance Cutter, Tensura
 - **Referenced by:** [Void Sovereign](Void-Sovereign-(Elite-Tensura))
 
 ## Stats (config defaults)

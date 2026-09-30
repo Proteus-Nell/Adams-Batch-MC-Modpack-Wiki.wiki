@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `ascension:six_tail_fox` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Hard |
 | **Alignment** | Default |
 | **Aura** | 1,500 - 2,500 |
@@ -66,7 +67,7 @@ This race can learn these skills through training.
 - ![](assets/icons/tensura/skill/ultraspeed_regeneration.png) [Ultraspeed Regeneration](Ultraspeed-Regeneration-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/spatial_motion.png) [Spatial Motion](Spatial-Motion-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/thought_acceleration.png) [Thought Acceleration](Thought-Acceleration-(Tensura-Reincarnated))
-- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/sacred_haki.png) [Sacred Haki](Sacred-Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/flame_attack_nullification.png) [Flame Attack Nullification](Flame-Attack-Nullification-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/holy_attack_resistance.png) [Holy Attack Resistance](Holy-Attack-Resistance-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/mana_manipulation.png) [Mana Manipulation](Mana-Manipulation-(Tensura-Reincarnated))

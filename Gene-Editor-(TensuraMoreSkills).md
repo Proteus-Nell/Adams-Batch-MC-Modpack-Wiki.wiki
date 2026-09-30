@@ -37,6 +37,7 @@
 ## Related
 
 - **Items:** [Genetic Syringe](Genetic-Syringe-(TensuraMoreSkills))
+- **Summons / entities:** Tensura
 
 ## In-game messages
 

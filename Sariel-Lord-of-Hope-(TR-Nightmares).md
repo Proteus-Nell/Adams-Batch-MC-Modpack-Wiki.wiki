@@ -62,6 +62,7 @@
 
 - **Related skills:** [Cook](Cook-(Tensura-Reincarnated)), [｢ Susanoo, Lord of Tyranny ｣](Susanoo-Lord-of-Tyranny-(TR-Nightmares))
 - **Effects:** [Strengthen](Strengthen-(Tensura-Reincarnated)), [Haki Coat](Haki-Coat-(Tensura-Reincarnated)), [Hopes Gift](Hopes-Gift-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Yog-Sothoth, Lord of Space-Time ｣](Yog-Sothoth-Lord-of-Space-Time-(TR-Nightmares)), [Hopeful Manas](Hopeful-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

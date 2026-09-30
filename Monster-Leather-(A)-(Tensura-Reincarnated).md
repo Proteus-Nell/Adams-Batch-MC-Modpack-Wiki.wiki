@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Character Reset Scroll](Character-Reset-Scroll-(Tensura-Reincarnated)), [Coin Pouch (A)](Coin-Pouch-(A)-(Tensura-Reincarnated)), [Race Reset Scroll](Race-Reset-Scroll-(Tensura-Reincarnated)), [Skill Reset Scroll](Skill-Reset-Scroll-(Tensura-Reincarnated)), [Monster Leather Boots (A)](Monster-Leather-Boots-(A)-(Tensura-Reincarnated)) and 8 more. It is dropped by [Blade Tiger](Blade-Tiger-(Tensura-Reincarnated)) and [Pegacorn](Pegacorn-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

@@ -47,6 +47,7 @@
 ## Related
 
 - **Related skills:** [Heavenly Eye](Heavenly-Eye-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

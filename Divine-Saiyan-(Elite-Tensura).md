@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `elitetensura:divine_saiyan` |
+| **Stage** | <span class="stage stage-final">Final</span> |
 | **Difficulty** | Extreme |
 | **Alignment** | Default |
 | **Aura** | 1,000,000 - 1,000,000 |
@@ -49,7 +50,7 @@ flowchart LR
 
 Granted automatically when you become this race.
 
-- ![](assets/icons/tensura/skill/haki.png) [Haki](Haki-(Tensura-Reincarnated-abilitie))
+- ![](assets/icons/tensura/skill/haki.png) [Haki](Haki-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/divine_ki_release.png) [Divine Ki Release](Divine-Ki-Release-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/dragon_eye.png) [Dragon Eye](Dragon-Eye-(Tensura-Reincarnated))
 - ![](assets/icons/tensura/skill/dragon_skin.png) [Dragon Skin](Dragon-Skin-(Tensura-Reincarnated))

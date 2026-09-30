@@ -30,7 +30,7 @@
 
 ## Related
 
-- **Related skills:** [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated))
 - **Summons / entities:** Holy Cannon Projectile
 - **Referenced by:** [｢ Astaroth, King of Fallen ｣](Astaroth-King-of-Fallen-(TR-Nightmares))
 

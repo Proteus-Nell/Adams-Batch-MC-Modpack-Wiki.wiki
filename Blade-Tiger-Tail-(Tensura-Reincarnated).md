@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Blade Tiger Scythe](Blade-Tiger-Scythe-(Tensura-Reincarnated)). It is dropped by [Blade Tiger](Blade-Tiger-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

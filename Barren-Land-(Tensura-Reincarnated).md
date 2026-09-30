@@ -18,5 +18,11 @@
 
 </div>
 
+## What it does
+
+Dusty wasteland in the Overworld with the strongest ambient magicule of Tensura's surface biomes (**+45,500**). It's foggy, and in rain or thunder a **sandstorm** closes visibility right down. Hell Gates can generate here.
+
+A hot biome where it never rains or snows.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/biomes/barren-land/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/biomes/barren-land/)</sub>

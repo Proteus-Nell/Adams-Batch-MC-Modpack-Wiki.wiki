@@ -40,6 +40,7 @@
 ## Related
 
 - **Effects:** [Mystic Aura](Mystic-Aura-(TR-Nightmares)), [Spatial Blockade](Spatial-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Bouncing Aura Bullet
 - **Referenced by:** [｢ Abaddon, King of Destruction ｣](Abaddon-King-of-Destruction-(TR-Nightmares))
 
 ## Stats (config defaults)

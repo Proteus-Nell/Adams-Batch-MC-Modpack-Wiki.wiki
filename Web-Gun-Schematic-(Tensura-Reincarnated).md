@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Copper Shell](Copper-Shell-(Tensura-Reincarnated)), [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)), [Sticky Web Cartridge](Sticky-Web-Cartridge-(Tensura-Reincarnated)), [Web Cartridge](Web-Cartridge-(Tensura-Reincarnated)) and [Web Gun](Web-Gun-(Tensura-Reincarnated)). It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

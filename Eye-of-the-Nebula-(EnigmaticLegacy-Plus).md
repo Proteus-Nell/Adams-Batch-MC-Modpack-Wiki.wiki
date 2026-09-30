@@ -40,6 +40,10 @@ empowered and deals +150% Damage.
 
 Hold Shift to see details.
 
+## What it does
+
+Used to make [Dimensional Anchor](Dimensional-Anchor-(EnigmaticLegacy-Plus)), [Majestic Elytra](Majestic-Elytra-(EnigmaticLegacy-Plus)) and [Non-Euclidean Cube](Non-Euclidean-Cube-(EnigmaticLegacy-Plus)). It is made at the Spellstone Table and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

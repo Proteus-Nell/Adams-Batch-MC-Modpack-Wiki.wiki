@@ -45,6 +45,7 @@
 
 - **Related skills:** [Burden](Burden-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Fixation](Fixation-(Tensura-Mysticism))
+- **Summons / entities:** Solidification Shield, Eternal Domain
 
 ## Stats (config defaults)
 

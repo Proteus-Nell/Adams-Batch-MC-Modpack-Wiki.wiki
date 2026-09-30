@@ -35,6 +35,7 @@
 ## Related
 
 - **Related skills:** [Law Manipulation](Law-Manipulation-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [｢ Azazel, Lord of Temptation ｣](Azazel-Lord-of-Temptation-(TR-Nightmares))
 
 ## Stats (config defaults)

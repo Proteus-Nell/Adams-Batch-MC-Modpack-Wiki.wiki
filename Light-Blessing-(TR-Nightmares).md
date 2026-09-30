@@ -32,6 +32,7 @@
 ## Related
 
 - **Related skills:** [Magic Light Transform](Magic-Light-Transform-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Tags
 

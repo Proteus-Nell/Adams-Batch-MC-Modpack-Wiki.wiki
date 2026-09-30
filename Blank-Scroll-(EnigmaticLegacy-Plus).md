@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Darkest Scroll](Darkest-Scroll-(EnigmaticLegacy-Plus)), [Scroll of Postmortal Recall](Scroll-of-Postmortal-Recall-(EnigmaticLegacy-Plus)), [Scroll of Explorer](Scroll-of-Explorer-(EnigmaticLegacy-Plus)), [Gift of the Heaven](Gift-of-the-Heaven-(EnigmaticLegacy-Plus)), [Scroll of Hunter](Scroll-of-Hunter-(EnigmaticLegacy-Plus)) and 2 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

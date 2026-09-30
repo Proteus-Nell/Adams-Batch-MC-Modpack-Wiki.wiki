@@ -35,6 +35,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Raphael, Lord of Knowledge ｣](Raphael-Lord-of-Knowledge-(TR-Nightmares)), [｢ Raphael, Lord of Wisdom ｣](Raphael-Lord-of-Wisdom-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -38,6 +38,7 @@
 
 - **Related skills:** [Mana Manipulation](Mana-Manipulation-(Tensura-Reincarnated))
 - **Effects:** [Magic Interference](Magic-Interference-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Magic Circle
 - **Referenced by:** [Analyst](Analyst-(Tensura-Reincarnated)), [Seeker](Seeker-(Tensura-Reincarnated)), [Hive King](Hive-King-(TR-Nightmares))
 
 ## Stats (config defaults)

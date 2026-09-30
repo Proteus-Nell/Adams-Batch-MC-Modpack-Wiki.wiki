@@ -33,6 +33,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Martial Master](Martial-Master-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

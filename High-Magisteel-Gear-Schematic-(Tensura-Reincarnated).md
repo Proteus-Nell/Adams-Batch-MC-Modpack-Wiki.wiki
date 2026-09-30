@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [High Magisteel Axe](High-Magisteel-Axe-(Tensura-Reincarnated)), [High Magisteel Boots](High-Magisteel-Boots-(Tensura-Reincarnated)), [High Magisteel Chestplate](High-Magisteel-Chestplate-(Tensura-Reincarnated)), [High Magisteel Great Sword](High-Magisteel-Great-Sword-(Tensura-Reincarnated)), [High Magisteel Helmet](High-Magisteel-Helmet-(Tensura-Reincarnated)), [High Magisteel Hoe](High-Magisteel-Hoe-(Tensura-Reincarnated)) and 19 more.
+
 ## Obtaining
 
 ### Loot

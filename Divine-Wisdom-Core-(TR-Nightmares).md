@@ -25,6 +25,7 @@
 ## Related
 
 - **Related skills:** [｢ Mammon, Lord of Greed ｣](Mammon-Lord-of-Greed-(TR-Nightmares)), [Possession](Possession-(Tensura-Reincarnated-abilitie)), [｢ Alternative, Proxy Rights ｣](Alternative-Proxy-Rights-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Robotnic](Robotnic-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -49,6 +49,7 @@
 ## Related
 
 - **Effects:** [Emancipation](Emancipation-(Tensura-Mysticism)), [Purity Edge](Purity-Edge-(Tensura-Mysticism))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `trnightmare:lesser_mystic_fox` |
+| **Stage** | <span class="stage stage-starting">Starting</span> |
 | **Difficulty** | Intermediate |
 | **Alignment** | Default |
 | **Aura** | 4,000 - 9,000 |
@@ -25,6 +26,8 @@
 
 - **Evolves into:** [Greater Mystic Fox](Greater-Mystic-Fox-(TR-Nightmares))
 - **Default evolution:** [Greater Mystic Fox](Greater-Mystic-Fox-(TR-Nightmares))
+- **On awakening (True Demon Lord / True Hero):** [Greater Mystic Fox](Greater-Mystic-Fox-(TR-Nightmares))
+- **During the Harvest Festival:** [Greater Mystic Fox](Greater-Mystic-Fox-(TR-Nightmares))
 
 ### Evolution tree
 

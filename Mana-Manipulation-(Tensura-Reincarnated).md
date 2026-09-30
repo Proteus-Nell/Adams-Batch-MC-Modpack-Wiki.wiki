@@ -31,6 +31,7 @@
 ## Related
 
 - **Related skills:** [Molecular Manipulation](Molecular-Manipulation-(Tensura-Reincarnated)), [Magic Jamming](Magic-Jamming-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Law Manipulation](Law-Manipulation-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

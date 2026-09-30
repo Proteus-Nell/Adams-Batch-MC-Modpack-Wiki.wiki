@@ -37,6 +37,7 @@
 ## Related
 
 - **Related skills:** [Light Manipulation](Light-Manipulation-(Tensura-Mysticism))
+- **Summons / entities:** Tensura, Light Arrow
 - **Referenced by:** [Light Manipulation](Light-Manipulation-(Tensura-Mysticism))
 
 ## Stats (config defaults)

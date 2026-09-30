@@ -37,6 +37,7 @@
 
 - **Related skills:** [Paralysis Nullification](Paralysis-Nullification-(Tensura-Reincarnated))
 - **Effects:** [Paralysis](Paralysis-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

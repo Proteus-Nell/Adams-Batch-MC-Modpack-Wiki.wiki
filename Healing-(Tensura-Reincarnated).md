@@ -37,7 +37,7 @@
 
 ## Related
 
-- **Referenced by:** [Healing Rain](Healing-Rain-(Tensura-Reincarnated-abilitie)), [Recovery](Recovery-(Tensura-Reincarnated))
+- **Referenced by:** [Healing Rain](Healing-Rain-(Tensura-Reincarnated)), [Recovery](Recovery-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

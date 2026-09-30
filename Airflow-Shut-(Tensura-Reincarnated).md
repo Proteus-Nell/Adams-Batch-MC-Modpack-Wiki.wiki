@@ -46,6 +46,7 @@
 ## Related
 
 - **Effects:** [Silence](Silence-(Tensura-Reincarnated))
+- **Summons / entities:** Air Jail
 
 ## Stats (config defaults)
 

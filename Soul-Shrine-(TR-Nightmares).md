@@ -49,6 +49,7 @@
 
 - **Related skills:** [Curse](Curse-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Zone](Zone-(TR-Nightmares)), [Simple Domain](Simple-Domain-(TR-Nightmares))
+- **Summons / entities:** Tensura, Trnightmare
 
 ## Stats (config defaults)
 

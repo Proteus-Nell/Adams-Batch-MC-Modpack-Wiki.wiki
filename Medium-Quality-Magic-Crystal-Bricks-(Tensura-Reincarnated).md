@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Building block. Used to make [Chiseled Medium Quality Magic Crystal Bricks](Chiseled-Medium-Quality-Magic-Crystal-Bricks-(Tensura-Reincarnated)), [Medium Quality Magic Crystal Brick Wall](Medium-Quality-Magic-Crystal-Brick-Wall-(Tensura-Reincarnated)), [Medium Quality Magic Crystal Brick Slab](Medium-Quality-Magic-Crystal-Brick-Slab-(Tensura-Reincarnated)), [Medium Quality Magic Crystal Brick Stairs](Medium-Quality-Magic-Crystal-Brick-Stairs-(Tensura-Reincarnated)) and [Medium Quality Magic Crystal Bricks Magic Engine](Medium-Quality-Magic-Crystal-Bricks-Magic-Engine-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

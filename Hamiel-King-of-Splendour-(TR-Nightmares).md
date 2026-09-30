@@ -47,6 +47,7 @@
 ## Related
 
 - **Effects:** [Glorious Regen](Glorious-Regen-(TR-Nightmares)), [Holy Damage](Holy-Damage-(Tensura-Reincarnated)), [Infection](Infection-(Tensura-Reincarnated)), [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

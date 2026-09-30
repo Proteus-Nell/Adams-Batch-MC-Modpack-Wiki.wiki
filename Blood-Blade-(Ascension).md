@@ -26,6 +26,10 @@
 
 - Activated by pressing the skill key
 
+## Related
+
+- **Summons / entities:** [Blood Blade](Blood-Blade-(Ascension))
+
 ## Stats (config defaults)
 
 Set in [`config/tensura/ascension-skills.toml`](Ascension-config-ascension-skills).

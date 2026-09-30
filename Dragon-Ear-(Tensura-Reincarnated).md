@@ -47,6 +47,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Dragon Slayer](Dragon-Slayer-(Ascension))
 
 ## Stats (config defaults)

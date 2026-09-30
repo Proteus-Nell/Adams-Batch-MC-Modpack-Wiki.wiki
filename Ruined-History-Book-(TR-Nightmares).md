@@ -12,6 +12,12 @@
 
 </div>
 
+## What it does
+
+A history book found in Ancient City chests. Its pages are too damaged to read; craft it with essence to restore it into the [Ancient History Book](Ancient-History-Book-(TR-Nightmares)).
+
+Used to make [Ancient History Book](Ancient-History-Book-(TR-Nightmares)). It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

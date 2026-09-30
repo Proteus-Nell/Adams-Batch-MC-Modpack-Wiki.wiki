@@ -36,6 +36,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Magic Sense](Magic-Sense-(Tensura-Reincarnated)), [Sense Heat Source](Sense-Heat-Source-(Tensura-Reincarnated)), [Sense Soundwave](Sense-Soundwave-(Tensura-Reincarnated)), [｢ Hastur, Lord of Starwind ｣](Hastur-Lord-of-Starwind-(TR-Nightmares))
 
 ## Stats (config defaults)

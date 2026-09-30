@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Food that restores **5** hunger (2.5 shanks) and **3.6** saturation. Eating it gives [Infection](Infection-(Tensura-Reincarnated)) for 45 s (5% chance). Used to make [Cooked Giant Bat Meat](Cooked-Giant-Bat-Meat-(Tensura-Reincarnated)) and [Dubious Food](Dubious-Food-(Tensura-Reincarnated)). It is dropped by [Giant Bat](Giant-Bat-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

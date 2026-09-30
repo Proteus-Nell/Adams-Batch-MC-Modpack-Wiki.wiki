@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Amulet of Ascension](Amulet-of-Ascension-(EnigmaticLegacy-Plus)), [The Arrogance of Chaos](The-Arrogance-of-Chaos-(EnigmaticLegacy-Plus)), [The Eternal Cake](The-Eternal-Cake-(EnigmaticLegacy-Plus)), [The Architect's Favor](The-Architect's-Favor-(EnigmaticLegacy-Plus)), [The Burden of Desolation](The-Burden-of-Desolation-(EnigmaticLegacy-Plus)) and 3 more. It is crafted.
+
 ## Obtaining
 
 ### Recipes

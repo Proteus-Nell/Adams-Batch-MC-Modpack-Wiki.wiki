@@ -38,6 +38,7 @@
 ## Related
 
 - **Effects:** [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

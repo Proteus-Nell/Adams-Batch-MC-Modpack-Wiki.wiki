@@ -38,6 +38,7 @@
 ## Related
 
 - **Effects:** [Energy Blockade](Energy-Blockade-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

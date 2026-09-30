@@ -56,6 +56,7 @@
 ## Related
 
 - **Effects:** [Presence Concealment](Presence-Concealment-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [｢ Tsukiyomi, Lord of Moonshadow ｣](Tsukiyomi-Lord-of-Moonshadow-(TR-Nightmares))
 
 ## Stats (config defaults)

@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Mithril Nugget](Mithril-Nugget-(Tensura-Reincarnated)), [Enchanted Silver Apple](Enchanted-Silver-Apple-(Tensura-Reincarnated)), [Mithril Kiln](Mithril-Kiln-(Tensura-Reincarnated)), [Block of Mithril](Block-of-Mithril-(Tensura-Reincarnated)), [Race Reset Scroll](Race-Reset-Scroll-(Tensura-Reincarnated)) and 22 more. It is crafted, made at the Kiln (mixing) and made with Create's compacting.
+
 ## Obtaining
 
 ### Recipes

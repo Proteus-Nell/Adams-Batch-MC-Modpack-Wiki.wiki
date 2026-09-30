@@ -15,6 +15,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Enchanted Golden Apple](https://minecraft.wiki/w/Enchanted_Golden_Apple), [Orichalcum Nugget](Orichalcum-Nugget-(Tensura-Reincarnated)), [Orichalcum Kiln](Orichalcum-Kiln-(Tensura-Reincarnated)), [Block of Orichalcum](Block-of-Orichalcum-(Tensura-Reincarnated)), [Skill Reset Scroll](Skill-Reset-Scroll-(Tensura-Reincarnated)) and 19 more. It is crafted, made at the Kiln (mixing) and made with Create's compacting.
+
 ## Obtaining
 
 ### Recipes

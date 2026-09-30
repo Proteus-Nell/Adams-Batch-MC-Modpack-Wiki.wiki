@@ -34,6 +34,7 @@
 ## Related
 
 - **Related skills:** [Hydraulic Propulsion](Hydraulic-Propulsion-(Tensura-Reincarnated))
+- **Summons / entities:** [Water Blade](Water-Blade-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

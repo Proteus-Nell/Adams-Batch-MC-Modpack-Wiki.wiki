@@ -16,7 +16,11 @@
 
 </div>
 
-Found in: [Elemental Realm](Elemental-Realm-(Tensura-Mysticism))
+## What it does
+
+A temperate biome in [Elemental Realm](Elemental-Realm-(Tensura-Mysticism)) where it never rains or snows. Mobs that spawn here: [Allay](https://minecraft.wiki/w/Allay), [Beast Gnome](Beast-Gnome-(Tensura-Reincarnated)), [Memoires](Memoires-(Tensura-Mysticism)) and [Vex](https://minecraft.wiki/w/Vex).
+
+Ambient magicule **+500**, and magicule refills a little faster. Earth portal structures (a way back to the Overworld) generate here.
 
 ## Mob spawns
 

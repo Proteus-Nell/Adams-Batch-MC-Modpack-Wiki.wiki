@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+A block of 9 [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item))s. Black fire burns forever on top of it.
+
+Ore block. You need a diamond pickaxe or better. Used to make [Magic Ore](Magic-Ore-(Tensura-Reincarnated-item)) and [Pure Magisteel Ingot](Pure-Magisteel-Ingot-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

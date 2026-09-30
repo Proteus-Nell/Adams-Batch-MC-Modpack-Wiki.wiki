@@ -55,6 +55,7 @@
 ## Related
 
 - **Related skills:** [Investigator](Investigator-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Investigator](Investigator-(TR-Nightmares)), [｢ Nyarlathotep, King of Chaos ｣](Nyarlathotep-King-of-Chaos-(TR-Nightmares))
 
 ## Stats (config defaults)

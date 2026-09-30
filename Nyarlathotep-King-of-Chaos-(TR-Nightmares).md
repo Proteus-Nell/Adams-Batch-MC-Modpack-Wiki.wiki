@@ -58,6 +58,7 @@
 ## Related
 
 - **Related skills:** [Investigator](Investigator-(TR-Nightmares)), [｢ Faust, Lord of Investigation ｣](Faust-Lord-of-Investigation-(TR-Nightmares)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

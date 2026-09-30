@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+**+50%** magicule regeneration per level. Some foods give it.
+
 ## Applied by
 
 [Green Thumb](Green-Thumb-(TensuraMoreSkills)), [Abhoth, Lord of Pestilence](Abhoth-Lord-of-Pestilence-(TensuraMoreSkills))

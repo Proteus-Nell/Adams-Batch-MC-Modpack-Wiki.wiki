@@ -52,6 +52,7 @@
 
 - **Effects:** [Webbed](Webbed-(Tensura-Reincarnated)), [Silence](Silence-(Tensura-Reincarnated))
 - **Items:** [Sticky Web Cartridge](Sticky-Web-Cartridge-(Tensura-Reincarnated)), [Sticky Steel Web Cartridge](Sticky-Steel-Web-Cartridge-(Tensura-Reincarnated)), [Web Cartridge](Web-Cartridge-(Tensura-Reincarnated)), [Steel Thread](Steel-Thread-(Tensura-Reincarnated))
+- **Summons / entities:** Web Bullet
 
 ## Stats (config defaults)
 

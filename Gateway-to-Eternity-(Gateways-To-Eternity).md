@@ -10,5 +10,9 @@
 
 </div>
 
+## What it does
+
+A mob.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/gateways-to-eternity/mobs/gateway/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/gateways-to-eternity/mobs/gateway/)</sub>

@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Dragon Breath Bow](Dragon-Breath-Bow-(EnigmaticLegacy-Plus)), [Ethereal Forging Charm](Ethereal-Forging-Charm-(EnigmaticLegacy-Plus)), [Ethereal Lantern](Ethereal-Lantern-(EnigmaticLegacy-Plus)), [Etherium Sledgehammer](Etherium-Sledgehammer-(EnigmaticLegacy-Plus)), [Etherium Scythe](Etherium-Scythe-(EnigmaticLegacy-Plus)) and 3 more. It is crafted and found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Recipes

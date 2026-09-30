@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Resonator of Spell](Resonator-of-Spell-(EnigmaticLegacy-Plus)) and [Spelltuner](Spelltuner-(EnigmaticLegacy-Plus)). It is found in 11 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

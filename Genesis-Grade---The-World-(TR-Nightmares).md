@@ -13,8 +13,17 @@
 | **Stack size** | 1 |
 | **Durability** | 10,000 |
 | **Gear EP** | 10,000,000 - 100,000,000 |
+| **Attack damage** | 110 |
+| **Attack speed** | 1.5 |
+| **Tier** | Divine Tools |
 
 </div>
+
+## What it does
+
+A divine-tier sword (see the stats box). While a player holds it in either hand, their attacks go straight through [Infinity Prison](Infinity-Prison-(Tensura-Reincarnated))'s protection. [｢ Nodens, God of Abyss ｣](Nodens-God-of-Abyss-(TR-Nightmares)) can upgrade it into [Nodens: The World](Nodens-The-World-(TR-Nightmares)).
+
+A Divine Tools sword that deals **110** attack damage at **1.5** attack speed. Durability: **10,000**. It is made at the Tensura Smithing.
 
 ## Obtaining
 

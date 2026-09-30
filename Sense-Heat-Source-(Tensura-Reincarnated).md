@@ -30,6 +30,7 @@
 ## Related
 
 - **Related skills:** [Sense Soundwave](Sense-Soundwave-(Tensura-Reincarnated)), [Magic Sense](Magic-Sense-(Tensura-Reincarnated)), [Universal Perception](Universal-Perception-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Magic Sense](Magic-Sense-(Tensura-Reincarnated)), [Sense Soundwave](Sense-Soundwave-(Tensura-Reincarnated))
 
 ## Stats (config defaults)

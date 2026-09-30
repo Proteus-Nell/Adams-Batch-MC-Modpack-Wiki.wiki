@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [Sarasa Sandstone](Sarasa-Sandstone-(Tensura-Reincarnated)). Used to make [Chiseled Sarasa Sandstone](Chiseled-Sarasa-Sandstone-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -12,5 +12,9 @@
 
 </div>
 
+## What it does
+
+Creative-mode spawn egg. Use it on a block to spawn [Arch Fallen](Arch-Fallen-(TR-Nightmares)).
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/spawn-eggs/arch-fallen-spawn-egg/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/spawn-eggs/arch-fallen-spawn-egg/)</sub>

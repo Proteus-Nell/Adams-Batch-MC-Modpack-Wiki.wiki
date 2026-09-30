@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Silver Apple](Silver-Apple-(Tensura-Reincarnated)), [Silver Nugget](Silver-Nugget-(Tensura-Reincarnated)), [Silver Axe](Silver-Axe-(Tensura-Reincarnated)), [Block of Silver](Block-of-Silver-(Tensura-Reincarnated)), [Silver Boots](Silver-Boots-(Tensura-Reincarnated)) and 22 more. It is crafted, smelted in a blast furnace, smelted in a furnace, made at the Kiln (mixing) and found in 2 kinds of loot chest.
+
 ## Obtaining
 
 ### Recipes

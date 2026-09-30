@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A mob with **1,000,000** magicule.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/divine-oni/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/divine-oni/)</sub>

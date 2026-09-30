@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Low Magisteel Ingot](Low-Magisteel-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Low Magisteel Ingot](Low-Magisteel-Ingot-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

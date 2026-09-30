@@ -7,8 +7,8 @@ Martial arts powered by aura (AP) instead of magicules.
 | | Ability | Description |
 |---|---|---|
 | ![](assets/icons/tensura/skill/air_flight.png) | [Air Flight](Air-Flight-(Tensura-Reincarnated)) | Use your aura to propel you forward, and hover in air. |
-| ![](assets/icons/tensura/skill/aura_shield.png) | [Aura Shield](Aura-Shield-(Tensura-Reincarnated-abilitie)) | Create a shield of condensed aura to block attacks. |
-| ![](assets/icons/tensura/skill/aura_slash.png) | [Aura Slash](Aura-Slash-(Tensura-Reincarnated-abilitie)) | Condense your aura along your blade and release ranged slash. |
+| ![](assets/icons/tensura/skill/aura_shield.png) | [Aura Shield](Aura-Shield-(Tensura-Reincarnated)) | Create a shield of condensed aura to block attacks. |
+| ![](assets/icons/tensura/skill/aura_slash.png) | [Aura Slash](Aura-Slash-(Tensura-Reincarnated)) | Condense your aura along your blade and release ranged slash. |
 | ![](assets/icons/tensura/skill/aura_sword.png) | [Aura Sword](Aura-Sword-(Tensura-Reincarnated-abilitie)) | Coat your weapon in aura enhancing its blows. |
 | ![](assets/icons/tensura/skill/battlewill.png) | [Battlewill](Battlewill-(Tensura-Reincarnated)) | Channel your will, converting magicules into aura. |
 | ![](assets/icons/tensura/skill/dark_eight_palms.png) | [Dark Eight Palms](Dark-Eight-Palms-(Tensura-Reincarnated)) | Launch up to eight devastating aura blasts at foes. |

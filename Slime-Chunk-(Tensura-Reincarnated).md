@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Slime Ball](https://minecraft.wiki/w/Slime_Ball), [Chilled Slime](Chilled-Slime-(Tensura-Reincarnated)) and [Slime Chunk Block](Slime-Chunk-Block-(Tensura-Reincarnated)). It is smelted in a furnace, cooked on a campfire, cooked in a smoker, crafted and dropped by [Slime](Slime-(Tensura-Reincarnated)), [Supermassive Slime](Supermassive-Slime-(Tensura-Reincarnated)) and Rimuru Tempest.
+
 ## Obtaining
 
 ### Recipes

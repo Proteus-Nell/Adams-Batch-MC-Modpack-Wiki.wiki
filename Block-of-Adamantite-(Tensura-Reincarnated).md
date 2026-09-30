@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Storage block: nine [Adamantite Ingot](Adamantite-Ingot-(Tensura-Reincarnated)) packed into one block. Used to make [Adamantite Ingot](Adamantite-Ingot-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -2,7 +2,7 @@
 
 <small>[TR: Nightmares](TR-Nightmares)</small>
 
-TR: Nightmares adds **83** items.
+TR: Nightmares adds **80** items.
 
 | Group | Count |
 |---|---|
@@ -11,8 +11,8 @@ TR: Nightmares adds **83** items.
 | [Materials](TR-Nightmares-Materials) | 14 |
 | [Spawn Eggs](TR-Nightmares-Spawn-Eggs) | 9 |
 | [Tools](TR-Nightmares-Tools) | 2 |
-| [Weapons](TR-Nightmares-Weapons) | 26 |
-| [Miscellaneous](TR-Nightmares-Miscellaneous) | 9 |
+| [Weapons](TR-Nightmares-Weapons) | 25 |
+| [Miscellaneous](TR-Nightmares-Miscellaneous) | 7 |
 
 ## Armor
 
@@ -97,7 +97,6 @@ TR: Nightmares adds **83** items.
 | ![](assets/icons/trnightmare/item/ending_sealed_sword.png) | [Blade of The End](Blade-of-The-End-(TR-Nightmares)) | `trnightmare:ending_sealed_sword` |
 | ![](assets/icons/trnightmare/item/ending_unsealed_sword.png) | [Blade of The End](Blade-of-The-End-(TR-Nightmares-item)) | `trnightmare:ending_unsealed_sword` |
 | ![](assets/icons/trnightmare/item/courechouse.png) | [Courechouse](Courechouse-(TR-Nightmares)) | `trnightmare:courechouse` |
-| ![](assets/icons/trnightmare/item/atropos_sword.png) | [Death's Door](Death's-Door-(TR-Nightmares)) | `trnightmare:atropos_sword` |
 | ![](assets/icons/trnightmare/item/demon_king_sword.png) | [Demon King's Sword](Demon-King's-Sword-(TR-Nightmares)) | `trnightmare:demon_king_sword` |
 | ![](assets/icons/trnightmare/item/deva.png) | [Deva](Deva-(TR-Nightmares)) | `trnightmare:deva` |
 | ![](assets/icons/trnightmare/item/dharma.png) | [Dharma](Dharma-(TR-Nightmares)) | `trnightmare:dharma` |
@@ -123,14 +122,12 @@ TR: Nightmares adds **83** items.
 | | Name | ID |
 |---|---|---|
 |  | [EVIL ATTRIBUTE STICK](EVIL-ATTRIBUTE-STICK-(TR-Nightmares)) | `trnightmare:evil_attribute_stick` |
-| ![](assets/icons/trnightmare/item/fragment_akasha.png) | [Fragment of Akasha](Fragment-of-Akasha-(TR-Nightmares)) | `trnightmare:fragment_akasha` |
 | ![](assets/icons/trnightmare/item/frost_dragon_seed.png) | [Frost Dragon Seed](Frost-Dragon-Seed-(TR-Nightmares)) | `trnightmare:frost_dragon_seed` |
 | ![](assets/icons/trnightmare/item/heroic_memory.png) | [Heroic Memory](Heroic-Memory-(TR-Nightmares)) | `trnightmare:heroic_memory` |
 | ![](assets/icons/trnightmare/item/scorch_dragon_seed.png) | [Scorch Dragon Seed](Scorch-Dragon-Seed-(TR-Nightmares)) | `trnightmare:scorch_dragon_seed` |
 |  | [Signed Contract](Signed-Contract-(TR-Nightmares)) | `trnightmare:deal_contract` |
 | ![](assets/icons/trnightmare/item/soul.png) | [Soul](Soul-(TR-Nightmares)) | `trnightmare:soul` |
 | ![](assets/icons/trnightmare/item/storm_dragon_seed.png) | [Storm Dragon Seed](Storm-Dragon-Seed-(TR-Nightmares)) | `trnightmare:storm_dragon_seed` |
-|  | [Writable Contract](Writable-Contract-(TR-Nightmares)) | `trnightmare:writable_contract` |
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/items/)</sub>

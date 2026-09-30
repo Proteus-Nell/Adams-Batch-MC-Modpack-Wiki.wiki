@@ -47,6 +47,7 @@
 ## Related
 
 - **Related skills:** [Deluge](Deluge-(TR-Nightmares))
+- **Summons / entities:** [Clone](Clone-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

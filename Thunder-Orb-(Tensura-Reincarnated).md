@@ -41,6 +41,7 @@
 ## Related
 
 - **Related skills:** [Thunder](Thunder-(Tensura-Reincarnated))
+- **Summons / entities:** Thunder Sphere
 
 ## Stats (config defaults)
 

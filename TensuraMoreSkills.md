@@ -28,7 +28,7 @@ Tensura addon adding more Unique and Ultimate skills, races and the Void Archive
 | [Items](TensuraMoreSkills-Items) | 9 |
 | [Blocks](TensuraMoreSkills-Blocks) | 6 |
 | [Mobs](TensuraMoreSkills-Mobs) | 11 |
-| [Effects](TensuraMoreSkills-Effects) | 21 |
+| [Effects](TensuraMoreSkills-Effects) | 20 |
 | [Biomes](TensuraMoreSkills-Biomes) | 2 |
 | [Dimensions](TensuraMoreSkills-Dimensions) | 3 |
 | [Structures](TensuraMoreSkills-Structures) | 1 |
@@ -39,6 +39,16 @@ Tensura addon adding more Unique and Ultimate skills, races and the Void Archive
 ### Abilities at a glance
 
 Ultimate Skills **20**, Unique Skills **17**, Extra Skills **2**, Intrinsic Skills **4**
+
+### Not in the game
+
+These names are in TensuraMoreSkills's language or model files, but nothing in its code registers them, so you won't find them in-game (they are usually leftovers or unfinished content). Other wikis may still list them.
+
+<details><summary>Show 1 unregistered names</summary>
+
+- Frost Shatter `tensuramoreskills:frost_shatter`
+
+</details>
 
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-more-skills/)</sub>

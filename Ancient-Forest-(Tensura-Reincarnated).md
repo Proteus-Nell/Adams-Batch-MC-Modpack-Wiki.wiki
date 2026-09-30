@@ -16,5 +16,11 @@
 
 </div>
 
+## What it does
+
+An old, magic-rich forest in the Overworld (ambient magicule **+19,500**, refilling faster than normal). It's the only place **Labyrinth Trees** generate, which hold the entrance to the [Labyrinth](Labyrinth-(Tensura-Reincarnated)).
+
+A temperate biome.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/biomes/ancient-forest/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tensura-reincarnated/biomes/ancient-forest/)</sub>

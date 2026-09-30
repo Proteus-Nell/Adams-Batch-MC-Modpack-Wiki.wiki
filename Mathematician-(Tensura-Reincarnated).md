@@ -46,6 +46,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [Alteration](Alteration-(TR-Nightmares)), [Pride Manas](Pride-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

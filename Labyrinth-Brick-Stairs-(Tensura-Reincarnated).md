@@ -12,6 +12,10 @@
 
 </div>
 
+## What it does
+
+Decorative stairs made from [Labyrinth Bricks](Labyrinth-Bricks-(Tensura-Reincarnated)).
+
 ## Tags
 
 `tensura:labyrinth_blocks`

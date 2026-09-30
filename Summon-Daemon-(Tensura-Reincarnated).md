@@ -42,6 +42,7 @@
 ## Related
 
 - **Effects:** [Rampage](Rampage-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Summoning Beam, [Clone](Clone-(Tensura-Reincarnated))
 
 ## Stats (config defaults)
 

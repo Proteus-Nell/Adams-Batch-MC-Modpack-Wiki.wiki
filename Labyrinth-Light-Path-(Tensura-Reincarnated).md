@@ -12,6 +12,12 @@
 
 </div>
 
+## What it does
+
+Glowing glass floor of the [Labyrinth](Labyrinth-(Tensura-Reincarnated)). It can't be broken.
+
+
+
 ## Tags
 
 `tensura:labyrinth_blocks`

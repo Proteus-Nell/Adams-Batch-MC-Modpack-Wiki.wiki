@@ -16,6 +16,10 @@
 
 </div>
 
+## What it does
+
+Smithing schematic. You need it to forge [Anti-Magic Mask](Anti-Magic-Mask-(Tensura-Reincarnated)). It is dropped by [Shizu](Shizu-(Tensura-Reincarnated)).
+
 ## Obtaining
 
 ### Loot

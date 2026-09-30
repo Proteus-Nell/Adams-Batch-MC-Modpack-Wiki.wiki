@@ -42,6 +42,7 @@
 ## Related
 
 - **Effects:** [Inspiration](Inspiration-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

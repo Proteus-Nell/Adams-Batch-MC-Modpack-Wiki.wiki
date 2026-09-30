@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Building block. Used to make [Single Tatami Carpet](Single-Tatami-Carpet-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

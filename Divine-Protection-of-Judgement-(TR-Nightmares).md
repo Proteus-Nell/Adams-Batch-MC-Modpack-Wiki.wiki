@@ -30,6 +30,7 @@
 ## Related
 
 - **Related skills:** [Analytical Appraisal](Analytical-Appraisal-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Tags
 

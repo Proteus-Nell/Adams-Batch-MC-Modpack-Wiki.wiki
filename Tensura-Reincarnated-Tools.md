@@ -48,7 +48,7 @@
 | ![](assets/icons/tensura/item/silver_pickaxe.png) | [Silver Pickaxe](Silver-Pickaxe-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/silver_shovel.png) | [Silver Shovel](Silver-Shovel-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/silver_sickle.png) | [Silver Sickle](Silver-Sickle-(Tensura-Reincarnated)) |  |
-| ![](assets/icons/tensura/item/sissie_tooth_pickaxe.png) | [Sissie Tooth Pickaxe](Sissie-Tooth-Pickaxe-(Tensura-Reincarnated)) |  |
+| ![](assets/icons/tensura/item/sissie_tooth_pickaxe.png) | [Sissie Tooth Pickaxe](Sissie-Tooth-Pickaxe-(Tensura-Reincarnated)) | A pickaxe made from Sissie teeth that mines much faster underwater (+80% submerged mining speed). |
 | ![](assets/icons/tensura/item/stone_sickle.png) | [Stone Sickle](Stone-Sickle-(Tensura-Reincarnated)) |  |
 | ![](assets/icons/tensura/item/wooden_sickle.png) | [Wooden Sickle](Wooden-Sickle-(Tensura-Reincarnated)) |  |
 

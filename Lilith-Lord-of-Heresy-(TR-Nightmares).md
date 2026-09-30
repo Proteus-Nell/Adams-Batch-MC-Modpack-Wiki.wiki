@@ -46,6 +46,7 @@
 ## Related
 
 - **Related skills:** [Elegy](Elegy-(TR-Nightmares)), [Spacetime Manipulation](Spacetime-Manipulation-(TR-Nightmares)), [Rebirth](Rebirth-(TR-Nightmares))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

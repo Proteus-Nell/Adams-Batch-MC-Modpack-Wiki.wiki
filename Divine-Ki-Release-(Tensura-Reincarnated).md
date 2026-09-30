@@ -49,6 +49,7 @@
 
 ## Related
 
+- **Summons / entities:** Tensura
 - **Referenced by:** [｢ Alternative, Proxy Rights ｣](Alternative-Proxy-Rights-(TR-Nightmares))
 
 ## Stats (config defaults)

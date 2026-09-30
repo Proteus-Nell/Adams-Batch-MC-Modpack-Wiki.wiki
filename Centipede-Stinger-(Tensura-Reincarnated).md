@@ -13,6 +13,10 @@
 
 </div>
 
+## What it does
+
+Crafting material, used to make [Splash Potion](https://minecraft.wiki/w/Splash_Potion), [Potion](https://minecraft.wiki/w/Potion), [Lingering Potion](https://minecraft.wiki/w/Lingering_Potion) and [Centipede Dagger](Centipede-Dagger-(Tensura-Reincarnated)). It is dropped by [Evil Centipede](Evil-Centipede-(Tensura-Reincarnated-mob)).
+
 ## Obtaining
 
 ### Loot

@@ -1,23 +1,32 @@
 # Dragon Peacock
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:dragon_peacock` |
+| **Type** | Monster |
+| **Health** | 16 |
+| **Attack damage** | 3 |
+| **Speed** | 0.3 |
 | **Magicule (EP)** | 1,000 - 2,000 |
 | **Spiritual health** | 60 |
+| **Hitbox** | 0.5 x 1.3 blocks |
 | **Spawn egg** |  [Dragon Peacock Spawn Egg](Dragon-Peacock-Spawn-Egg-(Tensura-Reincarnated)) |
 
 </div>
+
+## What it does
+
+A hostile mob with **16** health, **3** attack damage and **1,000-2,000** magicule. Spawns naturally in Dragon Peacock Spawn. Drops [Dragon Peacock Feather](Dragon-Peacock-Feather-(Tensura-Reincarnated)).
 
 ## Spawning
 
 | Biomes | Weight | Group size |
 |---|---|---|
-| `#tensura:dragon_peacock_spawn` | 80 | 1-3 |
+| Is Forest, Is Jungle, Is Savanna, Ancient Forest | 80 | 1-3 |
 
 ## Drops
 

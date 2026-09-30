@@ -21,6 +21,10 @@ location, or to the Center of The Overworld
 
 if you don't have one.
 
+## What it does
+
+Used to make [Scroll of Postmortal Recall](Scroll-of-Postmortal-Recall-(EnigmaticLegacy-Plus)) and [Twisted Mirror](Twisted-Mirror-(EnigmaticLegacy-Plus)). It is found in 1 kind of loot chest.
+
 ## Obtaining
 
 ### Loot

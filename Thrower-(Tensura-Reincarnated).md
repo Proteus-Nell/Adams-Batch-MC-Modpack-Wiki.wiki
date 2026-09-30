@@ -37,7 +37,8 @@
 ## Related
 
 - **Related skills:** [Gravity Domination](Gravity-Domination-(Tensura-Reincarnated)), [Gravity Manipulation](Gravity-Manipulation-(Tensura-Reincarnated))
-- **Items:** [Severer Blade](Severer-Blade-(Tensura-Reincarnated-item))
+- **Items:** [Severer Blade](Severer-Blade-(Tensura-Reincarnated)), [Kunai](Kunai-(Tensura-Reincarnated))
+- **Summons / entities:** Web Bullet, Severer Blade, Spear, Thrown Item
 - **Referenced by:** [Pride Manas](Pride-Manas-(TR-Nightmares)), [Melancholy](Melancholy-(Tensura-Mysticism))
 
 ## Stats (config defaults)

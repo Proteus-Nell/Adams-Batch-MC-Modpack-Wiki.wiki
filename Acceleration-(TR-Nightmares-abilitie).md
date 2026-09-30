@@ -45,7 +45,7 @@
 
 - **Related skills:** [Heat Nullification](Heat-Nullification-(Tensura-Reincarnated)), [Flame Attack Nullification](Flame-Attack-Nullification-(Tensura-Reincarnated))
 - **Effects:** [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated))
-- **Summons / entities:** Melting Heated Beam
+- **Summons / entities:** Tensura, Melting Heated Beam
 
 ## Stats (config defaults)
 

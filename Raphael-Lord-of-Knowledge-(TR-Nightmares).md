@@ -58,6 +58,7 @@
 ## Related
 
 - **Related skills:** [Great Sage](Great-Sage-(Tensura-Reincarnated)), [Sage](Sage-(Tensura-Reincarnated)), [Chant Annulment](Chant-Annulment-(Tensura-Reincarnated)), [｢ Raphael, Lord of Wisdom ｣](Raphael-Lord-of-Wisdom-(TR-Nightmares)), [｢ Azathoth, God of The Void ｣](Azathoth-God-of-The-Void-(TR-Nightmares))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Future Attack Prediction](Future-Attack-Prediction-(TR-Nightmares)), [Wise Manas](Wise-Manas-(TR-Nightmares))
 
 ## Stats (config defaults)

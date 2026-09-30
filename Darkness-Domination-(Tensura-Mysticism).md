@@ -35,7 +35,8 @@
 
 ## Related
 
-- **Related skills:** [Darkness Manipulation](Darkness-Manipulation-(Tensura-Mysticism)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated-abilitie))
+- **Related skills:** [Darkness Manipulation](Darkness-Manipulation-(Tensura-Mysticism)), [Darkness Cannon](Darkness-Cannon-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 - **Referenced by:** [Darkness Manipulation](Darkness-Manipulation-(Tensura-Mysticism))
 
 ## Stats (config defaults)

@@ -47,7 +47,7 @@
 
 - **Related skills:** [Possession](Possession-(Tensura-Reincarnated-abilitie))
 - **Effects:** [Revenant's Horror](Revenant's-Horror-(Tensura-Mysticism)), [Collective](Collective-(Tensura-Mysticism)), [Sanctifying Light](Sanctifying-Light-(Tensura-Mysticism)), [Awakened Foresight](Awakened-Foresight-(Tensura-Mysticism)), [Unstable Requiem](Unstable-Requiem-(Tensura-Mysticism)), [Fragility](Fragility-(Tensura-Reincarnated))
-- **Summons / entities:** [Relapse Clone](Relapse-Clone-(Tensura-Mysticism))
+- **Summons / entities:** [Clone](Clone-(Tensura-Reincarnated)), [Relapse Clone](Relapse-Clone-(Tensura-Mysticism))
 
 ## Stats (config defaults)
 

@@ -56,6 +56,7 @@
 
 - **Related skills:** [Time Traveler](Time-Traveler-(TR-Nightmares)), [Usurper](Usurper-(Tensura-Reincarnated)), [Infinity Prison](Infinity-Prison-(Tensura-Reincarnated)), [Absolute Severance](Absolute-Severance-(Tensura-Reincarnated)), [Chosen One](Chosen-One-(Tensura-Reincarnated)), [｢ True Hero, King of Champions ｣](True-Hero-King-of-Champions-(TR-Nightmares)), [Hero Haki](Hero-Haki-(Tensura-Reincarnated)), [Dominator](Dominator-(TR-Nightmares)), [｢ Michael, Lord of Justice ｣](Michael-Lord-of-Justice-(TR-Nightmares)), [Unyielding](Unyielding-(Tensura-Reincarnated)), [｢ Sariel, Lord of Hope ｣](Sariel-Lord-of-Hope-(TR-Nightmares))
 - **Effects:** [Mind Control](Mind-Control-(Tensura-Reincarnated)), [Infinite Imprisonment](Infinite-Imprisonment-(Tensura-Reincarnated)), [Magic Interference](Magic-Interference-(Tensura-Reincarnated)), [Anti-Skill](Anti-Skill-(Tensura-Reincarnated)), [Severance Blade](Severance-Blade-(Tensura-Reincarnated))
+- **Summons / entities:** Severance Cutter
 - **Referenced by:** [Witch's Greed](Witch's-Greed-(TR-Nightmares))
 
 ## Stats (config defaults)

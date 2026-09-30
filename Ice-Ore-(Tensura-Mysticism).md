@@ -14,6 +14,12 @@
 
 </div>
 
+## What it does
+
+The source of [Ice Essence](Ice-Essence-(Tensura-Mysticism)). It generates inside the ice of vanilla **Ice Spikes** biomes (between Y 55 and 100) and in the frozen blobs of the Elemental Realm's [Water Biome](Water-Biome-(Tensura-Mysticism)). Fortune gives more Ice Essence, and Silk Touch keeps the ore.
+
+Ore block. Mining it drops [Ice Essence](Ice-Essence-(Tensura-Mysticism)). You need a diamond pickaxe or better.
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Decorative slab made from [High Quality Magic Crystal Block](High-Quality-Magic-Crystal-Block-(Tensura-Reincarnated)).
+
 ## Drops
 
 | Item | Count | Chance | Notes |

@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **ID** | `trnightmare:greater_mystic_fox` |
+| **Stage** | <span class="stage stage-in-between">In-between</span> |
 | **Difficulty** | Easy |
 | **Alignment** | Default |
 | **Aura** | 18,000 - 34,000 |
@@ -26,6 +27,7 @@
 - **Evolves from:** [Lesser Mystic Fox](Lesser-Mystic-Fox-(TR-Nightmares))
 - **Evolves into:** [Ninehead](Ninehead-(TR-Nightmares))
 - **Default evolution:** [Ninehead](Ninehead-(TR-Nightmares))
+- **During the Harvest Festival:** [Ninehead](Ninehead-(TR-Nightmares))
 
 ### Requirements to evolve into Greater Mystic Fox
 

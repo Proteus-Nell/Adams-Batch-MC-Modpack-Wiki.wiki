@@ -1,15 +1,27 @@
 # Ifrit
 
-<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Other</small>
+<small>[Tensura: Reincarnated](Tensura-Reincarnated) &rsaquo; [Mobs](Tensura-Reincarnated-Mobs) &rsaquo; Monster</small>
 
 <div class="infobox">
 
 | | |
 |---|---|
 | **ID** | `tensura:ifrit_clone` |
+| **Type** | Monster |
+| **Health** | 50 |
+| **Attack damage** | 10 |
+| **Armor** | 5 |
+| **Speed** | 0.2 |
+| **Follow range** | 64 |
+| **Knockback resistance** | 1 |
+| **Hitbox** | 0.8 x 3 blocks |
 | **Spawn egg** |  Ifrit Spawn Egg |
 
 </div>
+
+## What it does
+
+A hostile mob with **50** health and **10** attack damage.
 
 ## Tags
 

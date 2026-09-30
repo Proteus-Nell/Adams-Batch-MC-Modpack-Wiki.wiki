@@ -57,6 +57,7 @@
 
 - **Related skills:** [Gluttony](Gluttony-(Tensura-Reincarnated)), [Merciless](Merciless-(Tensura-Reincarnated))
 - **Effects:** [Fear](Fear-(Tensura-Reincarnated)), [Soul Drain](Soul-Drain-(Tensura-Reincarnated))
+- **Summons / entities:** Beelzebuth Mist
 
 ## Stats (config defaults)
 

@@ -42,6 +42,7 @@
 ## Related
 
 - **Items:** [Slime Core](Slime-Core-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 

@@ -48,6 +48,7 @@
 ## Related
 
 - **Effects:** [Mad Ogre](Mad-Ogre-(Tensura-Reincarnated)), [Rampage](Rampage-(Tensura-Reincarnated)), [Strengthen](Strengthen-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura, Mad Orbs, Flame Orb
 
 ## Stats (config defaults)
 

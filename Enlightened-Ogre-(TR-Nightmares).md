@@ -18,5 +18,9 @@
 
 </div>
 
+## What it does
+
+A mob with **100,000** magicule.
+
 ---
 <sub>Also on the website: [https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/enlightened-ogre/](https://Proteus-Nell.github.io/Adams-Batch-MC-Modpack-Wiki/tr-nightmares/mobs/enlightened-ogre/)</sub>

@@ -14,6 +14,10 @@
 
 </div>
 
+## What it does
+
+Edible, but it doesn't fill you up. Eating it gives [Magicule Poison](Magicule-Poison-(Tensura-Reincarnated)) for 5 s. Used to make [Dubious Food](Dubious-Food-(Tensura-Reincarnated)), [Ancient History Book](Ancient-History-Book-(TR-Nightmares)) and Ancient Grimoire. It is dropped by [Basilisk](Basilisk-(Tensura-Reincarnated)), [Charybdis](Charybdis-(Tensura-Reincarnated)) and [Lizardman](Lizardman-(Tensura-Reincarnated)) and found in 2 kinds of loot chest.
+
 ## Obtaining
 
 ### Loot

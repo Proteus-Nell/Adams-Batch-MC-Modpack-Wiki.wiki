@@ -30,6 +30,7 @@
 ## Related
 
 - **Effects:** [Anti-Skill](Anti-Skill-(Tensura-Reincarnated))
+- **Summons / entities:** Tensura
 
 ## Stats (config defaults)
 
